@@ -35,6 +35,9 @@
 
 ---
 
+
+> **Предварительная версия Android ACFN:** [Скачать `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). Клиенту нужен интернет: он открывает рабочее пространство Fox Next на `app.foxnext.online`. APK подписан отладочным ключом Android для предварительной проверки, а не производственным ключом; контрольная сумма указана в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+
 ## 2. Ключевые возможности
 
 - **8 агентов в режимах Simple (`Grok Bot`) и Advanced:** компактный 3-колоночный чат или полная панель с 6 вкладками.

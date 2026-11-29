@@ -35,6 +35,9 @@
 
 ---
 
+
+> **Android ACFN 预览版：**[下载 `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk)。此客户端需要联网，并会打开 `app.foxnext.online` 上的 Fox Next 工作区。APK 使用 Android Debug 测试密钥签名，并非生产签名版本；校验和见 [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt)。
+
 ## 2. 核心功能亮点
 
 - **8 智能体与双界面模式（简洁 `Grok Bot` / 高级面板）：** 简洁模式提供三栏沉浸式对话体验，高级模式开放完整六大工作区。

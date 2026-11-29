@@ -37,6 +37,9 @@
 
 ---
 
+
+> **پیش‌نمایش اندروید ACFN:** [دانلود `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). این برنامه با اینترنت به فضای کاری `app.foxnext.online` وصل می‌شود. APK با کلید آزمایشی Android Debug امضا شده و نسخهٔ امضاشدهٔ تولیدی نیست؛ هش فایل در [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt) آمده است.
+
 ## ۲. قابلیت‌های کلیدی نسخه نهایی
 
 - **تیم ۸ ایجنت با دو حالت ساده (`Grok Bot`) و پیشرفته:** رابط چت‌محور ۳ستونه تمام‌صفحه در حالت ساده و پنل ۶تبه کامل در حالت پیشرفته.

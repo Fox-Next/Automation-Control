@@ -35,6 +35,9 @@ Official verified installers (`v3.0.0`) are published on **[GitHub Releases](htt
 
 ---
 
+
+> **Android ACFN preview:** [Download `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). This internet-connected client opens the Fox Next workspace at `app.foxnext.online`. The APK is signed with the Android debug key for preview/testing, not a production signing key; its checksum is in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+
 ## 2. Core Capabilities
 
 - **8-Agent Team with Simple (`Grok Bot`) & Advanced Modes:** Streamlined 3-column chat-centric Simple Mode or full 6-tab Advanced Mode coordinating all 8 specialists.

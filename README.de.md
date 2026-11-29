@@ -35,6 +35,9 @@ Alle offiziellen Pakete (`v3.0.0`) inklusive `SHA256SUMS.txt` sind auf **[GitHub
 
 ---
 
+
+> **Android-ACFN-Vorschau:** [`ACFN.apk` herunterladen](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). Der Client benötigt eine Internetverbindung und öffnet den Fox-Next-Arbeitsbereich unter `app.foxnext.online`. Die APK ist mit dem Android-Debug-Schlüssel für Vorschau und Tests signiert, nicht mit einem Produktionsschlüssel; die Prüfsumme steht in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+
 ## 2. Zentrale Funktionen
 
 - **8 Agenten mit Simple Mode (`Grok Bot`) & Advanced Mode:** Schlankes 3-Spalten-Chat-Layout oder vollständiges 6-Tab-Kontrollpanel.
