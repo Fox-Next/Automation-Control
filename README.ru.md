@@ -37,6 +37,8 @@
 
 
 > **Предварительная версия Android ACFN:** [Скачать `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). Клиенту нужен интернет: он открывает рабочее пространство Fox Next на `app.foxnext.online`. APK подписан отладочным ключом Android для предварительной проверки, а не производственным ключом; контрольная сумма указана в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+>
+> **Предварительная версия ACFN для Windows:** [Скачать `AutomationControl.exe`](https://github.com/Fox-Next/Automation-Control/releases/download/acfn-preview-2026-11-29/AutomationControl.exe). Эта версия не подписана Authenticode, поэтому Windows может показать предупреждение безопасности. SHA-256 указан в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
 ## 2. Ключевые возможности
 

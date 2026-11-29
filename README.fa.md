@@ -39,6 +39,8 @@
 
 
 > **پیش‌نمایش اندروید ACFN:** [دانلود `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). این برنامه با اینترنت به فضای کاری `app.foxnext.online` وصل می‌شود. APK با کلید آزمایشی Android Debug امضا شده و نسخهٔ امضاشدهٔ تولیدی نیست؛ هش فایل در [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt) آمده است.
+>
+> **پیش‌نمایش ویندوز ACFN:** [دانلود `AutomationControl.exe`](https://github.com/Fox-Next/Automation-Control/releases/download/acfn-preview-2026-11-29/AutomationControl.exe). این نسخه امضای Authenticode ندارد و ممکن است ویندوز هشدار امنیتی نشان دهد. هش SHA-256 در [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt) است.
 
 ## ۲. قابلیت‌های کلیدی نسخه نهایی
 

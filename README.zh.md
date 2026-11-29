@@ -37,6 +37,8 @@
 
 
 > **Android ACFN 预览版：**[下载 `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk)。此客户端需要联网，并会打开 `app.foxnext.online` 上的 Fox Next 工作区。APK 使用 Android Debug 测试密钥签名，并非生产签名版本；校验和见 [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt)。
+>
+> **Windows ACFN 预览版：**[下载 `AutomationControl.exe`](https://github.com/Fox-Next/Automation-Control/releases/download/acfn-preview-2026-11-29/AutomationControl.exe)。此预览版没有 Authenticode 签名，Windows 可能会显示安全警告。SHA-256 校验值见 [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt)。
 
 ## 2. 核心功能亮点
 

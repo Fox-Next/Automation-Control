@@ -37,6 +37,8 @@ Official verified installers (`v3.0.0`) are published on **[GitHub Releases](htt
 
 
 > **Android ACFN preview:** [Download `ACFN.apk`](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). This internet-connected client opens the Fox Next workspace at `app.foxnext.online`. The APK is signed with the Android debug key for preview/testing, not a production signing key; its checksum is in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+>
+> **Windows ACFN preview:** [Download `AutomationControl.exe`](https://github.com/Fox-Next/Automation-Control/releases/download/acfn-preview-2026-11-29/AutomationControl.exe). This preview is not Authenticode-signed; Windows may show a security warning. Verify it with the SHA-256 value in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
 ## 2. Core Capabilities
 

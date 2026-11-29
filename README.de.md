@@ -37,6 +37,8 @@ Alle offiziellen Pakete (`v3.0.0`) inklusive `SHA256SUMS.txt` sind auf **[GitHub
 
 
 > **Android-ACFN-Vorschau:** [`ACFN.apk` herunterladen](https://github.com/Fox-Next/Automation-Control/raw/refs/heads/main/downloads/ACFN.apk). Der Client benötigt eine Internetverbindung und öffnet den Fox-Next-Arbeitsbereich unter `app.foxnext.online`. Die APK ist mit dem Android-Debug-Schlüssel für Vorschau und Tests signiert, nicht mit einem Produktionsschlüssel; die Prüfsumme steht in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
+>
+> **Windows-ACFN-Vorschau:** [`AutomationControl.exe` herunterladen](https://github.com/Fox-Next/Automation-Control/releases/download/acfn-preview-2026-11-29/AutomationControl.exe). Diese Vorschau ist nicht mit Authenticode signiert; Windows kann eine Sicherheitswarnung anzeigen. Der SHA-256-Wert steht in [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
 ## 2. Zentrale Funktionen
 
