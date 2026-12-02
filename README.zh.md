@@ -4,7 +4,7 @@
   <img src="assets/foxnext-logo.png" alt="Fox Next Logo" width="88" />
 </p>
 
-<h1 align="center">Automation Control v3.0.0 — Fox Next 出品</h1>
+<h1 align="center">Automation Control (ACFN) — Fox Next 出品</h1>
 
 <p align="center">
   <strong>8 智能体协同平台、Local-First 统一桌面客户端与开源 Smart Support Bot</strong>
