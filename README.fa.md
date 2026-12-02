@@ -6,7 +6,7 @@
   <img src="assets/foxnext-logo.png" alt="Fox Next Logo" width="88" />
 </p>
 
-<h1 align="center">Automation Control v3.0.0 — محصول شرکت Fox Next</h1>
+<h1 align="center">Automation Control (ACFN) - Fox Next</h1>
 
 <p align="center">
   <strong>پلتفرم هماهنگی ۸ ایجنت هوشمند، اپلیکیشن دسکتاپ یکپارچه Local-First و ربات متن‌باز Smart Support Bot</strong>
