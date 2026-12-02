@@ -4,7 +4,7 @@
   <img src="assets/foxnext-logo.png" alt="Fox Next Logo" width="88" />
 </p>
 
-<h1 align="center">Automation Control v3.0.0 — by Fox Next</h1>
+<h1 align="center">Automation Control (ACFN) — by Fox Next</h1>
 
 <p align="center">
   <strong>8-Agent AI Orchestration Platform, Unified Local-First Desktop Suite &amp; Open-Source Smart Support Bot</strong>
