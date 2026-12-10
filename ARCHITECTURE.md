@@ -1,41 +1,20 @@
-# Architecture Overview — Fox Next Automation Control
+# Automation Control (ACFN) architecture
 
-**Automation Control** is a multi-agent SaaS & Local-First desktop platform developed by **Fox Next** that coordinates **8 specialized AI agents** alongside the open-source **Smart Support Bot** companion (`smart-support-bot/`).
+**Version 1.0.0**
 
-## High-Level Topology
+## How the product fits together
 
-```
-+-------------------------------------------------------------------+
-|                   User Interfaces & Channels                      |
-|  - Web Control Panel (foxnext.online — 10 Languages, RTL/LTR)     |
-|  - Unified Windows Desktop App (Local-First + ComfyUI + Voice)    |
-|  - Telegram Smart Support Bot (smart-support-bot/src/)            |
-+-------------------------------------------------------------------+
-            |                                       |
-            | HTTPS / WebSocket                     | CONTROL_PANEL_URL Relay
-            v                                       v
-+-------------------------------------------------------------------+
-|               8-Agent Orchestration & Tool Runtime                |
-|  1. Orchestrator (Titil)        5. Platform / DevOps (Mamali)     |
-|  2. Knowledge & Sync (Updater)  6. Treasury & Finance (Reza)      |
-|  3. Sales Consultant (Mandana)  7. Growth & Publishing (Nazi)     |
-|  4. Tech Support (Asghar)       8. Creative Director (Shahla)     |
-+-------------------------------------------------------------------+
-            |                      |                      |
-            v                      v                      v
-+-------------------+   +--------------------+   +------------------+
-| Encrypted Vault   |   | Shared Tools       |   | Media & Audio    |
-| & .fnbackup Sync  |   | - Web Search <=10  |   | - Edge-TTS QC    |
-| - Pre-LLM Redact  |   | - Anti-SSRF Fetch  |   | - FFmpeg 48kHz   |
-| - Chat-to-Config  |   | - Desktop Bridge   |   | - Local ComfyUI  |
-+-------------------+   +--------------------+   +------------------+
-```
+| Layer | What it does |
+| --- | --- |
+| Web, Windows and Android | Provide access to the workspace, chat and product tools. |
+| Agent workspace | TiTil coordinates work with Knowledge, Sales, Support, Platform, Finance, Marketing and Designer. Agents work within the permissions assigned to the workspace and feature. |
+| Business data | The workspace combines business information, a website, a catalog and connected channels. Connections to read data are distinct from permission to reply or publish. |
+| Content and delivery | The studio is used to prepare and review content. Publishing uses authorized channels. Heavy media processing is assigned to configured provider APIs or the user's device rather than the hosted control server. |
 
-## Components Included in This Public Repository
+## What's in this repository
 
-- `smart-support-bot/src/`: Complete, sanitized runtime for the multilingual Telegram Smart Support Bot (`106` Python modules), including intent routing, catalog retrieval, scheduled jobs, and `src/panel_conversation_hook.py` (which integrates cleanly via `CONTROL_PANEL_URL`).
-- `install.sh`: One-command Linux installer for bootstrapping Smart Support Bot + Python environment + systemd supervision.
-- `scripts/setup-comfyui.ps1`: One-command Windows PowerShell helper for installing and launching a local ComfyUI image/video generation worker alongside the **Automation Control** Desktop App.
-- Multilingual documentation (`README.md`, `README.fa.md`, `README.de.md`, `README.ru.md`, `README.zh.md`).
+- Multilingual product documentation and the [license](LICENSE).
+- `assets/` for documentation images and `downloads/` for files and their recorded checksums.
+- `scripts/`, `install.ps1` and `install.sh` for setup helpers; the included integration code is separate from the hosted control plane.
 
-> Commercial SaaS multi-tenant control plane internals and billing engines remain hosted privately on `foxnext.online` and are not redistributed inside this public repository.
+The hosted control plane and billing implementation are not part of this repository. Public visibility does not grant a license to modify or redistribute the product.

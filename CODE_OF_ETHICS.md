@@ -1,14 +1,13 @@
 # Code of Ethics — Fox Next Automation Control
 
-**Fox Next** builds **Automation Control** and **Smart Support Bot** to empower creators, businesses, and independent operators with transparent, human-supervised multi-agent automation.
+**Fox Next** builds **Automation Control (ACFN)** to empower creators, businesses, and independent operators with transparent, human-supervised multi-agent automation.
 
 ## Core Principles
 
 1. **Human Accountability First**
    - High-impact operations (payments, licensing, external public posts, server infrastructure commands) enforce Human-in-the-Loop (HITL) checkpoints and explicit operator consent.
 2. **Privacy & Data Minimization**
-   - Ephemeral media uploads used for scheduled social publishing are automatically deleted immediately after dispatch or swept after 24 hours.
-   - Users maintain full ownership of their data with one-click encrypted `.fnbackup` portability between Cloud and Local-First Desktop deployments.
+   - Use only the information needed for the requested work. Keep credential handling and personal data separate from ordinary chat.
 3. **Zero Unauthorized Credential Harvesting**
    - Agents never ask users to paste secret keys into plain LLM prompts; secure inline Vault forms isolate secrets from model inference logs.
 4. **Synthetic Media Transparency & Audio Integrity**
