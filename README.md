@@ -4,6 +4,8 @@
 
 # Automation Control (ACFN) by Fox Next
 
+Register each public HTTPS site once under **Settings → Website**. The SEO allowance is shared across all sites in your workspace: Free **50**, Basic **300**, Pro **600**, Pro Plus **900** pages per month. Public analysis does not connect a store; store setup requires verification of that exact domain. In **Social media accounts**, saving a public link does not grant permission to reply or publish.
+
 Version **1.0.0**
 
 ACFN gives businesses one workspace to create content, manage social channels, and answer customer questions using their own business information and catalog.

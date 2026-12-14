@@ -4,6 +4,8 @@
 
 # Automation Control (ACFN) von Fox Next
 
+Registrieren Sie jede öffentliche HTTPS-Website einmal unter **Einstellungen → Website**. Das monatliche SEO-Kontingent gilt für alle Websites eines Arbeitsbereichs zusammen: Free **50**, Basic **300**, Pro **600**, Pro Plus **900** Seiten. Eine öffentliche Analyse verbindet keinen Shop; für die Einrichtung muss genau diese Domain bestätigt sein. Ein gespeicherter öffentlicher Link unter **Social-Media-Konten** erteilt keine Berechtigung zum Antworten oder Veröffentlichen.
+
 Version **1.0.0**
 
 ACFN bietet Unternehmen einen Arbeitsbereich, in dem sie Inhalte erstellen, Social-Media-Kanäle verwalten und Kundenfragen anhand ihrer eigenen Geschäftsdaten und ihres Katalogs beantworten können.
