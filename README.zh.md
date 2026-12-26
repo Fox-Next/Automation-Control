@@ -28,7 +28,7 @@ Automation Control 是面向企业的工作空间，用于协调八个 AI 智能
 
 ## 支持的平台与集成
 
-支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、Reddit 和 Facebook 八个平台。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 支持两个可操作账号：Telegram 和 Instagram 各最多一个。Basic、Pro、Pro Plus 和 Lifetime 均支持总计最多八个社交账号，其中 Telegram 最多两个，具体操作受平台权限限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。尚未提供公开开发者 API 文档。
+支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、TikTok 和 Facebook 八个平台。Facebook、Instagram、YouTube、LinkedIn 和 TikTok 通过各平台的开发者应用一键登录账号进行连接，无需手动输入 API 密钥。Telegram 使用机器人令牌连接；X (Twitter) 和 WhatsApp 使用基于 API 的连接。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 支持两个可操作账号：Telegram 和 Instagram 各最多一个。Basic、Pro、Pro Plus 和 Lifetime 均支持总计最多八个社交账号，其中 Telegram 最多两个，具体操作受平台权限限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。尚未提供公开开发者 API 文档。
 
 [连接与支持的平台](https://foxnext.online/zh/integrations.html)
 
