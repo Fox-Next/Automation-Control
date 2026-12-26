@@ -1,0 +1,88 @@
+[English](README.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md) | [Türkçe](README.tr.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [O‘zbekcha](README.uz.md) | [Bahasa Indonesia](README.id.md) | [فارسی](README.fa.md)
+
+<p align="center"><img src="assets/foxnext-logo.png" alt="Fox Next" width="88" /></p>
+
+# Fox Next tomonidan yaratilgan Automation Control (ACFN)
+
+Automation Control — biznes uchun sakkizta sunʼiy intellekt agentini muvofiqlashtirish, kontent yaratish va tekshirish, ulangan veb-saytlar, doʻkonlar, ijtimoiy kanallar va mijozlar bilan muloqotni boshqarish, katalog va buyurtmalarni kuzatish ish muhiti. Mahsulot versiyasi **1.0.0**. Amallar nashr, tarif, tasdiqlangan ulanish va ish muhiti ruxsatlariga bogʻliq.
+
+[Mahsulot rasmiy sayti](https://foxnext.online/uz/) · [Veb-ish muhiti](https://app.foxnext.online/) · [Yuklab olish](https://foxnext.online/uz/download.html)
+
+## Imkoniyatlar
+
+- Biznes maʼlumotlari, manbalar ustuvorligi, tekshirilgan mahsulot variantlari, zaxira, narx va xarid havolalarini katalogda saqlang; buyurtma va qoldiq maʼlumotlari uchun mos doʻkon yoki omborni ulang.
+- Bitta agent yoki yigʻilish xonasida guruh bilan ishlang; biznes kontekstini saqlang, rejalarni koʻrib chiqing va sezgir amallarni tasdiqlang.
+- Tarifga mos rasm, banner, logotip va video qoralamalarini yarating va koʻrib chiqing, cheklangan kampaniya turkumlarini tayyorlang. Tekshiruvdan keyin vakolatli hisob va nashr vaqtini tanlang.
+- Ochiq HTTPS veb-saytlarini SEO tahlil qiling, har saytni bir marta roʻyxatdan oʻtkazing. Doʻkonni tasdiqlash va oʻzgartirish vakolati alohida.
+
+## Sakkizta agent
+
+- **TiTil** — Ishni muvofiqlashtiradi, rejalaydi va tegishli mutaxassisni tanlaydi.
+- **Knowledge** — Tekshirilgan biznes maʼlumotlari, manbalar va katalogni tartiblaydi.
+- **Sales** — Mahsulot variantlarini tasdiqlangan narx bilan moslaydi, mijoz soʻrovlari va buyurtmalariga yordam beradi.
+- **Support** — Sozlash, ulanish xatolari va mijozga javob berishni tekshiradi.
+- **Platform** — Vakolatli platforma va qurilma ulanishlarini diagnostika qiladi.
+- **Finance** — Pul oʻtkazmasini boshlamasdan tarif sarfi, buyurtma va toʻlov holatini tekshiradi.
+- **Marketing** — Kampaniyalarni rejalaydi, ijtimoiy tahlillarni koʻrib chiqadi va nashrga tayyorlaydi.
+- **Designer** — Vizual material, media qoralama va vaqt chiziqlarini yaratadi va koʻrib chiqadi.
+
+## Qoʻllanadigan platformalar va integratsiyalar
+
+Sakkiz platforma qoʻllanadi: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit va Facebook. Ochiq profil havolasi amaliy hisob ulanishi emas. Har amal uchun hisob vakolati va tegishli ruxsatlar zarur; barcha platformalar hamma javob, tahlil yoki nashr turlarini qoʻllamaydi. Free — bitta Telegram yoki Instagram hisobi; pullik Cloud — jami oʻntagacha; Lifetime — jami yigirmatagacha, platforma cheklovlariga muvofiq. Mos pullik/Lifetime hisoblari Google Driveʼni alohida ulashi mumkin; Google orqali kirish Drive ruxsatini bermaydi. Elektron pochta, ish stoli brauzer kengaytmalari, AI provayder/model sozlamalari va qoʻllanadigan MCP vositalari tarif, nashr va vakolatga bogʻliq. v1 uchun ochiq dasturchi API hujjatlashtirilmagan.
+
+[Ulanishlar va qoʻllanadigan platformalar](https://foxnext.online/uz/integrations.html)
+
+## Tariflar va nashrlar
+
+| Imkoniyat | Free | Basic | Pro | Pro Plus | Lifetime |
+| --- | --- | --- | --- | --- | --- |
+| Narx (USD) | $0 | $5/oy / $50/yil | $12/oy / $120/yil | $19/oy / $190/yil | $49 (bir marta) |
+| Oylik AI tokenlari | 10M | 20M | 50M | 75M | Oʻz resurslari/API |
+| Saqlash joyi | 20 MB | 200 MB | 200 MB | 200 MB | Oʻz resurslari/API |
+| Ulangan veb-saytlar | 1 | 10 | 10 | 10 | 10 |
+| Oylik SEO sahifalari (umumiy) | 50 | 300 | 600 | 900 | Umumiy oylik cheklov yoʻq (tasdiqlangan shaxsiy nashr) |
+| Ijtimoiy hisoblar | 1 | 10 | 10 | 10 | 20 |
+| Pochta hisoblari | 0 | 1 | 3 | 3 | 3 |
+| Kunlik kampaniya qoralamalari | 5 | 15 | 30 | 60 | 60 |
+| Videoning maksimal davomiyligi | Mavjud emas | 30 soniya | 90 soniya | 180 soniya | Oʻz resurslari/API |
+
+Ochiq tarif siyosati 2026-12-26 kuni tekshirildi. Haqiqiy hisob kvotasi amaldagi huquq va foydalanish davriga ham bogʻliq; mavjud qoldiqni ish muhitida tekshiring.
+
+Free doimiy tarif, sinov emas. Pullik Cloud tariflari foydalanish davrlari va saqlash kvotalariga ega. Free video yaratmaydi. Ish stoli brauzer kengaytmasi va Android video yaratishni qoʻllaydi; Windows majburiy emas. Mobil brauzer video yaratishni qoʻllamaydi. Media ishlovi tarif, mos uskuna va sozlangan xizmatlarga bogʻliq. Lifetime shaxsiy server uchun litsenziyadir, Cloud obunasi emas. Foydalanuvchi oʻzi AI API va modelni tanlaydi, xarid qiladi va uskunani taʼminlaydi; sifat va xarajat shu tanlovlarga bogʻliq. Fox Next uchinchi tomon APIʼlarining sifati, narxi, uzilishi yoki ishlashi uchun javobgar emas; API provayderiga murojaat qiling. Barcha tariflarda ACFN dasturiy taʼminotiga yordam bir xil. Rasmiy chiqarish tasdigʻigacha yuklab olish havolalari oʻchirilgan.
+
+Shaxsiy API (BYOK) Basic, Pro, Pro Plus va Lifetimeʼda mavjud, Freeʼda emas. Mos ish muhitida ikkitagacha maxsus agent sozlanishi mumkin; ular ruxsat etilgan vosita va maʼlumotlar bilan cheklangan, himoyalangan asosiy agent huquqlarini olmaydi. Kampaniya turkumida 1000 tagacha qoralama soʻralishi mumkin; kunlik oʻtkazuvchanlik va provayder/tarif cheklovlari amal qiladi.
+
+[Tariflar](https://foxnext.online/uz/plans.html) · [Tariflarning toʻliq grafik taqqoslanishi](https://foxnext.online/uz/plan-comparison.html)
+
+## Arxitektura va xavfsizlik
+
+Joylashtirilgan veb-ish muhiti, Windows va Android ilovalari va shaxsiy Linux serverlari agent ish muhitiga kirish beradi. Agentlar biznes bilimlari, ruxsatlar, saqlash va xotiradan foydalanadi; kontent tayyorlanadi, tekshiriladi va faqat vakolatli kanallardan yetkaziladi. Ogʻir media ishlovi joylashtirilgan boshqaruv serverida emas, sozlangan API provayderlar yoki foydalanuvchi resurslarida bajariladi. Ish muhitlari ajratilgan; maxfiy maʼlumotni faqat moʻljallangan sozlash oynasiga kiriting, ochiq issue yoki chatga emas. Sezgir amallar tegishli tasdiq yoki egasi ruxsat bergan jarayonni talab qiladi. Google Drive va amaliy ijtimoiy/doʻkon ulanishlari alohida vakolat talab qiladi.
+
+[Oʻrnatish va tizim mosligi](https://foxnext.online/uz/system-requirements.html) · [Arxitektura, xavfsizlik va texnik hujjatlar](https://foxnext.online/uz/technical-documentation.html)
+
+## Ishni boshlash
+
+1. Rasmiy ish muhitini oching, kiring va nashrni tanlang. Shaxsiy server yoki oʻrnatilgan ilovalar uchun rasmiy qoʻllanma va faollashtirilgach tekshirilgan yuklab olish manzilidan foydalaning.
+2. Biznes maʼlumotlari va ishonchli manbalarni qoʻshing; katalog, narxlar va qoldiqni sozlang.
+3. Haqiqiy hisob yoki tasdiqlangan doʻkon domenini ulang, ruxsatlarni tekshiring; agentni tanlang, vazifa bering va natijani koʻrib chiqing.
+4. Bir qoralama yarating, tekshiring va vakolatli nashr manzilini tanlang. Katta ishlar oldidan tarif kvotalari va saqlash joyini tekshiring.
+
+## Mahsulot skrinshotlari
+
+[![ACFN haqiqiy interfeysi — Boshqaruv paneli](https://foxnext.online/assets/img/app-v1/dashboard-20261223-en.png)](https://foxnext.online/uz/program-images.html)
+
+[![ACFN haqiqiy interfeysi — Sozlamalar](https://foxnext.online/assets/img/app-v1/settings-20261222-en.png)](https://foxnext.online/uz/program-images.html)
+
+[![ACFN haqiqiy interfeysi — Yigʻilish xonasi](https://foxnext.online/assets/img/app-v1/meeting-20261223-en.png)](https://foxnext.online/uz/program-images.html)
+
+## Rasmiy hujjatlar
+
+- [Foydalanuvchi qoʻllanmasi](https://foxnext.online/docs/uz/)
+- [Tariflarning toʻliq grafik taqqoslanishi](https://foxnext.online/uz/plan-comparison.html)
+- [Ulanishlar va qoʻllanadigan platformalar](https://foxnext.online/uz/integrations.html)
+- [Oʻrnatish va tizim mosligi](https://foxnext.online/uz/system-requirements.html)
+- [Arxitektura, xavfsizlik va texnik hujjatlar](https://foxnext.online/uz/technical-documentation.html)
+- [Arxitektura](ARCHITECTURE.md)
+- [Xavfsizlik](SECURITY.md)
+- [Axloq kodeksi](CODE_OF_ETHICS.md)
+- [Litsenziya](LICENSE)

@@ -1,43 +1,88 @@
-[English](README.md) | [فارسی](README.fa.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md)
+[English](README.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md) | [Türkçe](README.tr.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [O‘zbekcha](README.uz.md) | [Bahasa Indonesia](README.id.md) | [فارسی](README.fa.md)
 
 <p align="center"><img src="assets/foxnext-logo.png" alt="Fox Next" width="88" /></p>
 
-# Automation Control（ACFN），由 Fox Next 开发
+# Fox Next 的 Automation Control (ACFN)
 
-在**设置 → 网站**中为每个公开 HTTPS 网站登记一次。工作区内所有网站共享每月 SEO 页数额度：Free **50**、Basic **300**、Pro **600**、Pro Plus **900**。公开分析不会连接网店；配置网店必须验证该网店的确切域名。在**社交媒体账号**中保存公开链接并不授予回复或发布权限。
+Automation Control 是面向企业的工作空间，用于协调八个 AI 智能体、创建和审核内容、管理已连接的网站、商店、社交渠道与客户沟通，并跟踪商品目录和订单。产品版本为 **1.0.0**。可用操作取决于版本、套餐、已验证的连接和工作空间权限。
 
-版本 **1.0.0**
-
-ACFN 为企业提供统一的工作空间，用于制作内容、管理社交渠道，并根据企业自己的资料和商品目录回答客户问题。
-
-[官方网站](https://foxnext.net/) · [网页工作空间](https://app.foxnext.online/) · [下载](https://foxnext.net/en/download.html)
+[产品官方网站](https://foxnext.online/zh/) · [Web 工作空间](https://app.foxnext.online/) · [下载](https://foxnext.online/zh/download.html)
 
 ## 主要功能
 
-- 与智能体单独对话，或在同一会议中协作。在支持的界面中可使用文字或语音。
-- 在同一工作空间管理网站、目录、已连接的账号和业务目标。回复与内容发布权限分别管理。
-- 在创作工作室制作和审核内容，再选择发布渠道和时间。
-- 可使用网页工作空间、Windows 桌面端或 Android 客户端。自托管安装适用相应的许可条款。
+- 维护企业信息、来源优先级以及经过验证的商品规格、库存、价格和购买链接；连接兼容商店或仓储以查询订单与库存。
+- 与单个智能体对话或在会议室中协作；保留业务背景、审核工作计划并确认敏感操作。
+- 在符合套餐条件时创建和审核图片、横幅、标志与视频草稿，准备有限数量的营销活动草稿；审核后选择授权账号及发布时间。
+- 对公开 HTTPS 网站执行 SEO 分析，每个网站只需登记一次。商店验证与执行修改的权限是独立的。
 
-## 智能体
+## 八个智能体
 
-TiTil、知识库、销售、技术支持、基础设施、财务、营销、设计师
+- **TiTil** — 协调工作、制定计划并选择合适的专家。
+- **Knowledge** — 整理经过验证的企业信息、来源和商品目录。
+- **Sales** — 匹配产品规格及已验证的价格，协助处理客户咨询和订单。
+- **Support** — 排查设置、连接错误以及客户回复问题。
+- **Platform** — 诊断已授权的平台和设备连接。
+- **Finance** — 检查套餐使用情况、订单和支付状态，不发起资金转账。
+- **Marketing** — 规划营销活动、审核社交分析并准备发布。
+- **Designer** — 创建和审核视觉素材、媒体草稿及视频时间线。
 
-## 套餐
+## 支持的平台与集成
 
-| 套餐 | 价格 |
-| --- | --- |
-| Free | $0 |
-| Basic | $5/mo ($50/yr) |
-| Pro | $12/mo ($120/yr) |
-| Pro Plus | $19/mo ($190/yr) |
-| Lifetime | $49 (一次性) |
+支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、Reddit 和 Facebook 八个平台。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 仅支持一个 Telegram 或 Instagram 账号；付费 Cloud 总计最多十个，Lifetime 最多二十个，均受单个平台限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。v1 尚未提供公开开发者 API 文档。
 
-Free 是长期可用的免费套餐，不是限时试用。它提供最多 20 MB 的存储空间，并遵循免费套餐的使用额度。付费套餐提供更高的额度和更多功能。
+[连接与支持的平台](https://foxnext.online/zh/integrations.html)
 
-## 文档
+## 套餐与版本
 
+| 功能 | Free | Basic | Pro | Pro Plus | Lifetime |
+| --- | --- | --- | --- | --- | --- |
+| 价格（美元） | $0 | $5/月 / $50/年 | $12/月 / $120/年 | $19/月 / $190/年 | $49 (一次性) |
+| 每月 AI 令牌 | 10M | 20M | 50M | 75M | 自有资源/API |
+| 存储 | 20 MB | 200 MB | 200 MB | 200 MB | 自有资源/API |
+| 连接网站 | 1 | 10 | 10 | 10 | 10 |
+| 每月 SEO 页面（共享） | 50 | 300 | 600 | 900 | 无共享月度配额（经验证的个人版本） |
+| 社交账号 | 1 | 10 | 10 | 10 | 20 |
+| 电子邮件账号 | 0 | 1 | 3 | 3 | 3 |
+| 每日活动草稿 | 5 | 15 | 30 | 60 | 60 |
+| 最长视频时长 | 不可用 | 30 秒 | 90 秒 | 180 秒 | 自有资源/API |
+
+公开定价政策核查日期：2026-12-26。实际账号额度还受当前资格和使用时间窗口影响；可用余额以工作空间显示为准。
+
+Free 为长期套餐，非试用。付费 Cloud 套餐受使用时间窗口和存储配额限制。Free 不提供视频生成。桌面浏览器扩展和 Android 支持视频生成，无须强制安装 Windows；移动浏览器不支持视频生成。媒体处理取决于套餐、兼容硬件和配置的服务。Lifetime 是授权的个人服务器版本，而非云订阅。用户自行选择购买 AI API 和模型并提供硬件，输出质量和运行成本取决于这些选择。Fox Next 不对第三方 API 的质量、费用、中断或运行负责，相关问题应联系 API 提供商。所有套餐的 ACFN 软件支持相同。下载链接在正式发布获准前保持禁用。
+
+自带 API（BYOK）适用于 Basic、Pro、Pro Plus 和 Lifetime，Free 不适用。符合条件的工作空间最多可配置两个自定义智能体；它们仅能访问允许的工具和信息，不继承受保护的核心智能体权限。每批营销活动可请求最多 1000 份草稿，但受每日处理量及实际提供商和套餐限制。
+
+[套餐](https://foxnext.online/zh/plans.html) · [完整图形化套餐比较](https://foxnext.online/zh/plan-comparison.html)
+
+## 架构与安全
+
+托管网络工作空间、Windows 和 Android 客户端以及个人 Linux 服务器均可访问智能体工作空间。智能体使用业务知识、权限、存储和记忆；内容先创建审核，再通过授权渠道交付。重型媒体处理使用已配置的提供商 API 或用户资源，而非托管控制服务器。工作空间相互隔离；凭证应仅在专用设置页面输入，切勿在公开 issue 或聊天中分享。敏感操作需要相应批准或所有者授权流程。Google Drive、社交媒体及商店的操作连接均需独立授权。
+
+[安装与系统兼容性](https://foxnext.online/zh/system-requirements.html) · [架构、安全与技术文档](https://foxnext.online/zh/technical-documentation.html)
+
+## 快速入门
+
+1. 打开官方工作空间并登录，选择相应版本。个人服务器及安装版客户端请遵循官方指南，待下载启用后使用已验证的下载地址。
+2. 添加业务信息和可信来源，设置商品目录、价格与库存。
+3. 连接实际账号或已验证的商店域名，检查权限；选择智能体、定义任务并审核结果。
+4. 创建并审核一份草稿，再选择已授权的发布目标。批量任务前查看套餐配额及存储。
+
+## 真实产品截图
+
+[![ACFN 真实界面 — 仪表板](https://foxnext.online/assets/img/app-v1/dashboard-20261223-en.png)](https://foxnext.online/zh/program-images.html)
+
+[![ACFN 真实界面 — 设置](https://foxnext.online/assets/img/app-v1/settings-20261222-en.png)](https://foxnext.online/zh/program-images.html)
+
+[![ACFN 真实界面 — 会议室](https://foxnext.online/assets/img/app-v1/meeting-20261223-en.png)](https://foxnext.online/zh/program-images.html)
+
+## 官方文档
+
+- [用户指南](https://foxnext.online/docs/zh/)
+- [完整图形化套餐比较](https://foxnext.online/zh/plan-comparison.html)
+- [连接与支持的平台](https://foxnext.online/zh/integrations.html)
+- [安装与系统兼容性](https://foxnext.online/zh/system-requirements.html)
+- [架构、安全与技术文档](https://foxnext.online/zh/technical-documentation.html)
 - [架构](ARCHITECTURE.md)
 - [安全](SECURITY.md)
-- [道德准则](CODE_OF_ETHICS.md)
-- [许可](LICENSE)
+- [伦理准则](CODE_OF_ETHICS.md)
+- [许可证](LICENSE)

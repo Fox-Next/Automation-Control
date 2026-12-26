@@ -1,0 +1,88 @@
+[English](README.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md) | [Türkçe](README.tr.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [O‘zbekcha](README.uz.md) | [Bahasa Indonesia](README.id.md) | [فارسی](README.fa.md)
+
+<p align="center"><img src="assets/foxnext-logo.png" alt="Fox Next" width="88" /></p>
+
+# Automation Control (ACFN) oleh Fox Next
+
+Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen AI, membuat dan meninjau konten, mengelola situs web, toko, kanal sosial dan percakapan pelanggan yang terhubung, serta memantau katalog dan pesanan. Versi produk adalah **1.0.0**. Operasi yang tersedia bergantung pada edisi, paket, koneksi terverifikasi dan izin ruang kerja.
+
+[Situs produk resmi](https://foxnext.online/id/) · [Ruang kerja web](https://app.foxnext.online/) · [Unduhan](https://foxnext.online/id/download.html)
+
+## Kemampuan utama
+
+- Pelihara informasi bisnis, prioritas sumber, varian produk, stok, harga dan tautan pembelian yang terverifikasi dalam katalog; hubungkan toko atau gudang yang kompatibel untuk membaca data pesanan dan persediaan.
+- Bekerja dengan satu agen atau beberapa agen di ruang rapat; pertahankan konteks bisnis, tinjau rencana kerja dan setujui tindakan sensitif.
+- Buat dan tinjau draf gambar, banner, logo dan video sesuai kelayakan; siapkan batch kampanye terbatas. Pilih akun berizin dan jadwal publikasi setelah ditinjau.
+- Analisis SEO situs HTTPS publik; daftarkan setiap situs sekali. Verifikasi toko dan izin perubahan operasional merupakan proses terpisah.
+
+## Delapan agen
+
+- **TiTil** — Mengoordinasikan pekerjaan, merencanakan tugas dan memilih spesialis.
+- **Knowledge** — Menata informasi bisnis, sumber, dan catatan katalog terverifikasi.
+- **Sales** — Mencocokkan varian produk dengan harga terverifikasi, membantu pertanyaan dan pesanan pelanggan.
+- **Support** — Menangani masalah konfigurasi, koneksi dan perilaku respons pelanggan.
+- **Platform** — Mendiagnosis koneksi platform dan perangkat yang berizin.
+- **Finance** — Meninjau penggunaan paket, pesanan dan status pembayaran tanpa memulai transfer dana.
+- **Marketing** — Merencanakan kampanye, meninjau analitik sosial dan menyiapkan publikasi.
+- **Designer** — Membuat dan meninjau visual, draf media dan linimasa.
+
+## Platform dan integrasi yang didukung
+
+Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit dan Facebook. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan satu akun Telegram atau Instagram; Cloud berbayar hingga sepuluh total dan Lifetime hingga dua puluh, dengan batas tiap platform. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi untuk v1.
+
+[Koneksi dan platform yang didukung](https://foxnext.online/id/integrations.html)
+
+## Paket dan edisi
+
+| Fitur | Free | Basic | Pro | Pro Plus | Lifetime |
+| --- | --- | --- | --- | --- | --- |
+| Harga (USD) | $0 | $5/bulan / $50/tahun | $12/bulan / $120/tahun | $19/bulan / $190/tahun | $49 (sekali bayar) |
+| Token AI per bulan | 10M | 20M | 50M | 75M | Sumber daya/API sendiri |
+| Penyimpanan | 20 MB | 200 MB | 200 MB | 200 MB | Sumber daya/API sendiri |
+| Situs web terhubung | 1 | 10 | 10 | 10 | 10 |
+| Halaman SEO bulanan (bersama) | 50 | 300 | 600 | 900 | Tidak ada batas bulanan bersama (edisi pribadi terverifikasi) |
+| Akun media sosial | 1 | 10 | 10 | 10 | 20 |
+| Akun email | 0 | 1 | 3 | 3 | 3 |
+| Draf kampanye harian | 5 | 15 | 30 | 60 | 60 |
+| Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 180 detik | Sumber daya/API sendiri |
+
+Kebijakan harga publik diperiksa 26-12-2026. Kuota akun sebenarnya juga bergantung pada kelayakan dan jendela penggunaan saat ini; lihat ruang kerja untuk saldo yang tersedia.
+
+Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki jendela penggunaan dan kuota penyimpanan. Free tidak menyediakan pembuatan video. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
+
+API pribadi (BYOK) tersedia untuk Basic, Pro, Pro Plus dan Lifetime, bukan Free. Hingga dua agen khusus per ruang kerja dapat dikonfigurasi jika memenuhi syarat; aksesnya dibatasi pada alat dan informasi yang diizinkan, tanpa mewarisi hak agen inti yang dilindungi. Batch kampanye dapat meminta hingga 1.000 draf, sesuai kapasitas harian serta batas penyedia/paket.
+
+[Paket](https://foxnext.online/id/plans.html) · [Perbandingan grafis lengkap paket](https://foxnext.online/id/plan-comparison.html)
+
+## Arsitektur dan keamanan
+
+Ruang kerja web yang dihosting, klien Windows dan Android, serta server Linux pribadi menyediakan akses ke ruang kerja agen. Agen menggunakan pengetahuan bisnis, izin, penyimpanan dan memori; konten disiapkan, ditinjau, lalu dikirim melalui kanal berizin. Pemrosesan media berat memakai API penyedia terkonfigurasi atau sumber daya pengguna, bukan server kontrol yang dihosting. Ruang kerja terisolasi; masukkan kredensial hanya di layar konfigurasi yang sesuai, bukan di issue publik atau chat. Tindakan sensitif memerlukan persetujuan terkait atau alur yang diotorisasi pemilik. Google Drive serta koneksi sosial/toko operasional membutuhkan otorisasi terpisah.
+
+[Instalasi dan kompatibilitas sistem](https://foxnext.online/id/system-requirements.html) · [Arsitektur, keamanan dan dokumentasi teknis](https://foxnext.online/id/technical-documentation.html)
+
+## Memulai
+
+1. Buka ruang kerja resmi, masuk dan pilih edisi. Untuk server pribadi atau klien terinstal, ikuti panduan resmi dan alamat unduhan terverifikasi saat diaktifkan.
+2. Tambahkan informasi bisnis dan sumber tepercaya; atur katalog, harga dan stok.
+3. Hubungkan akun sebenarnya atau domain toko terverifikasi, periksa izin. Pilih agen, tentukan tugas dan tinjau hasilnya.
+4. Buat satu draf, periksa lalu pilih tujuan publikasi yang diotorisasi. Periksa kuota paket dan penyimpanan sebelum pekerjaan besar.
+
+## Tangkapan layar produk
+
+[![Antarmuka ACFN yang sebenarnya — Dasbor](https://foxnext.online/assets/img/app-v1/dashboard-20261223-en.png)](https://foxnext.online/id/program-images.html)
+
+[![Antarmuka ACFN yang sebenarnya — Pengaturan](https://foxnext.online/assets/img/app-v1/settings-20261222-en.png)](https://foxnext.online/id/program-images.html)
+
+[![Antarmuka ACFN yang sebenarnya — Ruang rapat](https://foxnext.online/assets/img/app-v1/meeting-20261223-en.png)](https://foxnext.online/id/program-images.html)
+
+## Dokumentasi resmi
+
+- [Panduan pengguna](https://foxnext.online/docs/id/)
+- [Perbandingan grafis lengkap paket](https://foxnext.online/id/plan-comparison.html)
+- [Koneksi dan platform yang didukung](https://foxnext.online/id/integrations.html)
+- [Instalasi dan kompatibilitas sistem](https://foxnext.online/id/system-requirements.html)
+- [Arsitektur, keamanan dan dokumentasi teknis](https://foxnext.online/id/technical-documentation.html)
+- [Arsitektur](ARCHITECTURE.md)
+- [Keamanan](SECURITY.md)
+- [Kode etik](CODE_OF_ETHICS.md)
+- [Lisensi](LICENSE)

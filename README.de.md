@@ -1,43 +1,88 @@
-[English](README.md) | [فارسی](README.fa.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md)
+[English](README.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [简体中文](README.zh.md) | [Türkçe](README.tr.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [O‘zbekcha](README.uz.md) | [Bahasa Indonesia](README.id.md) | [فارسی](README.fa.md)
 
 <p align="center"><img src="assets/foxnext-logo.png" alt="Fox Next" width="88" /></p>
 
 # Automation Control (ACFN) von Fox Next
 
-Registrieren Sie jede öffentliche HTTPS-Website einmal unter **Einstellungen → Website**. Das monatliche SEO-Kontingent gilt für alle Websites eines Arbeitsbereichs zusammen: Free **50**, Basic **300**, Pro **600**, Pro Plus **900** Seiten. Eine öffentliche Analyse verbindet keinen Shop; für die Einrichtung muss genau diese Domain bestätigt sein. Ein gespeicherter öffentlicher Link unter **Social-Media-Konten** erteilt keine Berechtigung zum Antworten oder Veröffentlichen.
+Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten zu koordinieren, Inhalte zu erstellen und zu prüfen, verbundene Websites, Shops, soziale Kanäle und Kundenkommunikation zu verwalten sowie Katalog- und Bestelldaten im Blick zu behalten. Produktversion: **1.0.0**. Die verfügbaren Aktionen hängen von Edition, Tarif, bestätigten Verbindungen und Arbeitsbereichsberechtigungen ab.
 
-Version **1.0.0**
-
-ACFN bietet Unternehmen einen Arbeitsbereich, in dem sie Inhalte erstellen, Social-Media-Kanäle verwalten und Kundenfragen anhand ihrer eigenen Geschäftsdaten und ihres Katalogs beantworten können.
-
-[Offizielle Website](https://foxnext.net/) · [Web-Arbeitsbereich](https://app.foxnext.online/) · [Downloads](https://foxnext.net/en/download.html)
+[Offizielle Produktwebsite](https://foxnext.online/de/) · [Web-Arbeitsbereich](https://app.foxnext.online/) · [Downloads](https://foxnext.online/de/download.html)
 
 ## Funktionen
 
-- Mit Agenten einzeln oder in einer gemeinsamen Besprechung chatten. Wo verfügbar, sind Text und Sprache möglich.
-- Website, Katalog, verbundene Konten und Geschäftsziele zentral verwalten. Berechtigungen zum Antworten und Veröffentlichen werden getrennt vergeben.
-- Inhalte im Studio erstellen und prüfen, dann Kanäle und Zeitpunkt auswählen.
-- Den Web-Arbeitsbereich, die Windows-Anwendung oder den Android-Client nutzen. Für selbst gehostete Installationen gilt die jeweilige Lizenz.
+- Pflegen Sie Unternehmensdaten, Quellenprioritäten sowie überprüfte Varianten, Preise, Bestände und Kauflinks im Katalog. Verbinden Sie kompatible Shops oder Lager zur Abfrage von Bestell- und Bestandsdaten.
+- Arbeiten Sie mit einem Agenten oder im gemeinsamen Besprechungsraum. Nutzen Sie das Unternehmenswissen, prüfen Sie Arbeitspläne und bestätigen Sie sensible Aktionen.
+- Erstellen und prüfen Sie je nach Tarif Bild-, Banner-, Logo- und Videoentwürfe sowie begrenzte Kampagnenserien. Wählen Sie erst nach der Prüfung das autorisierte Konto und den Veröffentlichungszeitpunkt.
+- Analysieren Sie öffentliche HTTPS-Websites für SEO und registrieren Sie jede Website einmal. Shop-Verifizierung und Änderungsberechtigung sind separate Vorgänge.
 
-## Agenten
+## Acht Agenten
 
-TiTil · Wissensbasis · Vertrieb · Support · Plattform · Finanzen · Marketing · Design
+- **TiTil** — Arbeit koordinieren, Aufgaben planen und Spezialisten auswählen.
+- **Knowledge** — Geprüfte Unternehmensinformationen, Quellen und Katalogeinträge organisieren.
+- **Sales** — Produkte und Varianten mit bestätigten Preisen zuordnen und bei Kundenanfragen und Bestellungen helfen.
+- **Support** — Einrichtung, Verbindungsfehler und Kundenantworten untersuchen.
+- **Platform** — Autorisierte Plattform- und Geräteverbindungen diagnostizieren.
+- **Finance** — Tarifverbrauch, Bestellungen und Zahlungsstatus prüfen, ohne Überweisungen einzuleiten.
+- **Marketing** — Kampagnen planen, Social-Media-Analysen prüfen und Veröffentlichungen vorbereiten.
+- **Designer** — Grafiken, Medienentwürfe und Zeitachsen erstellen und prüfen.
 
-## Tarife
+## Unterstützte Plattformen und Integrationen
 
-| Tarif | Preis |
-| --- | --- |
-| Free | $0 |
-| Basic | $5/mo ($50/yr) |
-| Pro | $12/mo ($120/yr) |
-| Pro Plus | $19/mo ($190/yr) |
-| Lifetime | $49 (einmalig) |
+Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit und Facebook. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free: ein Telegram- oder Instagram-Konto; kostenpflichtige Cloud: insgesamt bis zu zehn; Lifetime: insgesamt bis zu zwanzig, jeweils mit Plattformlimits. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist für v1 nicht dokumentiert.
 
-Free ist ein dauerhaft verfügbarer Tarif, keine Testversion. Er enthält bis zu 20 MB Speicherplatz und unterliegt den Nutzungsgrenzen des Free-Tarifs. Kostenpflichtige Tarife bieten höhere Limits und zusätzliche Funktionen.
+[Verbindungen und unterstützte Plattformen](https://foxnext.online/de/integrations.html)
 
-## Dokumentation
+## Tarife und Editionen
 
+| Merkmal | Free | Basic | Pro | Pro Plus | Lifetime |
+| --- | --- | --- | --- | --- | --- |
+| Preis (USD) | $0 | $5/Monat / $50/Jahr | $12/Monat / $120/Jahr | $19/Monat / $190/Jahr | $49 (einmalig) |
+| KI-Token pro Monat | 10M | 20M | 50M | 75M | Eigene Ressourcen/API |
+| Speicher | 20 MB | 200 MB | 200 MB | 200 MB | Eigene Ressourcen/API |
+| Verbundene Websites | 1 | 10 | 10 | 10 | 10 |
+| SEO-Seiten pro Monat (gemeinsam) | 50 | 300 | 600 | 900 | Kein gemeinsames Monatslimit (verifizierte persönliche Edition) |
+| Social-Media-Konten | 1 | 10 | 10 | 10 | 20 |
+| E-Mail-Konten | 0 | 1 | 3 | 3 | 3 |
+| Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 | 60 |
+| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 180 s | Eigene Ressourcen/API |
+
+Öffentliche Tarifregelung geprüft am 26.12.2026. Tatsächliche Kontingente hängen auch von aktueller Berechtigung und Nutzungsfenstern ab; das verfügbare Guthaben zeigt der Arbeitsbereich.
+
+Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Nutzungsfenster und Speicherlimits. Free bietet keine Videoerstellung. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
+
+Eine eigene API (BYOK) ist in Basic, Pro, Pro Plus und Lifetime verfügbar, nicht in Free. In berechtigten Arbeitsbereichen können bis zu zwei benutzerdefinierte Agenten eingerichtet werden; sie bleiben auf erlaubte Werkzeuge und Daten beschränkt und übernehmen keine geschützten Kernagentenrechte. Kampagnenserien können bis zu 1.000 Entwürfe anfordern, unter Beachtung der täglichen Kapazität sowie Anbieter- und Tariflimits.
+
+[Tarife](https://foxnext.online/de/plans.html) · [Vollständiger grafischer Tarifvergleich](https://foxnext.online/de/plan-comparison.html)
+
+## Architektur und Sicherheit
+
+Der gehostete Web-Arbeitsbereich, Windows- und Android-Clients sowie persönliche Linux-Server ermöglichen den Zugriff auf den Agenten-Arbeitsbereich. Agenten nutzen Unternehmenswissen, Berechtigungen, Speicher und Gedächtnis. Inhalte werden vorbereitet, geprüft und nur über autorisierte Kanäle ausgeliefert. Aufwendige Medienverarbeitung nutzt konfigurierte Anbieter-APIs oder Nutzerressourcen, nicht den gehosteten Kontrollserver. Arbeitsbereiche sind isoliert; Zugangsdaten gehören nur in die vorgesehenen Konfigurationsmasken, nicht in öffentliche Issues oder Chats. Sensible Aktionen erfordern die entsprechende Zustimmung oder einen vom Eigentümer autorisierten Ablauf. Google Drive und operative Social-/Shop-Verbindungen benötigen separate Autorisierung.
+
+[Installation und Systemkompatibilität](https://foxnext.online/de/system-requirements.html) · [Architektur, Sicherheit und technische Dokumentation](https://foxnext.online/de/technical-documentation.html)
+
+## Erste Schritte
+
+1. Offiziellen Arbeitsbereich öffnen, anmelden und Edition wählen. Für eigene Server oder installierte Clients die Anleitung und den verifizierten Download nutzen, sobald freigegeben.
+2. Unternehmensdaten und vertrauenswürdige Quellen hinzufügen; Katalog, Preise und Bestände pflegen.
+3. Das tatsächliche Konto oder die bestätigte Shop-Domain verbinden und Berechtigungen prüfen. Agenten wählen, Aufgabe definieren und Ergebnis prüfen.
+4. Einen Entwurf erstellen, kontrollieren und den autorisierten Zielkanal wählen. Vor größeren Aufträgen Tariflimits und Speicher prüfen.
+
+## Produktbilder
+
+[![Tatsächliche ACFN-Oberfläche — Übersicht](https://foxnext.online/assets/img/app-v1/dashboard-20261223-en.png)](https://foxnext.online/de/program-images.html)
+
+[![Tatsächliche ACFN-Oberfläche — Einstellungen](https://foxnext.online/assets/img/app-v1/settings-20261222-en.png)](https://foxnext.online/de/program-images.html)
+
+[![Tatsächliche ACFN-Oberfläche — Besprechungsraum](https://foxnext.online/assets/img/app-v1/meeting-20261223-en.png)](https://foxnext.online/de/program-images.html)
+
+## Offizielle Dokumentation
+
+- [Benutzerhandbuch](https://foxnext.online/docs/de/)
+- [Vollständiger grafischer Tarifvergleich](https://foxnext.online/de/plan-comparison.html)
+- [Verbindungen und unterstützte Plattformen](https://foxnext.online/de/integrations.html)
+- [Installation und Systemkompatibilität](https://foxnext.online/de/system-requirements.html)
+- [Architektur, Sicherheit und technische Dokumentation](https://foxnext.online/de/technical-documentation.html)
 - [Architektur](ARCHITECTURE.md)
 - [Sicherheit](SECURITY.md)
-- [Verhaltensgrundsätze](CODE_OF_ETHICS.md)
+- [Ethikkodex](CODE_OF_ETHICS.md)
 - [Lizenz](LICENSE)
