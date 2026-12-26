@@ -4,7 +4,7 @@
 
 # Automation Control (ACFN) oleh Fox Next
 
-Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen AI, membuat dan meninjau konten, mengelola situs web, toko, kanal sosial dan percakapan pelanggan yang terhubung, serta memantau katalog dan pesanan. Versi produk adalah **1.0.0**. Operasi yang tersedia bergantung pada edisi, paket, koneksi terverifikasi dan izin ruang kerja.
+Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen AI, membuat dan meninjau konten, mengelola situs web, toko, kanal sosial dan percakapan pelanggan yang terhubung, serta memantau katalog dan pesanan. Operasi yang tersedia bergantung pada edisi, paket, koneksi terverifikasi dan izin ruang kerja.
 
 [Situs produk resmi](https://foxnext.online/id/) · [Ruang kerja web](https://app.foxnext.online/) · [Unduhan](https://foxnext.online/id/download.html)
 
@@ -28,7 +28,7 @@ Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen
 
 ## Platform dan integrasi yang didukung
 
-Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit dan Facebook. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan satu akun Telegram atau Instagram; Cloud berbayar hingga sepuluh total dan Lifetime hingga dua puluh, dengan batas tiap platform. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi untuk v1.
+Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit dan Facebook. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan dua akun operasional: maksimal satu Telegram dan satu Instagram. Basic, Pro, Pro Plus dan Lifetime masing-masing mengizinkan hingga delapan akun sosial secara total, termasuk maksimal dua Telegram, sesuai izin platform. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi.
 
 [Koneksi dan platform yang didukung](https://foxnext.online/id/integrations.html)
 
@@ -37,16 +37,16 @@ Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter),
 | Fitur | Free | Basic | Pro | Pro Plus | Lifetime |
 | --- | --- | --- | --- | --- | --- |
 | Harga (USD) | $0 | $5/bulan / $50/tahun | $12/bulan / $120/tahun | $19/bulan / $190/tahun | $49 (sekali bayar) |
-| Token AI per bulan | 10M | 20M | 50M | 75M | Sumber daya/API sendiri |
-| Penyimpanan | 20 MB | 200 MB | 200 MB | 200 MB | Sumber daya/API sendiri |
+| Token AI per bulan | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | Sumber daya/API sendiri |
+| Penyimpanan | 20 MB | 200 MB | 200 MB | 200 MB | Penyimpanan sendiri (server atau Windows; tanpa penyimpanan cloud Fox Next) |
 | Situs web terhubung | 1 | 10 | 10 | 10 | 10 |
 | Halaman SEO bulanan (bersama) | 50 | 300 | 600 | 900 | Tidak ada batas bulanan bersama (edisi pribadi terverifikasi) |
-| Akun media sosial | 1 | 10 | 10 | 10 | 20 |
-| Akun email | 0 | 1 | 3 | 3 | 3 |
+| Akun media sosial | 2 | 8 | 8 | 8 | 8 |
+| Akun email | 0 | 1 | 2 | 3 | 3 |
 | Draf kampanye harian | 5 | 15 | 30 | 60 | 60 |
 | Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 180 detik | Sumber daya/API sendiri |
 
-Kebijakan harga publik diperiksa 26-12-2026. Kuota akun sebenarnya juga bergantung pada kelayakan dan jendela penggunaan saat ini; lihat ruang kerja untuk saldo yang tersedia.
+Kuota token AI terkelola ditentukan oleh [kebijakan harga publik resmi terkini](https://app.foxnext.online/api/public/pricing), bukan nilai tetap dalam dokumen ini. Ketersediaan aktual juga bergantung pada kelayakan akun dan jendela penggunaan; periksa saldo di ruang kerja.
 
 Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki jendela penggunaan dan kuota penyimpanan. Free tidak menyediakan pembuatan video. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
 

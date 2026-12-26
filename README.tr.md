@@ -4,7 +4,7 @@
 
 # Fox Next tarafından geliştirilen Automation Control (ACFN)
 
-Automation Control, işletmelerin sekiz yapay zekâ ajanını koordine etmesi, içerikleri oluşturup incelemesi, bağlı web sitelerini, mağazaları, sosyal kanalları ve müşteri görüşmelerini yönetmesi, katalog ve siparişleri izlemesi için bir çalışma alanıdır. Ürün sürümü **1.0.0**. İşlemler sürüme, plana, doğrulanmış bağlantılara ve çalışma alanı izinlerine bağlıdır.
+Automation Control, işletmelerin sekiz yapay zekâ ajanını koordine etmesi, içerikleri oluşturup incelemesi, bağlı web sitelerini, mağazaları, sosyal kanalları ve müşteri görüşmelerini yönetmesi, katalog ve siparişleri izlemesi için bir çalışma alanıdır. İşlemler sürüme, plana, doğrulanmış bağlantılara ve çalışma alanı izinlerine bağlıdır.
 
 [Resmî ürün sitesi](https://foxnext.online/tr/) · [Web çalışma alanı](https://app.foxnext.online/) · [İndirmeler](https://foxnext.online/tr/download.html)
 
@@ -28,7 +28,7 @@ Automation Control, işletmelerin sekiz yapay zekâ ajanını koordine etmesi, i
 
 ## Desteklenen platformlar ve entegrasyonlar
 
-Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit ve Facebook. Herkese açık profil bağlantısı, işlemsel hesap bağlantısı değildir. Her işlem için gerekli hesap yetkisini verin; her platform tüm yanıtlama, analiz veya yayınlama türlerini desteklemez. Free bir Telegram veya Instagram hesabı; ücretli Cloud toplam en fazla 10; Lifetime toplam en fazla 20 hesap destekler, platform sınırları saklıdır. Uygun ücretli/Lifetime hesapları Google Drive'ı ayrı bağlayabilir; Google ile giriş Drive erişimi sağlamaz. E-posta, masaüstü tarayıcı uzantıları, yapay zekâ sağlayıcısı/model yapılandırması ve desteklenen MCP araçları plan, sürüm ve izne bağlıdır. v1 için genel geliştirici API'si belgelenmemiştir.
+Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit ve Facebook. Herkese açık profil bağlantısı, işlemsel hesap bağlantısı değildir. Her işlem için gerekli hesap yetkisini verin; her platform tüm yanıtlama, analiz veya yayınlama türlerini desteklemez. Free iki işlemsel hesap destekler: en fazla bir Telegram ve bir Instagram hesabı. Basic, Pro, Pro Plus ve Lifetime ayrı ayrı toplam sekiz sosyal medya hesabına, bunlardan en fazla iki Telegram hesabına izin verir; platform yetkileri geçerlidir. Uygun ücretli/Lifetime hesapları Google Drive'ı ayrı bağlayabilir; Google ile giriş Drive erişimi sağlamaz. E-posta, masaüstü tarayıcı uzantıları, yapay zekâ sağlayıcısı/model yapılandırması ve desteklenen MCP araçları plan, sürüm ve izne bağlıdır. Genel geliştirici API'si belgelenmemiştir.
 
 [Bağlantılar ve desteklenen platformlar](https://foxnext.online/tr/integrations.html)
 
@@ -37,16 +37,16 @@ Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, What
 | Özellik | Free | Basic | Pro | Pro Plus | Lifetime |
 | --- | --- | --- | --- | --- | --- |
 | Fiyat (USD) | $0 | $5/ay / $50/yıl | $12/ay / $120/yıl | $19/ay / $190/yıl | $49 (tek seferlik) |
-| Aylık yapay zekâ token'ı | 10M | 20M | 50M | 75M | Kendi kaynakları/API |
-| Depolama | 20 MB | 200 MB | 200 MB | 200 MB | Kendi kaynakları/API |
+| Aylık yapay zekâ token'ı | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | Kendi kaynakları/API |
+| Depolama | 20 MB | 200 MB | 200 MB | 200 MB | Kendi depolama alanı (sunucu veya Windows; Fox Next bulut depolaması yok) |
 | Bağlı web sitesi | 1 | 10 | 10 | 10 | 10 |
 | Aylık SEO sayfası (ortak) | 50 | 300 | 600 | 900 | Ortak aylık sınır yok (doğrulanmış kişisel sürüm) |
-| Sosyal medya hesabı | 1 | 10 | 10 | 10 | 20 |
-| E-posta hesabı | 0 | 1 | 3 | 3 | 3 |
+| Sosyal medya hesabı | 2 | 8 | 8 | 8 | 8 |
+| E-posta hesabı | 0 | 1 | 2 | 3 | 3 |
 | Günlük kampanya taslağı | 5 | 15 | 30 | 60 | 60 |
 | En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 180 sn | Kendi kaynakları/API |
 
-Genel fiyatlandırma politikası 26.12.2026 tarihinde kontrol edildi. Gerçek hesap hakları mevcut uygunluk ve kullanım dönemlerine de bağlıdır; kalan miktar için çalışma alanına bakın.
+Yönetilen yapay zekâ token kotaları bu belgede sabitlenmez; [güncel resmî genel fiyatlandırma politikasından](https://app.foxnext.online/api/public/pricing) alınır. Gerçek kullanılabilir miktar hesap uygunluğu ve kullanım dönemlerine de bağlıdır; kalan miktarı çalışma alanından kontrol edin.
 
 Free kalıcı plandır, deneme değildir. Ücretli Cloud planlarının kullanım zaman dilimleri ve depolama kotaları vardır. Free video üretimini içermez. Masaüstü tarayıcı uzantısı ve Android video üretimini destekler; Windows zorunlu değildir. Mobil tarayıcılar video üretimini desteklemez. Medya işlemleri plan, donanım ve yapılandırılmış servislere bağlıdır. Lifetime kişisel sunucu lisansıdır, Cloud aboneliği değildir. Kullanıcı kendi AI API'sini/modelini seçip satın alır ve donanım sağlar; çıktı kalitesi ve işletme maliyeti bu seçimlere bağlıdır. Fox Next üçüncü taraf API'lerinin kalitesi, maliyeti, kesintileri veya işleyişinden sorumlu değildir; bu konularda API sağlayıcısına başvurun. ACFN yazılım desteği tüm planlarda aynıdır. İndirme bağlantıları resmî yayın iznine kadar devre dışıdır.
 

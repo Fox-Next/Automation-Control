@@ -4,7 +4,7 @@
 
 # Automation Control (ACFN) von Fox Next
 
-Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten zu koordinieren, Inhalte zu erstellen und zu prüfen, verbundene Websites, Shops, soziale Kanäle und Kundenkommunikation zu verwalten sowie Katalog- und Bestelldaten im Blick zu behalten. Produktversion: **1.0.0**. Die verfügbaren Aktionen hängen von Edition, Tarif, bestätigten Verbindungen und Arbeitsbereichsberechtigungen ab.
+Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten zu koordinieren, Inhalte zu erstellen und zu prüfen, verbundene Websites, Shops, soziale Kanäle und Kundenkommunikation zu verwalten sowie Katalog- und Bestelldaten im Blick zu behalten. Die verfügbaren Aktionen hängen von Edition, Tarif, bestätigten Verbindungen und Arbeitsbereichsberechtigungen ab.
 
 [Offizielle Produktwebsite](https://foxnext.online/de/) · [Web-Arbeitsbereich](https://app.foxnext.online/) · [Downloads](https://foxnext.online/de/download.html)
 
@@ -28,7 +28,7 @@ Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten z
 
 ## Unterstützte Plattformen und Integrationen
 
-Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit und Facebook. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free: ein Telegram- oder Instagram-Konto; kostenpflichtige Cloud: insgesamt bis zu zehn; Lifetime: insgesamt bis zu zwanzig, jeweils mit Plattformlimits. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist für v1 nicht dokumentiert.
+Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit und Facebook. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free erlaubt zwei operative Konten: höchstens ein Telegram- und ein Instagram-Konto. Basic, Pro, Pro Plus und Lifetime erlauben jeweils insgesamt bis zu acht Social-Media-Konten, davon höchstens zwei Telegram-Konten, abhängig von den Plattformberechtigungen. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist nicht dokumentiert.
 
 [Verbindungen und unterstützte Plattformen](https://foxnext.online/de/integrations.html)
 
@@ -37,16 +37,16 @@ Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsAp
 | Merkmal | Free | Basic | Pro | Pro Plus | Lifetime |
 | --- | --- | --- | --- | --- | --- |
 | Preis (USD) | $0 | $5/Monat / $50/Jahr | $12/Monat / $120/Jahr | $19/Monat / $190/Jahr | $49 (einmalig) |
-| KI-Token pro Monat | 10M | 20M | 50M | 75M | Eigene Ressourcen/API |
-| Speicher | 20 MB | 200 MB | 200 MB | 200 MB | Eigene Ressourcen/API |
+| KI-Token pro Monat | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | Eigene Ressourcen/API |
+| Speicher | 20 MB | 200 MB | 200 MB | 200 MB | Eigener Speicher (Server oder Windows; kein Fox Next Cloud-Speicher) |
 | Verbundene Websites | 1 | 10 | 10 | 10 | 10 |
 | SEO-Seiten pro Monat (gemeinsam) | 50 | 300 | 600 | 900 | Kein gemeinsames Monatslimit (verifizierte persönliche Edition) |
-| Social-Media-Konten | 1 | 10 | 10 | 10 | 20 |
-| E-Mail-Konten | 0 | 1 | 3 | 3 | 3 |
+| Social-Media-Konten | 2 | 8 | 8 | 8 | 8 |
+| E-Mail-Konten | 0 | 1 | 2 | 3 | 3 |
 | Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 | 60 |
 | Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 180 s | Eigene Ressourcen/API |
 
-Öffentliche Tarifregelung geprüft am 26.12.2026. Tatsächliche Kontingente hängen auch von aktueller Berechtigung und Nutzungsfenstern ab; das verfügbare Guthaben zeigt der Arbeitsbereich.
+Die Kontingente verwalteter KI-Token stammen aus der [aktuellen offiziellen öffentlichen Tarifregelung](https://app.foxnext.online/api/public/pricing) und sind hier nicht fest vorgegeben. Die tatsächliche Verfügbarkeit hängt auch von Kontoberechtigung und Nutzungsfenstern ab; der Arbeitsbereich zeigt das verfügbare Guthaben.
 
 Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Nutzungsfenster und Speicherlimits. Free bietet keine Videoerstellung. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
 

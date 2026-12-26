@@ -4,7 +4,7 @@
 
 # Automation Control (ACFN) by Fox Next
 
-Automation Control is a workspace for businesses to coordinate eight AI agents, create and review content, manage connected websites, stores, social channels and customer conversations, and track catalog and order information. The product version is **1.0.0**. Available operations depend on the edition, plan, verified connections and workspace permissions.
+Automation Control is a workspace for businesses to coordinate eight AI agents, create and review content, manage connected websites, stores, social channels and customer conversations, and track catalog and order information. Available operations depend on the edition, plan, verified connections and workspace permissions.
 
 [Official product site](https://foxnext.online/en/) · [Web workspace](https://app.foxnext.online/) · [Downloads](https://foxnext.online/en/download.html)
 
@@ -28,7 +28,7 @@ Automation Control is a workspace for businesses to coordinate eight AI agents, 
 
 ## Supported platforms and integrations
 
-The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit and Facebook. Public profile links are not operational connections. Use account authorization and the supported permissions for each action; not every platform supports every type of reply, analysis or publishing. Free allows only one Telegram or Instagram operational account; paid Cloud allows up to ten total and Lifetime up to twenty, subject to per-platform restrictions. Eligible paid/Lifetime accounts may separately connect Google Drive; Google sign-in does not grant Drive access. Email, desktop browser extensions, AI provider/model configuration and supported MCP tools depend on plan, edition and authorization. A public developer API is not documented for v1.
+The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, Reddit and Facebook. Public profile links are not operational connections. Use account authorization and the supported permissions for each action; not every platform supports every type of reply, analysis or publishing. Free allows two operational accounts: at most one Telegram and one Instagram account. Basic, Pro, Pro Plus and Lifetime each allow up to eight social accounts total, including at most two Telegram accounts, subject to platform permissions. Eligible paid/Lifetime accounts may separately connect Google Drive; Google sign-in does not grant Drive access. Email, desktop browser extensions, AI provider/model configuration and supported MCP tools depend on plan, edition and authorization. A public developer API is not documented.
 
 [Supported connections and platforms](https://foxnext.online/en/integrations.html)
 
@@ -37,16 +37,16 @@ The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), Link
 | Feature | Free | Basic | Pro | Pro Plus | Lifetime |
 | --- | --- | --- | --- | --- | --- |
 | Price (USD) | $0 | $5/mo / $50/yr | $12/mo / $120/yr | $19/mo / $190/yr | $49 (one-time) |
-| Monthly AI tokens | 10M | 20M | 50M | 75M | Own resources / API |
-| Storage | 20 MB | 200 MB | 200 MB | 200 MB | Own resources / API |
+| Monthly AI tokens | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | Own resources / API |
+| Storage | 20 MB | 200 MB | 200 MB | 200 MB | Own storage (server or Windows; no Fox Next cloud storage) |
 | Connected websites | 1 | 10 | 10 | 10 | 10 |
 | Monthly SEO pages (shared) | 50 | 300 | 600 | 900 | No shared monthly cap (verified personal edition) |
-| Social accounts | 1 | 10 | 10 | 10 | 20 |
-| Email accounts | 0 | 1 | 3 | 3 | 3 |
+| Social accounts | 2 | 8 | 8 | 8 | 8 |
+| Email accounts | 0 | 1 | 2 | 3 | 3 |
 | Daily campaign drafts | 5 | 15 | 30 | 60 | 60 |
 | Maximum video length | Not available | 30 s | 90 s | 180 s | Own resources / API |
 
-Public pricing policy checked 2026-12-26. Actual account allowances can also depend on current eligibility and usage windows; see the workspace for available balance.
+Managed AI token allowances are supplied by the [current official public pricing policy](https://app.foxnext.online/api/public/pricing), not fixed in this document. Actual availability also depends on account eligibility and usage windows; see the workspace for the available balance.
 
 Free is a standing plan, not a trial. Paid Cloud plans have usage windows and storage quotas. Video is not available on Free. The desktop browser extension and Android support video production; installing Windows is not mandatory. Mobile browsers do not support video production. Media processing depends on plan, compatible hardware and configured services. Lifetime is a licensed personal-server edition, not a Cloud subscription. Its owner obtains and pays for the chosen AI API/model and provides the hardware; output quality and operating cost depend on these choices. Fox Next is not responsible for third-party API quality, cost, interruptions or operation; contact the API provider for those issues. ACFN software support is the same for all plans. Download links remain inactive until the official release is authorized.
 
