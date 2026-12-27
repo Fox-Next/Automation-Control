@@ -36,14 +36,14 @@ Birinchi ishga tushirishda agent sizni, biznesingizni, auditoriyangizni, uslubin
 
 ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavhalar va tavsiflar yozadi. Matn, rasm, audio va videotizerlar yaratadi, nashrga tayyorlaydi. Ijtimoiy tarmoq samaradorligi va auditoriyani tahlil qiladi, ochiq saytlar uchun SEO auditini bajaradi.
 
-- **Instagram**: Postlar, Reels va Stories yaratish va joylash; izohlar va shaxsiy xabarlarga javob berish, auditoriya bilan muloqot qilish.
-- **Telegram**: Telegramda shaxsiy yordamchi: ikki tomonlama matnli va ovozli xabarlar, uchrashuvlar, guruhlarda javoblar va kanallarda postlar.
-- **YouTube**: Sarlavha va tavsifli Shorts yaratish va joylash; izohlarga javob berish va tomoshabinlar bilan muloqot qilish.
-- **X (Twitter)**: Postlar yaratish va joylash, eslatmalar va shaxsiy xabarlarga javob berish hamda auditoriya bilan muloqot qilish.
-- **LinkedIn**: Professional postlar yaratish va joylash, izohlarni o‘qish va javob berish, aloqalarni rivojlantirish.
-- **WhatsApp**: Mijozlar bilan yozishmalarni boshqarish, xabar yuborish va olish, AI yordamchisi bilan avtomatik javob berish.
-- **TikTok**: Auditoriyaga mos tavsifli qisqa videolar yaratish va joylash; video nashrlarini boshqarish.
-- **Facebook**: Sahifa postlarini yaratish va joylash, izohlar va Messenger xabarlarini o‘qish va javob berish.
+- **Instagram**: ACFN brendingiz va auditoriyangizga mos post matnlari, tavsiflar, rasmlar va qisqa videolar tayyorlaydi. Postlar, Reels va Stories joylaydi, izohlar va shaxsiy matnli xabarlarga belgilangan qoidalar asosida javob beradi. Tanlangan asl post izohiga shaxsiy javob ham sozlanadi.
+- **Telegram**: Telegramdagi aqlli shaxsiy kotibingiz: TiTil bilan ikki tomonlama matnli va ovozli suhbat, so‘rovlarni kuzatish, ishlar va uchrashuvlarni muvofiqlashtirish. Ulangan bot guruh va mavzularda javob beradi, kanallarda kontent joylaydi.
+- **YouTube**: ACFN qisqa video g‘oyalari, ssenariylar, sarlavhalar va tavsiflar ishlab chiqadi, YouTube Shorts yaratadi va ulangan kanalda joylaydi. Video izohlarini o‘qib, tomoshabinlarga javob beradi.
+- **X (Twitter)**: ACFN maqsadlaringiz va uslubingizga mos postlar yozadi va joylaydi. Eslatmalar va suhbatlarni o‘qiydi, ochiq javoblarni tayyorlaydi va ulangan hisobning shaxsiy xabarlarini boshqaradi.
+- **LinkedIn**: ACFN biznesingiz, tajribangiz va auditoriyangizga mos professional postlar va tavsiflar tayyorlaydi, ulangan profil yoki tashkilot sahifasida joylaydi. Tashkilot postlari izohlarini o‘qib, javob beradi.
+- **WhatsApp**: ACFN ulangan WhatsApp Business raqamidan mijozlarning matnli xabarlarini qabul qiladi. Qoidalaringiz, biznes ma’lumotlari va katalogingiz asosida xizmat, mahsulot, narx va mavjudlik savollariga javob beradi. Javoblar mijoz suhbatida yuboriladi; mos chiquvchi xabarlar uchun tasdiqlangan andozalar ishlatiladi.
+- **TikTok**: ACFN TikTok uchun g‘oyalar, ssenariylar, tavsiflar va qisqa videolar tayyorlaydi. Videoni tanlangan maxfiylik sozlamalari bilan bevosita joylashga yoki hisobga ko‘rib chiqish uchun qoralama yuborishga tayyorlaydi va nashr holatini kuzatadi.
+- **Facebook**: ACFN Facebook sahifasi postlari matn va kontentini tayyorlaydi, kontent rejangizga ko‘ra joylaydi. Sahifa postlari izohlari va Messenger xabarlarini, jumladan mijoz savollarini o‘qiydi va javob beradi.
 
 [ACFN siz uchun qanday ishlaydi?](https://foxnext.online/docs/uz/acfn-overview.html)
 

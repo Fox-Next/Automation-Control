@@ -36,14 +36,14 @@ Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, What
 
 ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderiler, başlıklar ve açıklamalar yazar. Metin, görsel, ses ve video tanıtımları üretir, yayına hazırlar. Sosyal medya performansını ve kitleyi analiz eder, herkese açık web sitelerinde SEO denetimi yapar.
 
-- **Instagram**: Gönderi, Reels ve Hikâyeler oluşturup yayınlama; yorumlara ve DM'lere yanıt verme, kitleyle etkileşim kurma.
-- **Telegram**: Telegram'da kişisel asistan: iki yönlü metin ve sesli mesajlar, randevular, grup yanıtları ve kanal paylaşımları.
-- **YouTube**: Başlık ve açıklamalarla Shorts oluşturup yayınlama; yorumlara yanıt verme ve izleyicilerle etkileşim kurma.
-- **X (Twitter)**: Gönderi oluşturup yayınlama, bahsetmelere ve doğrudan mesajlara yanıt verme ve kitleyle etkileşim kurma.
-- **LinkedIn**: Profesyonel gönderiler oluşturup yayınlama, yorumları okuyup yanıtlama ve ağla etkileşim kurma.
-- **WhatsApp**: Müşteri görüşmelerini yönetme, mesaj gönderip alma ve yapay zekâ asistanıyla otomatik yanıt verme.
-- **TikTok**: Kitleye uygun açıklamalarla kısa videolar oluşturup yayınlama; video yayınlarını yönetme.
-- **Facebook**: Sayfa gönderileri oluşturup yayınlama, yorumları ve Messenger mesajlarını okuyup yanıtlama.
+- **Instagram**: ACFN markanıza ve hedef kitlenize uygun gönderi metinleri, açıklamalar, görseller ve kısa videolar hazırlar. Gönderi, Reels ve Hikâyeler yayınlar, yorumları ve metin DM'lerini belirlediğiniz yanıt kurallarıyla cevaplar. Seçilen gönderinin yorumuna özel yanıt da ayarlanabilir.
+- **Telegram**: Telegram'da akıllı kişisel sekreteriniz: TiTil ile iki yönlü metin ve sesli sohbet, talepleri takip etme, görev ve randevuları koordine etme. Bağlı bot gruplarda ve konularda yanıt verir, kanallarda içerik yayınlar.
+- **YouTube**: ACFN kısa video fikirleri, senaryolar, başlıklar ve açıklamalar geliştirir, YouTube Shorts oluşturur ve bağlı kanalda yayınlar. Video yorumlarını okuyup yanıtlayarak izleyicilerle iletişimi sürdürür.
+- **X (Twitter)**: ACFN hedeflerinize ve üslubunuza uygun gönderiler yazar ve yayınlar. Bahsetmeleri ve sohbetleri okur, herkese açık yanıtları hazırlar ve bağlı hesabın doğrudan mesajlarını yönetir.
+- **LinkedIn**: ACFN işletmenize, uzmanlığınıza ve hedef kitlenize uygun profesyonel gönderiler ve açıklamalar hazırlar ve bağlı profil veya kuruluş sayfasında yayınlar. Kuruluş gönderilerinin yorumlarını okur ve yanıtlar.
+- **WhatsApp**: ACFN bağlı WhatsApp Business numarasından gelen müşteri metin mesajlarını işler. Yanıt kurallarınız, işletme bilgileriniz ve kataloğunuzla hizmet, ürün, fiyat ve stok sorularını yanıtlar. Yanıtlar müşteri sohbetinde gönderilir; uygun giden mesajlarda onaylı şablonlar kullanılır.
+- **TikTok**: ACFN TikTok için fikirler, senaryolar, açıklamalar ve kısa videolar geliştirir. Videoyu seçilen gizlilik ayarlarıyla doğrudan yayınlamaya veya hesapta incelemek üzere taslak olarak göndermeye hazırlar ve yayın durumunu takip eder.
+- **Facebook**: ACFN Facebook Sayfası gönderilerinin metin ve içeriklerini hazırlar ve içerik planınıza göre yayınlar. Sayfa gönderisi yorumlarını ve Messenger mesajlarını, müşteri soruları dahil, okuyup yanıtlar.
 
 [ACFN sizin için nasıl çalışır?](https://foxnext.online/docs/tr/acfn-overview.html)
 

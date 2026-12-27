@@ -36,14 +36,14 @@ At the first start, your agent asks a few questions to learn who you are, your b
 
 ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your goals and each platform’s format. It creates text, images, audio and video teasers, and prepares content for publication. It analyzes social account performance and audiences, and audits public websites for SEO, so you can improve your content and online presence.
 
-- **Instagram**: Create and publish posts, Reels and Stories; reply to comments and DMs and engage with your audience.
-- **Telegram**: Personal assistant in Telegram: two-way text and voice messages, appointments, group replies and channel publishing.
-- **YouTube**: Create and publish Shorts with titles and descriptions; reply to comments and engage with viewers.
-- **X (Twitter)**: Create and publish posts; reply to mentions and direct messages and engage with your audience.
-- **LinkedIn**: Create and publish professional posts; read and reply to comments and engage with your network.
-- **WhatsApp**: Manage customer conversations, send and receive messages, and respond automatically with your AI assistant.
-- **TikTok**: Create and publish short videos with captions tailored to your audience; manage video publishing.
-- **Facebook**: Create and publish Page posts; read and reply to comments and Messenger messages.
+- **Instagram**: ACFN prepares post copy, captions, images and short videos around your brand and audience. It publishes feed posts, Reels and Stories, responds to comments on posts and text DMs, and uses the reply rules you set to organize conversations. A comment can also trigger a private reply for the selected original post.
+- **Telegram**: Your smart personal secretary in Telegram: two-way text and voice conversations with TiTil, following up on requests and coordinating tasks and appointments. Connected bots can handle group replies, forum topics and channel posts, bringing personal communication and audience management together.
+- **YouTube**: ACFN develops short-video ideas, scripts, titles and descriptions, prepares YouTube Shorts and publishes them to the connected channel. It reads video comments and answers them so you can keep the conversation with viewers going.
+- **X (Twitter)**: ACFN writes and publishes posts matching your goals and tone. It reads mentions and conversations, prepares public replies and handles direct messages, helping you engage with the audience of your connected account.
+- **LinkedIn**: ACFN prepares professional posts and descriptions tailored to your business, expertise and target audience, and publishes them to your connected profile or organization. It reads and replies to comments on organization posts and helps maintain a consistent professional presence.
+- **WhatsApp**: ACFN handles text messages from customers on the connected WhatsApp Business number. It creates customer replies from your response rules, business knowledge and product catalog, including questions about services, prices and availability. It sends replies within the customer conversation and supports approved message templates for relevant outbound messages.
+- **TikTok**: ACFN develops ideas, scripts, captions and short videos for TikTok. It prepares the video for direct publication with the selected privacy settings, or sends it to the account as a draft for review; the publishing status is tracked.
+- **Facebook**: ACFN prepares copy and content for Facebook Page posts and publishes them according to your content plan. It reads and responds to Page post comments and Messenger messages, including relevant customer questions, so you can manage engagement with your Page audience.
 
 [How ACFN works for you](https://foxnext.online/docs/acfn-overview.html)
 

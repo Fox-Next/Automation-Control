@@ -36,14 +36,14 @@ Saat pertama memulai, agen mengajukan beberapa pertanyaan untuk memahami Anda, b
 
 ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan serta format platform. ACFN membuat teks, gambar, audio, dan teaser video, menyiapkannya untuk publikasi. ACFN menganalisis kinerja dan audiens media sosial serta mengaudit SEO situs web publik.
 
-- **Instagram**: Membuat dan menerbitkan postingan, Reels, dan Stories; membalas komentar dan DM serta berinteraksi dengan audiens.
-- **Telegram**: Asisten pribadi di Telegram: pesan teks dan suara dua arah, janji temu, balasan di grup, dan publikasi di kanal.
-- **YouTube**: Membuat dan menerbitkan Shorts dengan judul dan deskripsi; membalas komentar dan berinteraksi dengan penonton.
-- **X (Twitter)**: Membuat dan menerbitkan postingan, membalas mention dan pesan langsung, serta berinteraksi dengan audiens.
-- **LinkedIn**: Membuat dan menerbitkan postingan profesional, membaca dan membalas komentar, serta berinteraksi dengan jaringan.
-- **WhatsApp**: Mengelola percakapan pelanggan, mengirim dan menerima pesan, serta membalas otomatis dengan asisten AI.
-- **TikTok**: Membuat dan menerbitkan video pendek dengan caption yang sesuai audiens; mengelola publikasi video.
-- **Facebook**: Membuat dan menerbitkan postingan Halaman, membaca dan membalas komentar serta pesan Messenger.
+- **Instagram**: ACFN menyiapkan teks postingan, caption, gambar, dan video pendek sesuai merek serta audiens Anda. ACFN menerbitkan postingan feed, Reels, dan Stories, membalas komentar dan DM teks berdasarkan aturan balasan Anda. Balasan privat terhadap komentar pada postingan asli yang dipilih juga dapat diatur.
+- **Telegram**: Sekretaris pribadi cerdas Anda di Telegram: percakapan teks dan suara dua arah dengan TiTil, menindaklanjuti permintaan, serta mengoordinasikan tugas dan janji temu. Bot terhubung membalas percakapan grup dan topik serta menerbitkan konten di kanal.
+- **YouTube**: ACFN mengembangkan ide, naskah, judul, dan deskripsi video pendek, membuat YouTube Shorts, dan menerbitkannya pada kanal terhubung. ACFN membaca serta membalas komentar video untuk menjaga interaksi dengan penonton.
+- **X (Twitter)**: ACFN menulis dan menerbitkan postingan sesuai tujuan serta gaya Anda. ACFN membaca mention dan percakapan, menyiapkan balasan publik, dan menangani pesan langsung pada akun terhubung.
+- **LinkedIn**: ACFN menyiapkan postingan profesional dan deskripsi yang sesuai dengan bisnis, bidang, dan audiens, lalu menerbitkannya pada profil atau halaman organisasi terhubung. ACFN membaca dan membalas komentar pada postingan organisasi.
+- **WhatsApp**: ACFN menangani pesan teks pelanggan pada nomor WhatsApp Business terhubung. ACFN menjawab pertanyaan tentang layanan, produk, harga, dan ketersediaan berdasarkan aturan balasan, informasi bisnis, dan katalog Anda. Balasan dikirim dalam percakapan pelanggan; template yang disetujui digunakan untuk pesan keluar yang sesuai.
+- **TikTok**: ACFN mengembangkan ide, naskah, caption, dan video pendek untuk TikTok. ACFN menyiapkan video untuk publikasi langsung dengan pengaturan privasi terpilih atau mengirimkannya sebagai draf ke akun untuk ditinjau, serta melacak status publikasi.
+- **Facebook**: ACFN menyiapkan teks dan konten postingan Halaman Facebook dan menerbitkannya sesuai rencana konten. ACFN membaca dan membalas komentar postingan Halaman dan pesan Messenger, termasuk pertanyaan pelanggan.
 
 [Cara ACFN bekerja untuk Anda](https://foxnext.online/docs/id/acfn-overview.html)
 

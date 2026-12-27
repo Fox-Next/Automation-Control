@@ -36,14 +36,14 @@ Beim ersten Start stellt der Agent einige Fragen zu Ihnen, Ihrem Unternehmen, Ih
 
 ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu Ihren Zielen und Plattformformaten. Es erstellt Text, Bilder, Audio und Videoteaser und bereitet Veröffentlichungen vor. Es analysiert Social-Media-Leistung und Zielgruppen und prüft öffentliche Websites auf SEO.
 
-- **Instagram**: Beiträge, Reels und Stories erstellen und veröffentlichen; Kommentare und Direktnachrichten beantworten und mit der Community interagieren.
-- **Telegram**: Persönlicher Assistent in Telegram: Text- und Sprachnachrichten, Termine, Antworten in Gruppen und Beiträge in Kanälen.
-- **YouTube**: Shorts mit Titeln und Beschreibungen erstellen und veröffentlichen; Kommentare beantworten und mit Zuschauern interagieren.
-- **X (Twitter)**: Beiträge erstellen und veröffentlichen, auf Erwähnungen und Direktnachrichten antworten und mit der Community interagieren.
-- **LinkedIn**: Professionelle Beiträge erstellen und veröffentlichen, Kommentare lesen und beantworten und Kontakte pflegen.
-- **WhatsApp**: Kundengespräche verwalten, Nachrichten senden und empfangen und mit dem KI-Assistenten automatisch antworten.
-- **TikTok**: Kurzvideos mit passenden Beschreibungen erstellen und veröffentlichen; Videoveröffentlichungen verwalten.
-- **Facebook**: Seitenbeiträge erstellen und veröffentlichen, Kommentare und Messenger-Nachrichten lesen und beantworten.
+- **Instagram**: ACFN erstellt Beitragstexte, Beschreibungen, Bilder und Kurzvideos passend zu Ihrer Marke und Zielgruppe. Es veröffentlicht Feed-Beiträge, Reels und Stories, beantwortet Kommentare und Text-DMs und verwaltet Gespräche nach Ihren Antwortregeln. Für ausgewählte Originalbeiträge ist auch eine private Antwort auf Kommentare möglich.
+- **Telegram**: Ihr intelligentes persönliches Sekretariat in Telegram: Zwei-Wege-Text- und Sprachnachrichten mit TiTil, Nachverfolgung von Anliegen, Koordination von Aufgaben und Terminen. Verbundene Bots beantworten Gruppen- und Themenbeiträge und veröffentlichen Inhalte in Kanälen.
+- **YouTube**: ACFN entwickelt Ideen, Skripte, Titel und Beschreibungen für Kurzvideos, erstellt YouTube Shorts und veröffentlicht sie im verbundenen Kanal. Es liest Videokommentare und beantwortet sie für einen kontinuierlichen Austausch mit Zuschauern.
+- **X (Twitter)**: ACFN schreibt und veröffentlicht Beiträge passend zu Ihren Zielen und Ihrem Ton. Es liest Erwähnungen und Gespräche, bereitet öffentliche Antworten vor und betreut Direktnachrichten des verbundenen Kontos.
+- **LinkedIn**: ACFN erstellt professionelle Beiträge und Beschreibungen passend zu Ihrem Unternehmen, Fachgebiet und Ihrer Zielgruppe und veröffentlicht sie im verbundenen Profil oder auf der Unternehmensseite. Es liest und beantwortet Kommentare zu Unternehmensbeiträgen.
+- **WhatsApp**: ACFN bearbeitet Textnachrichten von Kunden über die verbundene WhatsApp-Business-Nummer. Es erstellt Antworten anhand Ihrer Regeln, Geschäftsinformationen und des Produktkatalogs, etwa zu Leistungen, Preisen und Verfügbarkeit. Antworten werden im Kundengespräch gesendet; für passende ausgehende Nachrichten stehen genehmigte Vorlagen zur Verfügung.
+- **TikTok**: ACFN entwickelt Ideen, Skripte, Beschreibungen und Kurzvideos für TikTok. Es bereitet Videos zur direkten Veröffentlichung mit ausgewählten Datenschutzeinstellungen oder als Entwurf zur Prüfung im Konto vor und verfolgt den Veröffentlichungsstatus.
+- **Facebook**: ACFN erstellt Texte und Inhalte für Facebook-Seitenbeiträge und veröffentlicht sie nach Ihrem Inhaltsplan. Es liest und beantwortet Kommentare zu Seitenbeiträgen und Messenger-Nachrichten, auch relevante Kundenanfragen.
 
 [Wie ACFN für Sie arbeitet](https://foxnext.online/docs/de/acfn-overview.html)
 
