@@ -37,7 +37,7 @@ Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, What
 ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderiler, başlıklar ve açıklamalar yazar. Metin, görsel, ses ve video tanıtımları üretir, yayına hazırlar. Sosyal medya performansını ve kitleyi analiz eder, herkese açık web sitelerinde SEO denetimi yapar.
 
 - **Instagram**: ACFN markanıza ve hedef kitlenize uygun gönderi metinleri, açıklamalar, görseller ve kısa videolar hazırlar. Gönderi, Reels ve Hikâyeler yayınlar, yorumları ve metin DM'lerini belirlediğiniz yanıt kurallarıyla cevaplar. Seçilen gönderinin yorumuna özel yanıt da ayarlanabilir.
-- **Telegram**: Telegram'da akıllı kişisel sekreteriniz: TiTil ile iki yönlü metin ve sesli sohbet, talepleri takip etme, görev ve randevuları koordine etme. Bağlı bot gruplarda ve konularda yanıt verir, kanallarda içerik yayınlar.
+- **Telegram**: Telegram'da akıllı kişisel sekreteriniz: TiTil ile iki yönlü metin ve sesli sohbet, talepleri takip etme, görev ve randevuları koordine etme. Bağlı bot gruplarda ve konularda yanıt verir, kanallarda içerik yayınlar. Kişisel Telegram sekreteri (TiTil) yalnızca Pro Plus, Lifetime, Creator ve Business planlarında bulunur; Free, Basic ve Pro'da yoktur.
 - **YouTube**: ACFN kısa video fikirleri, senaryolar, başlıklar ve açıklamalar geliştirir, YouTube Shorts oluşturur ve bağlı kanalda yayınlar. Video yorumlarını okuyup yanıtlayarak izleyicilerle iletişimi sürdürür.
 - **X (Twitter)**: ACFN hedeflerinize ve üslubunuza uygun gönderiler yazar ve yayınlar. Bahsetmeleri ve sohbetleri okur, herkese açık yanıtları hazırlar ve bağlı hesabın doğrudan mesajlarını yönetir.
 - **LinkedIn**: ACFN işletmenize, uzmanlığınıza ve hedef kitlenize uygun profesyonel gönderiler ve açıklamalar hazırlar ve bağlı profil veya kuruluş sayfasında yayınlar. Kuruluş gönderilerinin yorumlarını okur ve yanıtlar.
@@ -63,7 +63,8 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 | Sosyal medya hesabı | 2 | 8 | 8 | 8 |
 | E-posta hesabı | 0 | 1 | 2 | 3 |
 | Günlük kampanya taslağı | 5 | 15 | 30 | 60 |
-| En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 180 sn |
+| En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 120 sn |
+| Kişisel Telegram sekreteri (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Profesyonel planlar
 
@@ -76,13 +77,14 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 | Aylık SEO sayfası (ortak) | Ortak aylık sınır yok (doğrulanmış kişisel sürüm) | 2,250 | 4,500 |
 | Sosyal medya hesabı | 8 | 12 | 20 |
 | E-posta hesabı | 3 | 5 | 10 |
-| Günlük kampanya taslağı | 60 | 150 | 300 |
+| Günlük kampanya taslağı | ∞ | 150 | 300 |
 | En uzun video süresi | Kendi kaynakları/API | 180 sn | 180 sn |
+| Kişisel Telegram sekreteri (TiTil) | ✓ | ✓ | ✓ |
 | 5 saatlik kayan kullanım limiti | Uygulanmaz (kendi kaynakları) | Yok | Yok |
 | Google Drive | Platform yetkilerine bağlı | Büyük medya dosyaları için önerilir | Büyük medya dosyaları için önerilir |
-| Meta hesapları | Platform yetkilerine bağlı | 2 | 4 |
-| TikTok hesapları | Platform yetkilerine bağlı | 2 | 4 |
-| LinkedIn hesapları | Platform yetkilerine bağlı | 1 | 2 |
+| Meta hesapları | 1 | 2 | 4 |
+| TikTok hesapları | 1 | 2 | 4 |
+| LinkedIn hesapları | 1 | 1 | 2 |
 
 Yıllık ödeme: Ücretli kişisel planlarda iki ay ücretsizdir. Creator ve Business için yıllık ödemede %10 indirim uygulanır (tam ABD dolarına yuvarlanır). Yıllık Cloud aboneliklerinde yıllık kotanın 1/12'si her ay tanımlanır; kullanılmayan kota 2–3 aya kadar devreder.
 

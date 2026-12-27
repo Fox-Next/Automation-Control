@@ -37,7 +37,7 @@ Beim ersten Start stellt der Agent einige Fragen zu Ihnen, Ihrem Unternehmen, Ih
 ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu Ihren Zielen und Plattformformaten. Es erstellt Text, Bilder, Audio und Videoteaser und bereitet Veröffentlichungen vor. Es analysiert Social-Media-Leistung und Zielgruppen und prüft öffentliche Websites auf SEO.
 
 - **Instagram**: ACFN erstellt Beitragstexte, Beschreibungen, Bilder und Kurzvideos passend zu Ihrer Marke und Zielgruppe. Es veröffentlicht Feed-Beiträge, Reels und Stories, beantwortet Kommentare und Text-DMs und verwaltet Gespräche nach Ihren Antwortregeln. Für ausgewählte Originalbeiträge ist auch eine private Antwort auf Kommentare möglich.
-- **Telegram**: Ihr intelligentes persönliches Sekretariat in Telegram: Zwei-Wege-Text- und Sprachnachrichten mit TiTil, Nachverfolgung von Anliegen, Koordination von Aufgaben und Terminen. Verbundene Bots beantworten Gruppen- und Themenbeiträge und veröffentlichen Inhalte in Kanälen.
+- **Telegram**: Ihr intelligentes persönliches Sekretariat in Telegram: Zwei-Wege-Text- und Sprachnachrichten mit TiTil, Nachverfolgung von Anliegen, Koordination von Aufgaben und Terminen. Verbundene Bots beantworten Gruppen- und Themenbeiträge und veröffentlichen Inhalte in Kanälen. Das persönliche Telegram-Sekretariat (TiTil) ist nur in Pro Plus, Lifetime, Creator und Business verfügbar; Free, Basic und Pro enthalten es nicht.
 - **YouTube**: ACFN entwickelt Ideen, Skripte, Titel und Beschreibungen für Kurzvideos, erstellt YouTube Shorts und veröffentlicht sie im verbundenen Kanal. Es liest Videokommentare und beantwortet sie für einen kontinuierlichen Austausch mit Zuschauern.
 - **X (Twitter)**: ACFN schreibt und veröffentlicht Beiträge passend zu Ihren Zielen und Ihrem Ton. Es liest Erwähnungen und Gespräche, bereitet öffentliche Antworten vor und betreut Direktnachrichten des verbundenen Kontos.
 - **LinkedIn**: ACFN erstellt professionelle Beiträge und Beschreibungen passend zu Ihrem Unternehmen, Fachgebiet und Ihrer Zielgruppe und veröffentlicht sie im verbundenen Profil oder auf der Unternehmensseite. Es liest und beantwortet Kommentare zu Unternehmensbeiträgen.
@@ -63,7 +63,8 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 | Social-Media-Konten | 2 | 8 | 8 | 8 |
 | E-Mail-Konten | 0 | 1 | 2 | 3 |
 | Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 |
-| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 180 s |
+| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 120 s |
+| Persönliches Telegram-Sekretariat (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Professionelle Tarife
 
@@ -76,13 +77,14 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 | SEO-Seiten pro Monat (gemeinsam) | Kein gemeinsames Monatslimit (verifizierte persönliche Edition) | 2,250 | 4,500 |
 | Social-Media-Konten | 8 | 12 | 20 |
 | E-Mail-Konten | 3 | 5 | 10 |
-| Kampagnenentwürfe pro Tag | 60 | 150 | 300 |
+| Kampagnenentwürfe pro Tag | ∞ | 150 | 300 |
 | Maximale Videodauer | Eigene Ressourcen/API | 180 s | 180 s |
+| Persönliches Telegram-Sekretariat (TiTil) | ✓ | ✓ | ✓ |
 | Rollierendes 5-Stunden-Nutzungslimit | Entfällt (eigene Ressourcen) | Nein | Nein |
 | Google Drive | Abhängig von Plattformberechtigungen | Für große Mediendateien empfohlen | Für große Mediendateien empfohlen |
-| Meta-Konten | Abhängig von Plattformberechtigungen | 2 | 4 |
-| TikTok-Konten | Abhängig von Plattformberechtigungen | 2 | 4 |
-| LinkedIn-Konten | Abhängig von Plattformberechtigungen | 1 | 2 |
+| Meta-Konten | 1 | 2 | 4 |
+| TikTok-Konten | 1 | 2 | 4 |
+| LinkedIn-Konten | 1 | 1 | 2 |
 
 Jahreszahlung: Persönliche Bezahl-Tarife enthalten zwei Gratismonate. Creator und Business erhalten 10 % Jahresrabatt (auf ganze US-Dollar gerundet). Bei Jahresabos wird monatlich 1/12 des Jahreskontingents gutgeschrieben, unverbrauchte Kontingente werden bis zu 2–3 Monate übertragen.
 

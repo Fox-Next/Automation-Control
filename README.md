@@ -37,7 +37,7 @@ At the first start, your agent asks a few questions to learn who you are, your b
 ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your goals and each platform’s format. It creates text, images, audio and video teasers, and prepares content for publication. It analyzes social account performance and audiences, and audits public websites for SEO, so you can improve your content and online presence.
 
 - **Instagram**: ACFN prepares post copy, captions, images and short videos around your brand and audience. It publishes feed posts, Reels and Stories, responds to comments on posts and text DMs, and uses the reply rules you set to organize conversations. A comment can also trigger a private reply for the selected original post.
-- **Telegram**: Your smart personal secretary in Telegram: two-way text and voice conversations with TiTil, following up on requests and coordinating tasks and appointments. Connected bots can handle group replies, forum topics and channel posts, bringing personal communication and audience management together.
+- **Telegram**: Your smart personal secretary in Telegram: two-way text and voice conversations with TiTil, following up on requests and coordinating tasks and appointments. Connected bots can handle group replies, forum topics and channel posts, bringing personal communication and audience management together. The personal Telegram secretary (TiTil) is available only in Pro Plus, Lifetime, Creator and Business; Free, Basic and Pro do not include it.
 - **YouTube**: ACFN develops short-video ideas, scripts, titles and descriptions, prepares YouTube Shorts and publishes them to the connected channel. It reads video comments and answers them so you can keep the conversation with viewers going.
 - **X (Twitter)**: ACFN writes and publishes posts matching your goals and tone. It reads mentions and conversations, prepares public replies and handles direct messages, helping you engage with the audience of your connected account.
 - **LinkedIn**: ACFN prepares professional posts and descriptions tailored to your business, expertise and target audience, and publishes them to your connected profile or organization. It reads and replies to comments on organization posts and helps maintain a consistent professional presence.
@@ -63,7 +63,8 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 | Social accounts | 2 | 8 | 8 | 8 |
 | Email accounts | 0 | 1 | 2 | 3 |
 | Daily campaign drafts | 5 | 15 | 30 | 60 |
-| Maximum video length | Not available | 30 s | 90 s | 180 s |
+| Maximum video length | Not available | 30 s | 90 s | 120 s |
+| Personal Telegram secretary (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Professional plans
 
@@ -76,13 +77,14 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 | Monthly SEO pages (shared) | No shared monthly cap (verified personal edition) | 2,250 | 4,500 |
 | Social accounts | 8 | 12 | 20 |
 | Email accounts | 3 | 5 | 10 |
-| Daily campaign drafts | 60 | 150 | 300 |
+| Daily campaign drafts | ∞ | 150 | 300 |
 | Maximum video length | Own resources / API | 180 s | 180 s |
+| Personal Telegram secretary (TiTil) | ✓ | ✓ | ✓ |
 | Rolling 5-hour limit | Not applicable (own resources) | No | No |
 | Google Drive | Subject to platform permissions | Recommended for large media | Recommended for large media |
-| Meta accounts | Subject to platform permissions | 2 | 4 |
-| TikTok accounts | Subject to platform permissions | 2 | 4 |
-| LinkedIn accounts | Subject to platform permissions | 1 | 2 |
+| Meta accounts | 1 | 2 | 4 |
+| TikTok accounts | 1 | 2 | 4 |
+| LinkedIn accounts | 1 | 1 | 2 |
 
 Annual billing: Personal paid plans include two months free. Creator and Business have a 10% annual discount (rounded to a whole US dollar). Annual Cloud quotas are credited monthly (1/12 of the annual allowance), with unused quota rolling over for up to 2–3 months.
 

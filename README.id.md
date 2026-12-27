@@ -37,7 +37,7 @@ Saat pertama memulai, agen mengajukan beberapa pertanyaan untuk memahami Anda, b
 ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan serta format platform. ACFN membuat teks, gambar, audio, dan teaser video, menyiapkannya untuk publikasi. ACFN menganalisis kinerja dan audiens media sosial serta mengaudit SEO situs web publik.
 
 - **Instagram**: ACFN menyiapkan teks postingan, caption, gambar, dan video pendek sesuai merek serta audiens Anda. ACFN menerbitkan postingan feed, Reels, dan Stories, membalas komentar dan DM teks berdasarkan aturan balasan Anda. Balasan privat terhadap komentar pada postingan asli yang dipilih juga dapat diatur.
-- **Telegram**: Sekretaris pribadi cerdas Anda di Telegram: percakapan teks dan suara dua arah dengan TiTil, menindaklanjuti permintaan, serta mengoordinasikan tugas dan janji temu. Bot terhubung membalas percakapan grup dan topik serta menerbitkan konten di kanal.
+- **Telegram**: Sekretaris pribadi cerdas Anda di Telegram: percakapan teks dan suara dua arah dengan TiTil, menindaklanjuti permintaan, serta mengoordinasikan tugas dan janji temu. Bot terhubung membalas percakapan grup dan topik serta menerbitkan konten di kanal. Sekretaris pribadi Telegram (TiTil) hanya tersedia pada Pro Plus, Lifetime, Creator dan Business; tidak tersedia pada Free, Basic dan Pro.
 - **YouTube**: ACFN mengembangkan ide, naskah, judul, dan deskripsi video pendek, membuat YouTube Shorts, dan menerbitkannya pada kanal terhubung. ACFN membaca serta membalas komentar video untuk menjaga interaksi dengan penonton.
 - **X (Twitter)**: ACFN menulis dan menerbitkan postingan sesuai tujuan serta gaya Anda. ACFN membaca mention dan percakapan, menyiapkan balasan publik, dan menangani pesan langsung pada akun terhubung.
 - **LinkedIn**: ACFN menyiapkan postingan profesional dan deskripsi yang sesuai dengan bisnis, bidang, dan audiens, lalu menerbitkannya pada profil atau halaman organisasi terhubung. ACFN membaca dan membalas komentar pada postingan organisasi.
@@ -63,7 +63,8 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 | Akun media sosial | 2 | 8 | 8 | 8 |
 | Akun email | 0 | 1 | 2 | 3 |
 | Draf kampanye harian | 5 | 15 | 30 | 60 |
-| Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 180 detik |
+| Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 120 detik |
+| Sekretaris pribadi Telegram (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Paket profesional
 
@@ -76,13 +77,14 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 | Halaman SEO bulanan (bersama) | Tidak ada batas bulanan bersama (edisi pribadi terverifikasi) | 2,250 | 4,500 |
 | Akun media sosial | 8 | 12 | 20 |
 | Akun email | 3 | 5 | 10 |
-| Draf kampanye harian | 60 | 150 | 300 |
+| Draf kampanye harian | ∞ | 150 | 300 |
 | Durasi video maksimum | Sumber daya/API sendiri | 180 detik | 180 detik |
+| Sekretaris pribadi Telegram (TiTil) | ✓ | ✓ | ✓ |
 | Batas penggunaan bergulir 5 jam | Tidak berlaku (sumber daya sendiri) | Tidak ada | Tidak ada |
 | Google Drive | Sesuai izin platform | Disarankan untuk media berukuran besar | Disarankan untuk media berukuran besar |
-| Akun Meta | Sesuai izin platform | 2 | 4 |
-| Akun TikTok | Sesuai izin platform | 2 | 4 |
-| Akun LinkedIn | Sesuai izin platform | 1 | 2 |
+| Akun Meta | 1 | 2 | 4 |
+| Akun TikTok | 1 | 2 | 4 |
+| Akun LinkedIn | 1 | 1 | 2 |
 
 Pembayaran tahunan: paket pribadi berbayar mencakup dua bulan gratis. Creator dan Business memperoleh diskon tahunan 10% (dibulatkan ke dolar AS penuh). Langganan Cloud tahunan mengalokasikan 1/12 kuota tahunan setiap bulan; sisa kuota dapat dibawa selama 2–3 bulan.
 

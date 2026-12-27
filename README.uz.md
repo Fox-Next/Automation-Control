@@ -37,7 +37,7 @@ Birinchi ishga tushirishda agent sizni, biznesingizni, auditoriyangizni, uslubin
 ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavhalar va tavsiflar yozadi. Matn, rasm, audio va videotizerlar yaratadi, nashrga tayyorlaydi. Ijtimoiy tarmoq samaradorligi va auditoriyani tahlil qiladi, ochiq saytlar uchun SEO auditini bajaradi.
 
 - **Instagram**: ACFN brendingiz va auditoriyangizga mos post matnlari, tavsiflar, rasmlar va qisqa videolar tayyorlaydi. Postlar, Reels va Stories joylaydi, izohlar va shaxsiy matnli xabarlarga belgilangan qoidalar asosida javob beradi. Tanlangan asl post izohiga shaxsiy javob ham sozlanadi.
-- **Telegram**: Telegramdagi aqlli shaxsiy kotibingiz: TiTil bilan ikki tomonlama matnli va ovozli suhbat, so‘rovlarni kuzatish, ishlar va uchrashuvlarni muvofiqlashtirish. Ulangan bot guruh va mavzularda javob beradi, kanallarda kontent joylaydi.
+- **Telegram**: Telegramdagi aqlli shaxsiy kotibingiz: TiTil bilan ikki tomonlama matnli va ovozli suhbat, so‘rovlarni kuzatish, ishlar va uchrashuvlarni muvofiqlashtirish. Ulangan bot guruh va mavzularda javob beradi, kanallarda kontent joylaydi. Shaxsiy Telegram kotibi (TiTil) faqat Pro Plus, Lifetime, Creator va Business tariflarida mavjud; Free, Basic va Pro’da mavjud emas.
 - **YouTube**: ACFN qisqa video g‘oyalari, ssenariylar, sarlavhalar va tavsiflar ishlab chiqadi, YouTube Shorts yaratadi va ulangan kanalda joylaydi. Video izohlarini o‘qib, tomoshabinlarga javob beradi.
 - **X (Twitter)**: ACFN maqsadlaringiz va uslubingizga mos postlar yozadi va joylaydi. Eslatmalar va suhbatlarni o‘qiydi, ochiq javoblarni tayyorlaydi va ulangan hisobning shaxsiy xabarlarini boshqaradi.
 - **LinkedIn**: ACFN biznesingiz, tajribangiz va auditoriyangizga mos professional postlar va tavsiflar tayyorlaydi, ulangan profil yoki tashkilot sahifasida joylaydi. Tashkilot postlari izohlarini o‘qib, javob beradi.
@@ -63,7 +63,8 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 | Ijtimoiy hisoblar | 2 | 8 | 8 | 8 |
 | Pochta hisoblari | 0 | 1 | 2 | 3 |
 | Kunlik kampaniya qoralamalari | 5 | 15 | 30 | 60 |
-| Videoning maksimal davomiyligi | Mavjud emas | 30 soniya | 90 soniya | 180 soniya |
+| Videoning maksimal davomiyligi | Mavjud emas | 30 soniya | 90 soniya | 120 soniya |
+| Shaxsiy Telegram kotibi (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Professional tariflar
 
@@ -76,13 +77,14 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 | Oylik SEO sahifalari (umumiy) | Umumiy oylik cheklov yoʻq (tasdiqlangan shaxsiy nashr) | 2,250 | 4,500 |
 | Ijtimoiy hisoblar | 8 | 12 | 20 |
 | Pochta hisoblari | 3 | 5 | 10 |
-| Kunlik kampaniya qoralamalari | 60 | 150 | 300 |
+| Kunlik kampaniya qoralamalari | ∞ | 150 | 300 |
 | Videoning maksimal davomiyligi | Oʻz resurslari/API | 180 soniya | 180 soniya |
+| Shaxsiy Telegram kotibi (TiTil) | ✓ | ✓ | ✓ |
 | Siljiydigan 5 soatlik limit | Tatbiq etilmaydi (oʻz resurslari) | Yoʻq | Yoʻq |
 | Google Drive | Platforma ruxsatlariga bogʻliq | Katta media fayllari uchun tavsiya etiladi | Katta media fayllari uchun tavsiya etiladi |
-| Meta hisoblari | Platforma ruxsatlariga bogʻliq | 2 | 4 |
-| TikTok hisoblari | Platforma ruxsatlariga bogʻliq | 2 | 4 |
-| LinkedIn hisoblari | Platforma ruxsatlariga bogʻliq | 1 | 2 |
+| Meta hisoblari | 1 | 2 | 4 |
+| TikTok hisoblari | 1 | 2 | 4 |
+| LinkedIn hisoblari | 1 | 1 | 2 |
 
 Yillik toʻlov: pullik shaxsiy tariflarda ikki oy bepul. Creator va Business yillik toʻlovda 10% chegirmaga ega (butun AQSh dollarigacha yaxlitlangan). Yillik Cloud obunalarida har oy yillik kvotaning 1/12 qismi beriladi, foydalanilmagan kvota 2–3 oygacha koʻchiriladi.
 
