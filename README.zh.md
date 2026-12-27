@@ -38,7 +38,7 @@ ACFN 根据您的目标及各平台格式编写创意方案、脚本、帖子、
 
 - **Instagram**: ACFN 根据品牌和受众准备帖子文字、文案、图片及短视频，发布主页帖子、Reels 和限时动态。按照您的回复规则处理帖子评论和文字私信，也可为选定原帖的评论设置私下回复。
 - **Telegram**: 您在 Telegram 的智能私人秘书：通过文字和语音与 TiTil 双向交流，跟进请求、协调任务和预约。连接的机器人在群组和话题中回复，并在频道发布内容。 Telegram 私人秘书 (TiTil) 仅在 Pro Plus、Lifetime、Creator 和 Business 方案提供；Free、Basic 和 Pro 不提供。
-- **Smart Support Bot**: ACFN 中的 Smart Support Bot 集成仅限 Lifetime：机器人基于智能销售和客户支持目录回答客户问题。独立的 Smart Support Bot 仍然免费且开源。 [GitHub](https://github.com/Fox-Next/smart-support-bot).
+- **Smart Support Bot**: ACFN 中的 Smart Support Bot 集成仅限 Creator 和 Business：机器人基于智能销售和客户支持目录回答客户问题。独立的 Smart Support Bot 仍然免费且开源。 [GitHub](https://github.com/Fox-Next/smart-support-bot).
 - **YouTube**: ACFN 制定短视频创意、脚本、标题和描述，制作 YouTube Shorts 并发布到已连接频道。它读取并回复视频评论，保持与观众的互动。
 - **X (Twitter)**: ACFN 根据目标和语气撰写并发布帖子，读取提及和会话、准备公开回复，并处理已连接账号的私信，帮助维护受众互动。
 - **LinkedIn**: ACFN 根据业务、专业领域和目标受众准备专业帖子与描述，并发布到已连接的个人主页或组织页面。它读取并回复组织帖子评论。
