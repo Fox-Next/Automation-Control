@@ -28,7 +28,7 @@ Automation Control — biznes uchun sakkizta sunʼiy intellekt agentini muvofiql
 
 ## Qoʻllanadigan platformalar va integratsiyalar
 
-Sakkiz platforma qoʻllanadi: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok va Facebook. Facebook, Instagram, YouTube, LinkedIn va TikTok tegishli platformaning dasturchi ilovasi orqali bir bosishda hisobga kirib ulanadi; API kalitlarini qoʻlda kiritish shart emas. Telegram bot tokeni orqali ulanadi; X (Twitter) va WhatsApp API asosidagi ulanishlardan foydalanadi. Ochiq profil havolasi amaliy hisob ulanishi emas. Har amal uchun hisob vakolati va tegishli ruxsatlar zarur; barcha platformalar hamma javob, tahlil yoki nashr turlarini qoʻllamaydi. Free ikkita amaliy hisobga ruxsat beradi: koʻpi bilan bitta Telegram va bitta Instagram. Basic, Pro, Pro Plus va Lifetime tariflarining har biri jami sakkiztagacha ijtimoiy hisobga, shu jumladan ikkitagacha Telegram hisobiga ruxsat beradi; platforma vakolatlari amal qiladi. Mos pullik/Lifetime hisoblari Google Driveʼni alohida ulashi mumkin; Google orqali kirish Drive ruxsatini bermaydi. Elektron pochta, ish stoli brauzer kengaytmalari, AI provayder/model sozlamalari va qoʻllanadigan MCP vositalari tarif, nashr va vakolatga bogʻliq. Ochiq dasturchi API hujjatlashtirilmagan.
+Sakkiz platforma qoʻllanadi: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok va Facebook. Facebook, Instagram, YouTube, LinkedIn va TikTok tegishli platformaning dasturchi ilovasi orqali bir bosishda hisobga kirib ulanadi; API kalitlarini qoʻlda kiritish shart emas. Telegram bot tokeni orqali ulanadi; X (Twitter) va WhatsApp API asosidagi ulanishlardan foydalanadi. Ochiq profil havolasi amaliy hisob ulanishi emas. Har amal uchun hisob vakolati va tegishli ruxsatlar zarur; barcha platformalar hamma javob, tahlil yoki nashr turlarini qoʻllamaydi. Free ikkita amaliy hisobga ruxsat beradi: koʻpi bilan bitta Telegram va bitta Instagram. Basic, Pro, Pro Plus va Lifetime tariflarining har biri jami sakkiztagacha ijtimoiy hisobga, shu jumladan ikkitagacha Telegram hisobiga ruxsat beradi. Creator va Business mos ravishda jami 12 va 20 tagacha ijtimoiy hisobga ruxsat beradi; Meta va TikTok limitlari 2 va 4, LinkedIn limitlari 1 va 2. Platforma vakolatlari amal qiladi. Mos pullik/Lifetime hisoblari Google Driveʼni alohida ulashi mumkin; Google orqali kirish Drive ruxsatini bermaydi. Elektron pochta, ish stoli brauzer kengaytmalari, AI provayder/model sozlamalari va qoʻllanadigan MCP vositalari tarif, nashr va vakolatga bogʻliq. Ochiq dasturchi API hujjatlashtirilmagan.
 
 ### ACFN siz uchun qanday ishlaydi?
 
@@ -51,23 +51,46 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 
 ## Tariflar va nashrlar
 
-| Imkoniyat | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| Narx (USD) | $0 | $5/oy / $50/yil | $12/oy / $120/yil | $19/oy / $190/yil | $49 (bir marta) |
-| Oylik AI tokenlari | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | Oʻz resurslari/API |
-| Saqlash joyi | 20 MB | 200 MB | 200 MB | 200 MB | Oʻz saqlash joyi (server yoki Windows; Fox Next bulut saqlash joyi yoʻq) |
-| Ulangan veb-saytlar | 1 | 10 | 10 | 10 | 10 |
-| Oylik SEO sahifalari (umumiy) | 50 | 300 | 600 | 900 | Umumiy oylik cheklov yoʻq (tasdiqlangan shaxsiy nashr) |
-| Ijtimoiy hisoblar | 2 | 8 | 8 | 8 | 8 |
-| Pochta hisoblari | 0 | 1 | 2 | 3 | 3 |
-| Kunlik kampaniya qoralamalari | 5 | 15 | 30 | 60 | 60 |
-| Videoning maksimal davomiyligi | Mavjud emas | 30 soniya | 90 soniya | 180 soniya | Oʻz resurslari/API |
+### Shaxsiy tariflar
 
-Boshqariladigan AI token kvotalari ushbu hujjatda qatʼiy belgilanmaydi; [amaldagi rasmiy ochiq tarif siyosatidan](https://app.foxnext.online/api/public/pricing) olinadi. Haqiqiy mavjud miqdor hisob huquqi va foydalanish davriga ham bogʻliq; qoldiqni ish muhitida tekshiring.
+| Imkoniyat | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| Narx (USD) | $0 | $5/oy / $50/yil | $12/oy / $120/yil | $19/oy / $190/yil |
+| Oylik AI tokenlari | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) | [Amaldagi kvota](https://app.foxnext.online/api/public/pricing) |
+| Saqlash joyi | 20 MB | 200 MB | 200 MB | 200 MB |
+| Ulangan veb-saytlar | 1 | 10 | 10 | 10 |
+| Oylik SEO sahifalari (umumiy) | 50 | 300 | 600 | 900 |
+| Ijtimoiy hisoblar | 2 | 8 | 8 | 8 |
+| Pochta hisoblari | 0 | 1 | 2 | 3 |
+| Kunlik kampaniya qoralamalari | 5 | 15 | 30 | 60 |
+| Videoning maksimal davomiyligi | Mavjud emas | 30 soniya | 90 soniya | 180 soniya |
 
-Free doimiy tarif, sinov emas. Pullik Cloud tariflari foydalanish davrlari va saqlash kvotalariga ega. Free video yaratmaydi. Ish stoli brauzer kengaytmasi va Android video yaratishni qoʻllaydi; Windows majburiy emas. Mobil brauzer video yaratishni qoʻllamaydi. Media ishlovi tarif, mos uskuna va sozlangan xizmatlarga bogʻliq. Lifetime shaxsiy server uchun litsenziyadir, Cloud obunasi emas. Foydalanuvchi oʻzi AI API va modelni tanlaydi, xarid qiladi va uskunani taʼminlaydi; sifat va xarajat shu tanlovlarga bogʻliq. Fox Next uchinchi tomon APIʼlarining sifati, narxi, uzilishi yoki ishlashi uchun javobgar emas; API provayderiga murojaat qiling. Barcha tariflarda ACFN dasturiy taʼminotiga yordam bir xil. Rasmiy chiqarish tasdigʻigacha yuklab olish havolalari oʻchirilgan.
+### Professional tariflar
 
-Shaxsiy API (BYOK) Basic, Pro, Pro Plus va Lifetimeʼda mavjud, Freeʼda emas. Mos ish muhitida ikkitagacha maxsus agent sozlanishi mumkin; ular ruxsat etilgan vosita va maʼlumotlar bilan cheklangan, himoyalangan asosiy agent huquqlarini olmaydi. Kampaniya turkumida 1000 tagacha qoralama soʻralishi mumkin; kunlik oʻtkazuvchanlik va provayder/tarif cheklovlari amal qiladi.
+| Imkoniyat | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| Narx (USD) | $49 (bir marta) | $49/oy / $529/yil | $99/oy / $1,069/yil |
+| Oylik AI tokenlari | Oʻz resurslari/API | Pro Plus'dan 2,5 baravar (187,500,000) | Pro Plus'dan 5 baravar (375,000,000) |
+| Saqlash joyi | Oʻz saqlash joyi (server yoki Windows; Fox Next bulut saqlash joyi yoʻq) | 500 MB | 500 MB |
+| Ulangan veb-saytlar | 10 | 15 | 30 |
+| Oylik SEO sahifalari (umumiy) | Umumiy oylik cheklov yoʻq (tasdiqlangan shaxsiy nashr) | 2,250 | 4,500 |
+| Ijtimoiy hisoblar | 8 | 12 | 20 |
+| Pochta hisoblari | 3 | 5 | 10 |
+| Kunlik kampaniya qoralamalari | 60 | 150 | 300 |
+| Videoning maksimal davomiyligi | Oʻz resurslari/API | 180 soniya | 180 soniya |
+| Siljiydigan 5 soatlik limit | Tatbiq etilmaydi (oʻz resurslari) | Yoʻq | Yoʻq |
+| Google Drive | Platforma ruxsatlariga bogʻliq | Katta media fayllari uchun tavsiya etiladi | Katta media fayllari uchun tavsiya etiladi |
+| Meta hisoblari | Platforma ruxsatlariga bogʻliq | 2 | 4 |
+| TikTok hisoblari | Platforma ruxsatlariga bogʻliq | 2 | 4 |
+| LinkedIn hisoblari | Platforma ruxsatlariga bogʻliq | 1 | 2 |
+
+Yillik toʻlov: pullik shaxsiy tariflarda ikki oy bepul. Creator va Business yillik toʻlovda 10% chegirmaga ega (butun AQSh dollarigacha yaxlitlangan). Yillik Cloud obunalarida har oy yillik kvotaning 1/12 qismi beriladi, foydalanilmagan kvota 2–3 oygacha koʻchiriladi.
+
+Boshqariladigan AI token kvotalari [amaldagi rasmiy ochiq tarif siyosatidan](https://app.foxnext.online/api/public/pricing) olinadi. Haqiqiy mavjud miqdor hisob huquqi va foydalanish davriga ham bogʻliq; qoldiqni ish muhitida tekshiring.
+
+Free doimiy tarif, sinov emas. Pullik Cloud tariflarida saqlash kvotalari bor; shaxsiy Cloud tariflarida siljiydigan 5 soatlik foydalanish limiti mavjud. Creator va Business 5 soatlik limitga ega emas; oylik kvota, tarif va provayder cheklovlari amal qiladi. Free video yaratmaydi. Ish stoli brauzer kengaytmasi va Android video yaratishni qoʻllaydi; Windows majburiy emas. Mobil brauzer video yaratishni qoʻllamaydi. Media ishlovi tarif, mos uskuna va sozlangan xizmatlarga bogʻliq. Lifetime shaxsiy server uchun litsenziyadir, Cloud obunasi emas. Foydalanuvchi oʻzi AI API va modelni tanlaydi, xarid qiladi va uskunani taʼminlaydi; sifat va xarajat shu tanlovlarga bogʻliq. Fox Next uchinchi tomon APIʼlarining sifati, narxi, uzilishi yoki ishlashi uchun javobgar emas; API provayderiga murojaat qiling. Barcha tariflarda ACFN dasturiy taʼminotiga yordam bir xil. Rasmiy chiqarish tasdigʻigacha yuklab olish havolalari oʻchirilgan.
+
+Shaxsiy API (BYOK) Basic, Pro, Pro Plus, Lifetime, Creator va Businessʼda mavjud, Freeʼda emas. Mos ish muhitida ikkitagacha maxsus agent sozlanishi mumkin; ular ruxsat etilgan vosita va maʼlumotlar bilan cheklangan, himoyalangan asosiy agent huquqlarini olmaydi. Kampaniya turkumida 1000 tagacha qoralama soʻralishi mumkin; kunlik oʻtkazuvchanlik va provayder/tarif cheklovlari amal qiladi.
 
 [Tariflar](https://foxnext.online/uz/plans.html) · [Tariflarning toʻliq grafik taqqoslanishi](https://foxnext.online/uz/plan-comparison.html)
 

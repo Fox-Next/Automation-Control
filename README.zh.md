@@ -28,7 +28,7 @@ Automation Control 是面向企业的工作空间，用于协调八个 AI 智能
 
 ## 支持的平台与集成
 
-支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、TikTok 和 Facebook 八个平台。Facebook、Instagram、YouTube、LinkedIn 和 TikTok 通过各平台的开发者应用一键登录账号进行连接，无需手动输入 API 密钥。Telegram 使用机器人令牌连接；X (Twitter) 和 WhatsApp 使用基于 API 的连接。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 支持两个可操作账号：Telegram 和 Instagram 各最多一个。Basic、Pro、Pro Plus 和 Lifetime 均支持总计最多八个社交账号，其中 Telegram 最多两个，具体操作受平台权限限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。尚未提供公开开发者 API 文档。
+支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、TikTok 和 Facebook 八个平台。Facebook、Instagram、YouTube、LinkedIn 和 TikTok 通过各平台的开发者应用一键登录账号进行连接，无需手动输入 API 密钥。Telegram 使用机器人令牌连接；X (Twitter) 和 WhatsApp 使用基于 API 的连接。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 支持两个可操作账号：Telegram 和 Instagram 各最多一个。Basic、Pro、Pro Plus 和 Lifetime 均支持总计最多八个社交账号，其中 Telegram 最多两个。Creator 和 Business 的社交账号总数上限分别为 12 和 20；Meta 和 TikTok 分别为 2 和 4，LinkedIn 分别为 1 和 2。具体连接仍受平台权限限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。尚未提供公开开发者 API 文档。
 
 ### ACFN 如何为您工作？
 
@@ -51,23 +51,46 @@ ACFN 根据您的目标及各平台格式编写创意方案、脚本、帖子、
 
 ## 套餐与版本
 
-| 功能 | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| 价格（美元） | $0 | $5/月 / $50/年 | $12/月 / $120/年 | $19/月 / $190/年 | $49 (一次性) |
-| 每月 AI 令牌 | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) | 自有资源/API |
-| 存储 | 20 MB | 200 MB | 200 MB | 200 MB | 自有存储（服务器或 Windows；无 Fox Next 云存储） |
-| 连接网站 | 1 | 10 | 10 | 10 | 10 |
-| 每月 SEO 页面（共享） | 50 | 300 | 600 | 900 | 无共享月度配额（经验证的个人版本） |
-| 社交账号 | 2 | 8 | 8 | 8 | 8 |
-| 电子邮件账号 | 0 | 1 | 2 | 3 | 3 |
-| 每日活动草稿 | 5 | 15 | 30 | 60 | 60 |
-| 最长视频时长 | 不可用 | 30 秒 | 90 秒 | 180 秒 | 自有资源/API |
+### 个人方案
 
-托管 AI 令牌额度由[当前官方公开定价政策](https://app.foxnext.online/api/public/pricing)提供，而不是在此文档中固定。实际可用额度还取决于账号资格和使用时间窗口，以工作空间显示的余额为准。
+| 功能 | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| 价格（美元） | $0 | $5/月 / $50/年 | $12/月 / $120/年 | $19/月 / $190/年 |
+| 每月 AI 令牌 | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) | [当前额度](https://app.foxnext.online/api/public/pricing) |
+| 存储 | 20 MB | 200 MB | 200 MB | 200 MB |
+| 连接网站 | 1 | 10 | 10 | 10 |
+| 每月 SEO 页面（共享） | 50 | 300 | 600 | 900 |
+| 社交账号 | 2 | 8 | 8 | 8 |
+| 电子邮件账号 | 0 | 1 | 2 | 3 |
+| 每日活动草稿 | 5 | 15 | 30 | 60 |
+| 最长视频时长 | 不可用 | 30 秒 | 90 秒 | 180 秒 |
 
-Free 为长期套餐，非试用。付费 Cloud 套餐受使用时间窗口和存储配额限制。Free 不提供视频生成。桌面浏览器扩展和 Android 支持视频生成，无须强制安装 Windows；移动浏览器不支持视频生成。媒体处理取决于套餐、兼容硬件和配置的服务。Lifetime 是授权的个人服务器版本，而非云订阅。用户自行选择购买 AI API 和模型并提供硬件，输出质量和运行成本取决于这些选择。Fox Next 不对第三方 API 的质量、费用、中断或运行负责，相关问题应联系 API 提供商。所有套餐的 ACFN 软件支持相同。下载链接在正式发布获准前保持禁用。
+### 专业方案
 
-自带 API（BYOK）适用于 Basic、Pro、Pro Plus 和 Lifetime，Free 不适用。符合条件的工作空间最多可配置两个自定义智能体；它们仅能访问允许的工具和信息，不继承受保护的核心智能体权限。每批营销活动可请求最多 1000 份草稿，但受每日处理量及实际提供商和套餐限制。
+| 功能 | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| 价格（美元） | $49 (一次性) | $49/月 / $529/年 | $99/月 / $1,069/年 |
+| 每月 AI 令牌 | 自有资源/API | Pro Plus 的 2.5 倍（187,500,000） | Pro Plus 的 5 倍（375,000,000） |
+| 存储 | 自有存储（服务器或 Windows；无 Fox Next 云存储） | 500 MB | 500 MB |
+| 连接网站 | 10 | 15 | 30 |
+| 每月 SEO 页面（共享） | 无共享月度配额（经验证的个人版本） | 2,250 | 4,500 |
+| 社交账号 | 8 | 12 | 20 |
+| 电子邮件账号 | 3 | 5 | 10 |
+| 每日活动草稿 | 60 | 150 | 300 |
+| 最长视频时长 | 自有资源/API | 180 秒 | 180 秒 |
+| 滚动 5 小时额度限制 | 不适用（自有资源） | 无 | 无 |
+| Google Drive | 取决于平台授权 | 建议用于大容量媒体文件 | 建议用于大容量媒体文件 |
+| Meta 账户 | 取决于平台授权 | 2 | 4 |
+| TikTok 账户 | 取决于平台授权 | 2 | 4 |
+| LinkedIn 账户 | 取决于平台授权 | 1 | 2 |
+
+年度付款：个人付费方案赠送两个月。Creator 和 Business 年付享 10% 折扣（四舍五入至整数美元）。年度云端订阅每月发放年度配额的 1/12，未用配额可累计顺延 2–3 个月。
+
+托管 AI 令牌额度由[当前官方公开定价政策](https://app.foxnext.online/api/public/pricing)提供。实际可用额度还取决于账号资格和使用时间窗口，以工作空间显示的余额为准。
+
+Free 为长期套餐，非试用。付费 Cloud 套餐受存储配额限制；个人云端方案设有滚动 5 小时额度限制。Creator 和 Business 不受滚动 5 小时限制，但月度配额、套餐与服务商限制仍适用。Free 不提供视频生成。桌面浏览器扩展和 Android 支持视频生成，无须强制安装 Windows；移动浏览器不支持视频生成。媒体处理取决于套餐、兼容硬件和配置的服务。Lifetime 是授权的个人服务器版本，而非云订阅。用户自行选择购买 AI API 和模型并提供硬件，输出质量和运行成本取决于这些选择。Fox Next 不对第三方 API 的质量、费用、中断或运行负责，相关问题应联系 API 提供商。所有套餐的 ACFN 软件支持相同。下载链接在正式发布获准前保持禁用。
+
+自带 API（BYOK）适用于 Basic、Pro、Pro Plus、Lifetime、Creator 和 Business，Free 不适用。符合条件的工作空间最多可配置两个自定义智能体；它们仅能访问允许的工具和信息，不继承受保护的核心智能体权限。每批营销活动可请求最多 1000 份草稿，但受每日处理量及实际提供商和套餐限制。
 
 [套餐](https://foxnext.online/zh/plans.html) · [完整图形化套餐比较](https://foxnext.online/zh/plan-comparison.html)
 

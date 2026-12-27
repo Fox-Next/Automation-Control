@@ -28,7 +28,7 @@ Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen
 
 ## Platform dan integrasi yang didukung
 
-Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok dan Facebook. Hubungkan Facebook, Instagram, YouTube, LinkedIn dan TikTok dengan satu klik melalui login akun di aplikasi pengembang platform masing-masing, tanpa memasukkan kunci API secara manual. Telegram terhubung menggunakan token bot; X (Twitter) dan WhatsApp menggunakan koneksi berbasis API. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan dua akun operasional: maksimal satu Telegram dan satu Instagram. Basic, Pro, Pro Plus dan Lifetime masing-masing mengizinkan hingga delapan akun sosial secara total, termasuk maksimal dua Telegram, sesuai izin platform. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi.
+Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok dan Facebook. Hubungkan Facebook, Instagram, YouTube, LinkedIn dan TikTok dengan satu klik melalui login akun di aplikasi pengembang platform masing-masing, tanpa memasukkan kunci API secara manual. Telegram terhubung menggunakan token bot; X (Twitter) dan WhatsApp menggunakan koneksi berbasis API. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan dua akun operasional: maksimal satu Telegram dan satu Instagram. Basic, Pro, Pro Plus dan Lifetime masing-masing mengizinkan hingga delapan akun sosial secara total, termasuk maksimal dua Telegram. Creator dan Business mengizinkan hingga 12 dan 20 akun sosial secara total; batas akun Meta dan TikTok masing-masing 2 dan 4, sementara LinkedIn 1 dan 2. Izin platform tetap berlaku. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi.
 
 ### Cara ACFN bekerja untuk Anda
 
@@ -51,23 +51,46 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 
 ## Paket dan edisi
 
-| Fitur | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| Harga (USD) | $0 | $5/bulan / $50/tahun | $12/bulan / $120/tahun | $19/bulan / $190/tahun | $49 (sekali bayar) |
-| Token AI per bulan | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | Sumber daya/API sendiri |
-| Penyimpanan | 20 MB | 200 MB | 200 MB | 200 MB | Penyimpanan sendiri (server atau Windows; tanpa penyimpanan cloud Fox Next) |
-| Situs web terhubung | 1 | 10 | 10 | 10 | 10 |
-| Halaman SEO bulanan (bersama) | 50 | 300 | 600 | 900 | Tidak ada batas bulanan bersama (edisi pribadi terverifikasi) |
-| Akun media sosial | 2 | 8 | 8 | 8 | 8 |
-| Akun email | 0 | 1 | 2 | 3 | 3 |
-| Draf kampanye harian | 5 | 15 | 30 | 60 | 60 |
-| Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 180 detik | Sumber daya/API sendiri |
+### Paket pribadi
 
-Kuota token AI terkelola ditentukan oleh [kebijakan harga publik resmi terkini](https://app.foxnext.online/api/public/pricing), bukan nilai tetap dalam dokumen ini. Ketersediaan aktual juga bergantung pada kelayakan akun dan jendela penggunaan; periksa saldo di ruang kerja.
+| Fitur | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| Harga (USD) | $0 | $5/bulan / $50/tahun | $12/bulan / $120/tahun | $19/bulan / $190/tahun |
+| Token AI per bulan | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) | [Kuota saat ini](https://app.foxnext.online/api/public/pricing) |
+| Penyimpanan | 20 MB | 200 MB | 200 MB | 200 MB |
+| Situs web terhubung | 1 | 10 | 10 | 10 |
+| Halaman SEO bulanan (bersama) | 50 | 300 | 600 | 900 |
+| Akun media sosial | 2 | 8 | 8 | 8 |
+| Akun email | 0 | 1 | 2 | 3 |
+| Draf kampanye harian | 5 | 15 | 30 | 60 |
+| Durasi video maksimum | Tidak tersedia | 30 detik | 90 detik | 180 detik |
 
-Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki jendela penggunaan dan kuota penyimpanan. Free tidak menyediakan pembuatan video. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
+### Paket profesional
 
-API pribadi (BYOK) tersedia untuk Basic, Pro, Pro Plus dan Lifetime, bukan Free. Hingga dua agen khusus per ruang kerja dapat dikonfigurasi jika memenuhi syarat; aksesnya dibatasi pada alat dan informasi yang diizinkan, tanpa mewarisi hak agen inti yang dilindungi. Batch kampanye dapat meminta hingga 1.000 draf, sesuai kapasitas harian serta batas penyedia/paket.
+| Fitur | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| Harga (USD) | $49 (sekali bayar) | $49/bulan / $529/tahun | $99/bulan / $1,069/tahun |
+| Token AI per bulan | Sumber daya/API sendiri | 2,5× Pro Plus (187,500,000) | 5× Pro Plus (375,000,000) |
+| Penyimpanan | Penyimpanan sendiri (server atau Windows; tanpa penyimpanan cloud Fox Next) | 500 MB | 500 MB |
+| Situs web terhubung | 10 | 15 | 30 |
+| Halaman SEO bulanan (bersama) | Tidak ada batas bulanan bersama (edisi pribadi terverifikasi) | 2,250 | 4,500 |
+| Akun media sosial | 8 | 12 | 20 |
+| Akun email | 3 | 5 | 10 |
+| Draf kampanye harian | 60 | 150 | 300 |
+| Durasi video maksimum | Sumber daya/API sendiri | 180 detik | 180 detik |
+| Batas penggunaan bergulir 5 jam | Tidak berlaku (sumber daya sendiri) | Tidak ada | Tidak ada |
+| Google Drive | Sesuai izin platform | Disarankan untuk media berukuran besar | Disarankan untuk media berukuran besar |
+| Akun Meta | Sesuai izin platform | 2 | 4 |
+| Akun TikTok | Sesuai izin platform | 2 | 4 |
+| Akun LinkedIn | Sesuai izin platform | 1 | 2 |
+
+Pembayaran tahunan: paket pribadi berbayar mencakup dua bulan gratis. Creator dan Business memperoleh diskon tahunan 10% (dibulatkan ke dolar AS penuh). Langganan Cloud tahunan mengalokasikan 1/12 kuota tahunan setiap bulan; sisa kuota dapat dibawa selama 2–3 bulan.
+
+Kuota token AI terkelola ditentukan oleh [kebijakan harga publik resmi terkini](https://app.foxnext.online/api/public/pricing). Ketersediaan aktual juga bergantung pada kelayakan akun dan jendela penggunaan; periksa saldo di ruang kerja.
+
+Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki kuota penyimpanan; paket Cloud pribadi memiliki batas penggunaan bergulir 5 jam. Creator dan Business tidak memiliki batas 5 jam, tetapi kuota bulanan serta batas paket dan penyedia tetap berlaku. Free tidak menyediakan pembuatan video. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
+
+API pribadi (BYOK) tersedia untuk Basic, Pro, Pro Plus, Lifetime, Creator dan Business, bukan Free. Hingga dua agen khusus per ruang kerja dapat dikonfigurasi jika memenuhi syarat; aksesnya dibatasi pada alat dan informasi yang diizinkan, tanpa mewarisi hak agen inti yang dilindungi. Batch kampanye dapat meminta hingga 1.000 draf, sesuai kapasitas harian serta batas penyedia/paket.
 
 [Paket](https://foxnext.online/id/plans.html) · [Perbandingan grafis lengkap paket](https://foxnext.online/id/plan-comparison.html)
 

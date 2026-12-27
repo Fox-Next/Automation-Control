@@ -28,7 +28,7 @@ Automation Control is a workspace for businesses to coordinate eight AI agents, 
 
 ## Supported platforms and integrations
 
-The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok and Facebook. Connect Facebook, Instagram, YouTube, LinkedIn and TikTok with one-click account sign-in through the respective platform's developer app, without manually entering API keys. Telegram connects using a bot token; X (Twitter) and WhatsApp use API-based connections. Public profile links are not operational connections. Use account authorization and the supported permissions for each action; not every platform supports every type of reply, analysis or publishing. Free allows two operational accounts: at most one Telegram and one Instagram account. Basic, Pro, Pro Plus and Lifetime each allow up to eight social accounts total, including at most two Telegram accounts, subject to platform permissions. Eligible paid/Lifetime accounts may separately connect Google Drive; Google sign-in does not grant Drive access. Email, desktop browser extensions, AI provider/model configuration and supported MCP tools depend on plan, edition and authorization. A public developer API is not documented.
+The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok and Facebook. Connect Facebook, Instagram, YouTube, LinkedIn and TikTok with one-click account sign-in through the respective platform's developer app, without manually entering API keys. Telegram connects using a bot token; X (Twitter) and WhatsApp use API-based connections. Public profile links are not operational connections. Use account authorization and the supported permissions for each action; not every platform supports every type of reply, analysis or publishing. Free allows two operational accounts: at most one Telegram and one Instagram account. Basic, Pro, Pro Plus and Lifetime each allow up to eight social accounts total, including at most two Telegram accounts. Creator and Business allow up to 12 and 20 total social accounts respectively, with Meta and TikTok limits of 2 and 4 and LinkedIn limits of 1 and 2, respectively. All connections remain subject to platform permissions. Eligible paid/Lifetime accounts may separately connect Google Drive; Google sign-in does not grant Drive access. Email, desktop browser extensions, AI provider/model configuration and supported MCP tools depend on plan, edition and authorization. A public developer API is not documented.
 
 ### How ACFN works for you
 
@@ -51,23 +51,46 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 
 ## Plans and editions
 
-| Feature | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| Price (USD) | $0 | $5/mo / $50/yr | $12/mo / $120/yr | $19/mo / $190/yr | $49 (one-time) |
-| Monthly AI tokens | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | Own resources / API |
-| Storage | 20 MB | 200 MB | 200 MB | 200 MB | Own storage (server or Windows; no Fox Next cloud storage) |
-| Connected websites | 1 | 10 | 10 | 10 | 10 |
-| Monthly SEO pages (shared) | 50 | 300 | 600 | 900 | No shared monthly cap (verified personal edition) |
-| Social accounts | 2 | 8 | 8 | 8 | 8 |
-| Email accounts | 0 | 1 | 2 | 3 | 3 |
-| Daily campaign drafts | 5 | 15 | 30 | 60 | 60 |
-| Maximum video length | Not available | 30 s | 90 s | 180 s | Own resources / API |
+### Personal plans
 
-Managed AI token allowances are supplied by the [current official public pricing policy](https://app.foxnext.online/api/public/pricing), not fixed in this document. Actual availability also depends on account eligibility and usage windows; see the workspace for the available balance.
+| Feature | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| Price (USD) | $0 | $5/mo / $50/yr | $12/mo / $120/yr | $19/mo / $190/yr |
+| Monthly AI tokens | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) | [Current allowance](https://app.foxnext.online/api/public/pricing) |
+| Storage | 20 MB | 200 MB | 200 MB | 200 MB |
+| Connected websites | 1 | 10 | 10 | 10 |
+| Monthly SEO pages (shared) | 50 | 300 | 600 | 900 |
+| Social accounts | 2 | 8 | 8 | 8 |
+| Email accounts | 0 | 1 | 2 | 3 |
+| Daily campaign drafts | 5 | 15 | 30 | 60 |
+| Maximum video length | Not available | 30 s | 90 s | 180 s |
 
-Free is a standing plan, not a trial. Paid Cloud plans have usage windows and storage quotas. Video is not available on Free. The desktop browser extension and Android support video production; installing Windows is not mandatory. Mobile browsers do not support video production. Media processing depends on plan, compatible hardware and configured services. Lifetime is a licensed personal-server edition, not a Cloud subscription. Its owner obtains and pays for the chosen AI API/model and provides the hardware; output quality and operating cost depend on these choices. Fox Next is not responsible for third-party API quality, cost, interruptions or operation; contact the API provider for those issues. ACFN software support is the same for all plans. Download links remain inactive until the official release is authorized.
+### Professional plans
 
-Personal API (BYOK) is available on Basic, Pro, Pro Plus and Lifetime, not Free. Up to two custom agents per workspace may be configured where eligible; they are restricted to permitted tools and information and cannot inherit protected core-agent privileges. Campaign batch requests can contain up to 1,000 drafts, subject to daily throughput and actual provider/plan restrictions.
+| Feature | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| Price (USD) | $49 (one-time) | $49/mo / $529/yr | $99/mo / $1,069/yr |
+| Monthly AI tokens | Own resources / API | 2.5× Pro Plus (187,500,000) | 5× Pro Plus (375,000,000) |
+| Storage | Own storage (server or Windows; no Fox Next cloud storage) | 500 MB | 500 MB |
+| Connected websites | 10 | 15 | 30 |
+| Monthly SEO pages (shared) | No shared monthly cap (verified personal edition) | 2,250 | 4,500 |
+| Social accounts | 8 | 12 | 20 |
+| Email accounts | 3 | 5 | 10 |
+| Daily campaign drafts | 60 | 150 | 300 |
+| Maximum video length | Own resources / API | 180 s | 180 s |
+| Rolling 5-hour limit | Not applicable (own resources) | No | No |
+| Google Drive | Subject to platform permissions | Recommended for large media | Recommended for large media |
+| Meta accounts | Subject to platform permissions | 2 | 4 |
+| TikTok accounts | Subject to platform permissions | 2 | 4 |
+| LinkedIn accounts | Subject to platform permissions | 1 | 2 |
+
+Annual billing: Personal paid plans include two months free. Creator and Business have a 10% annual discount (rounded to a whole US dollar). Annual Cloud quotas are credited monthly (1/12 of the annual allowance), with unused quota rolling over for up to 2–3 months.
+
+Managed AI token allowances are supplied by the [current official public pricing policy](https://app.foxnext.online/api/public/pricing). Actual availability also depends on account eligibility and usage windows; see the workspace for the available balance.
+
+Free is a standing plan, not a trial. Paid Cloud plans have storage quotas; Personal Cloud plans have a rolling 5-hour usage window. Creator and Business have no rolling 5-hour limit, while monthly allowances and provider/plan restrictions still apply. Video is not available on Free. The desktop browser extension and Android support video production; installing Windows is not mandatory. Mobile browsers do not support video production. Media processing depends on plan, compatible hardware and configured services. Lifetime is a licensed personal-server edition, not a Cloud subscription. Its owner obtains and pays for the chosen AI API/model and provides the hardware; output quality and operating cost depend on these choices. Fox Next is not responsible for third-party API quality, cost, interruptions or operation; contact the API provider for those issues. ACFN software support is the same for all plans. Download links remain inactive until the official release is authorized.
+
+Personal API (BYOK) is available on Basic, Pro, Pro Plus, Lifetime, Creator and Business, not Free. Up to two custom agents per workspace may be configured where eligible; they are restricted to permitted tools and information and cannot inherit protected core-agent privileges. Campaign batch requests can contain up to 1,000 drafts, subject to daily throughput and actual provider/plan restrictions.
 
 [Plans](https://foxnext.online/en/plans.html) · [Full graphical plan comparison](https://foxnext.online/en/plan-comparison.html)
 

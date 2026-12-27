@@ -28,7 +28,7 @@ Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten z
 
 ## Unterstützte Plattformen und Integrationen
 
-Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok und Facebook. Facebook, Instagram, YouTube, LinkedIn und TikTok lassen sich per Ein-Klick-Anmeldung über die Entwickler-App der jeweiligen Plattform verbinden, ohne API-Schlüssel manuell eingeben zu müssen. Telegram wird über ein Bot-Token verbunden; X (Twitter) und WhatsApp verwenden API-basierte Verbindungen. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free erlaubt zwei operative Konten: höchstens ein Telegram- und ein Instagram-Konto. Basic, Pro, Pro Plus und Lifetime erlauben jeweils insgesamt bis zu acht Social-Media-Konten, davon höchstens zwei Telegram-Konten, abhängig von den Plattformberechtigungen. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist nicht dokumentiert.
+Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok und Facebook. Facebook, Instagram, YouTube, LinkedIn und TikTok lassen sich per Ein-Klick-Anmeldung über die Entwickler-App der jeweiligen Plattform verbinden, ohne API-Schlüssel manuell eingeben zu müssen. Telegram wird über ein Bot-Token verbunden; X (Twitter) und WhatsApp verwenden API-basierte Verbindungen. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free erlaubt zwei operative Konten: höchstens ein Telegram- und ein Instagram-Konto. Basic, Pro, Pro Plus und Lifetime erlauben jeweils insgesamt bis zu acht Social-Media-Konten, davon höchstens zwei Telegram-Konten. Creator und Business erlauben insgesamt bis zu 12 bzw. 20 Social-Media-Konten; Meta und TikTok sind jeweils auf 2 bzw. 4, LinkedIn auf 1 bzw. 2 Konten begrenzt. Die Plattformberechtigungen gelten weiterhin. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist nicht dokumentiert.
 
 ### Wie ACFN für Sie arbeitet
 
@@ -51,23 +51,46 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 
 ## Tarife und Editionen
 
-| Merkmal | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| Preis (USD) | $0 | $5/Monat / $50/Jahr | $12/Monat / $120/Jahr | $19/Monat / $190/Jahr | $49 (einmalig) |
-| KI-Token pro Monat | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | Eigene Ressourcen/API |
-| Speicher | 20 MB | 200 MB | 200 MB | 200 MB | Eigener Speicher (Server oder Windows; kein Fox Next Cloud-Speicher) |
-| Verbundene Websites | 1 | 10 | 10 | 10 | 10 |
-| SEO-Seiten pro Monat (gemeinsam) | 50 | 300 | 600 | 900 | Kein gemeinsames Monatslimit (verifizierte persönliche Edition) |
-| Social-Media-Konten | 2 | 8 | 8 | 8 | 8 |
-| E-Mail-Konten | 0 | 1 | 2 | 3 | 3 |
-| Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 | 60 |
-| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 180 s | Eigene Ressourcen/API |
+### Persönliche Tarife
 
-Die Kontingente verwalteter KI-Token stammen aus der [aktuellen offiziellen öffentlichen Tarifregelung](https://app.foxnext.online/api/public/pricing) und sind hier nicht fest vorgegeben. Die tatsächliche Verfügbarkeit hängt auch von Kontoberechtigung und Nutzungsfenstern ab; der Arbeitsbereich zeigt das verfügbare Guthaben.
+| Merkmal | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| Preis (USD) | $0 | $5/Monat / $50/Jahr | $12/Monat / $120/Jahr | $19/Monat / $190/Jahr |
+| KI-Token pro Monat | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) | [Aktuelles Kontingent](https://app.foxnext.online/api/public/pricing) |
+| Speicher | 20 MB | 200 MB | 200 MB | 200 MB |
+| Verbundene Websites | 1 | 10 | 10 | 10 |
+| SEO-Seiten pro Monat (gemeinsam) | 50 | 300 | 600 | 900 |
+| Social-Media-Konten | 2 | 8 | 8 | 8 |
+| E-Mail-Konten | 0 | 1 | 2 | 3 |
+| Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 |
+| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 180 s |
 
-Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Nutzungsfenster und Speicherlimits. Free bietet keine Videoerstellung. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
+### Professionelle Tarife
 
-Eine eigene API (BYOK) ist in Basic, Pro, Pro Plus und Lifetime verfügbar, nicht in Free. In berechtigten Arbeitsbereichen können bis zu zwei benutzerdefinierte Agenten eingerichtet werden; sie bleiben auf erlaubte Werkzeuge und Daten beschränkt und übernehmen keine geschützten Kernagentenrechte. Kampagnenserien können bis zu 1.000 Entwürfe anfordern, unter Beachtung der täglichen Kapazität sowie Anbieter- und Tariflimits.
+| Merkmal | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| Preis (USD) | $49 (einmalig) | $49/Monat / $529/Jahr | $99/Monat / $1,069/Jahr |
+| KI-Token pro Monat | Eigene Ressourcen/API | 2,5× Pro Plus (187,500,000) | 5× Pro Plus (375,000,000) |
+| Speicher | Eigener Speicher (Server oder Windows; kein Fox Next Cloud-Speicher) | 500 MB | 500 MB |
+| Verbundene Websites | 10 | 15 | 30 |
+| SEO-Seiten pro Monat (gemeinsam) | Kein gemeinsames Monatslimit (verifizierte persönliche Edition) | 2,250 | 4,500 |
+| Social-Media-Konten | 8 | 12 | 20 |
+| E-Mail-Konten | 3 | 5 | 10 |
+| Kampagnenentwürfe pro Tag | 60 | 150 | 300 |
+| Maximale Videodauer | Eigene Ressourcen/API | 180 s | 180 s |
+| Rollierendes 5-Stunden-Nutzungslimit | Entfällt (eigene Ressourcen) | Nein | Nein |
+| Google Drive | Abhängig von Plattformberechtigungen | Für große Mediendateien empfohlen | Für große Mediendateien empfohlen |
+| Meta-Konten | Abhängig von Plattformberechtigungen | 2 | 4 |
+| TikTok-Konten | Abhängig von Plattformberechtigungen | 2 | 4 |
+| LinkedIn-Konten | Abhängig von Plattformberechtigungen | 1 | 2 |
+
+Jahreszahlung: Persönliche Bezahl-Tarife enthalten zwei Gratismonate. Creator und Business erhalten 10 % Jahresrabatt (auf ganze US-Dollar gerundet). Bei Jahresabos wird monatlich 1/12 des Jahreskontingents gutgeschrieben, unverbrauchte Kontingente werden bis zu 2–3 Monate übertragen.
+
+Die Kontingente verwalteter KI-Token stammen aus der [aktuellen offiziellen öffentlichen Tarifregelung](https://app.foxnext.online/api/public/pricing). Die tatsächliche Verfügbarkeit hängt auch von Kontoberechtigung und Nutzungsfenstern ab; der Arbeitsbereich zeigt das verfügbare Guthaben.
+
+Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Speicherlimits; persönliche Cloud-Tarife haben ein rollierendes 5-Stunden-Nutzungsfenster. Creator und Business haben kein rollierendes 5-Stunden-Limit; Monatskontingente sowie Tarif- und Anbietergrenzen gelten weiterhin. Free bietet keine Videoerstellung. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
+
+Eine eigene API (BYOK) ist in Basic, Pro, Pro Plus, Lifetime, Creator und Business verfügbar, nicht in Free. In berechtigten Arbeitsbereichen können bis zu zwei benutzerdefinierte Agenten eingerichtet werden; sie bleiben auf erlaubte Werkzeuge und Daten beschränkt und übernehmen keine geschützten Kernagentenrechte. Kampagnenserien können bis zu 1.000 Entwürfe anfordern, unter Beachtung der täglichen Kapazität sowie Anbieter- und Tariflimits.
 
 [Tarife](https://foxnext.online/de/plans.html) · [Vollständiger grafischer Tarifvergleich](https://foxnext.online/de/plan-comparison.html)
 

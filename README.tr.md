@@ -28,7 +28,7 @@ Automation Control, işletmelerin sekiz yapay zekâ ajanını koordine etmesi, i
 
 ## Desteklenen platformlar ve entegrasyonlar
 
-Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok ve Facebook. Facebook, Instagram, YouTube, LinkedIn ve TikTok, ilgili platformun geliştirici uygulaması üzerinden tek tıkla hesap girişiyle bağlanır; API anahtarını elle girmek gerekmez. Telegram bot token'ı ile bağlanır; X (Twitter) ve WhatsApp API tabanlı bağlantılar kullanır. Herkese açık profil bağlantısı, işlemsel hesap bağlantısı değildir. Her işlem için gerekli hesap yetkisini verin; her platform tüm yanıtlama, analiz veya yayınlama türlerini desteklemez. Free iki işlemsel hesap destekler: en fazla bir Telegram ve bir Instagram hesabı. Basic, Pro, Pro Plus ve Lifetime ayrı ayrı toplam sekiz sosyal medya hesabına, bunlardan en fazla iki Telegram hesabına izin verir; platform yetkileri geçerlidir. Uygun ücretli/Lifetime hesapları Google Drive'ı ayrı bağlayabilir; Google ile giriş Drive erişimi sağlamaz. E-posta, masaüstü tarayıcı uzantıları, yapay zekâ sağlayıcısı/model yapılandırması ve desteklenen MCP araçları plan, sürüm ve izne bağlıdır. Genel geliştirici API'si belgelenmemiştir.
+Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok ve Facebook. Facebook, Instagram, YouTube, LinkedIn ve TikTok, ilgili platformun geliştirici uygulaması üzerinden tek tıkla hesap girişiyle bağlanır; API anahtarını elle girmek gerekmez. Telegram bot token'ı ile bağlanır; X (Twitter) ve WhatsApp API tabanlı bağlantılar kullanır. Herkese açık profil bağlantısı, işlemsel hesap bağlantısı değildir. Her işlem için gerekli hesap yetkisini verin; her platform tüm yanıtlama, analiz veya yayınlama türlerini desteklemez. Free iki işlemsel hesap destekler: en fazla bir Telegram ve bir Instagram hesabı. Basic, Pro, Pro Plus ve Lifetime ayrı ayrı toplam sekiz sosyal medya hesabına, bunlardan en fazla iki Telegram hesabına izin verir. Creator ve Business toplamda sırasıyla en fazla 12 ve 20 sosyal hesaba izin verir; Meta ve TikTok hesabı sınırı 2 ve 4, LinkedIn hesabı sınırı 1 ve 2'dir. Platform yetkileri geçerlidir. Uygun ücretli/Lifetime hesapları Google Drive'ı ayrı bağlayabilir; Google ile giriş Drive erişimi sağlamaz. E-posta, masaüstü tarayıcı uzantıları, yapay zekâ sağlayıcısı/model yapılandırması ve desteklenen MCP araçları plan, sürüm ve izne bağlıdır. Genel geliştirici API'si belgelenmemiştir.
 
 ### ACFN sizin için nasıl çalışır?
 
@@ -51,23 +51,46 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 
 ## Planlar ve sürümler
 
-| Özellik | Free | Basic | Pro | Pro Plus | Lifetime |
-| --- | --- | --- | --- | --- | --- |
-| Fiyat (USD) | $0 | $5/ay / $50/yıl | $12/ay / $120/yıl | $19/ay / $190/yıl | $49 (tek seferlik) |
-| Aylık yapay zekâ token'ı | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | Kendi kaynakları/API |
-| Depolama | 20 MB | 200 MB | 200 MB | 200 MB | Kendi depolama alanı (sunucu veya Windows; Fox Next bulut depolaması yok) |
-| Bağlı web sitesi | 1 | 10 | 10 | 10 | 10 |
-| Aylık SEO sayfası (ortak) | 50 | 300 | 600 | 900 | Ortak aylık sınır yok (doğrulanmış kişisel sürüm) |
-| Sosyal medya hesabı | 2 | 8 | 8 | 8 | 8 |
-| E-posta hesabı | 0 | 1 | 2 | 3 | 3 |
-| Günlük kampanya taslağı | 5 | 15 | 30 | 60 | 60 |
-| En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 180 sn | Kendi kaynakları/API |
+### Kişisel planlar
 
-Yönetilen yapay zekâ token kotaları bu belgede sabitlenmez; [güncel resmî genel fiyatlandırma politikasından](https://app.foxnext.online/api/public/pricing) alınır. Gerçek kullanılabilir miktar hesap uygunluğu ve kullanım dönemlerine de bağlıdır; kalan miktarı çalışma alanından kontrol edin.
+| Özellik | Free | Basic | Pro | Pro Plus |
+| --- | --- | --- | --- | --- |
+| Fiyat (USD) | $0 | $5/ay / $50/yıl | $12/ay / $120/yıl | $19/ay / $190/yıl |
+| Aylık yapay zekâ token'ı | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) | [Güncel kota](https://app.foxnext.online/api/public/pricing) |
+| Depolama | 20 MB | 200 MB | 200 MB | 200 MB |
+| Bağlı web sitesi | 1 | 10 | 10 | 10 |
+| Aylık SEO sayfası (ortak) | 50 | 300 | 600 | 900 |
+| Sosyal medya hesabı | 2 | 8 | 8 | 8 |
+| E-posta hesabı | 0 | 1 | 2 | 3 |
+| Günlük kampanya taslağı | 5 | 15 | 30 | 60 |
+| En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 180 sn |
 
-Free kalıcı plandır, deneme değildir. Ücretli Cloud planlarının kullanım zaman dilimleri ve depolama kotaları vardır. Free video üretimini içermez. Masaüstü tarayıcı uzantısı ve Android video üretimini destekler; Windows zorunlu değildir. Mobil tarayıcılar video üretimini desteklemez. Medya işlemleri plan, donanım ve yapılandırılmış servislere bağlıdır. Lifetime kişisel sunucu lisansıdır, Cloud aboneliği değildir. Kullanıcı kendi AI API'sini/modelini seçip satın alır ve donanım sağlar; çıktı kalitesi ve işletme maliyeti bu seçimlere bağlıdır. Fox Next üçüncü taraf API'lerinin kalitesi, maliyeti, kesintileri veya işleyişinden sorumlu değildir; bu konularda API sağlayıcısına başvurun. ACFN yazılım desteği tüm planlarda aynıdır. İndirme bağlantıları resmî yayın iznine kadar devre dışıdır.
+### Profesyonel planlar
 
-Kişisel API (BYOK) Basic, Pro, Pro Plus ve Lifetime'da kullanılabilir, Free'de kullanılamaz. Uygun çalışma alanında ikiye kadar özel ajan oluşturulabilir; izinli araç ve bilgilerle sınırlıdır, korumalı çekirdek ajan yetkilerini devralamaz. Kampanya grubu en fazla 1.000 taslak talep edebilir; günlük kapasite ve sağlayıcı/plan kısıtları geçerlidir.
+| Özellik | Lifetime | Creator | Business |
+| --- | --- | --- | --- |
+| Fiyat (USD) | $49 (tek seferlik) | $49/ay / $529/yıl | $99/ay / $1,069/yıl |
+| Aylık yapay zekâ token'ı | Kendi kaynakları/API | Pro Plus'ın 2,5 katı (187,500,000) | Pro Plus'ın 5 katı (375,000,000) |
+| Depolama | Kendi depolama alanı (sunucu veya Windows; Fox Next bulut depolaması yok) | 500 MB | 500 MB |
+| Bağlı web sitesi | 10 | 15 | 30 |
+| Aylık SEO sayfası (ortak) | Ortak aylık sınır yok (doğrulanmış kişisel sürüm) | 2,250 | 4,500 |
+| Sosyal medya hesabı | 8 | 12 | 20 |
+| E-posta hesabı | 3 | 5 | 10 |
+| Günlük kampanya taslağı | 60 | 150 | 300 |
+| En uzun video süresi | Kendi kaynakları/API | 180 sn | 180 sn |
+| 5 saatlik kayan kullanım limiti | Uygulanmaz (kendi kaynakları) | Yok | Yok |
+| Google Drive | Platform yetkilerine bağlı | Büyük medya dosyaları için önerilir | Büyük medya dosyaları için önerilir |
+| Meta hesapları | Platform yetkilerine bağlı | 2 | 4 |
+| TikTok hesapları | Platform yetkilerine bağlı | 2 | 4 |
+| LinkedIn hesapları | Platform yetkilerine bağlı | 1 | 2 |
+
+Yıllık ödeme: Ücretli kişisel planlarda iki ay ücretsizdir. Creator ve Business için yıllık ödemede %10 indirim uygulanır (tam ABD dolarına yuvarlanır). Yıllık Cloud aboneliklerinde yıllık kotanın 1/12'si her ay tanımlanır; kullanılmayan kota 2–3 aya kadar devreder.
+
+Yönetilen yapay zekâ token kotaları [güncel resmî genel fiyatlandırma politikasından](https://app.foxnext.online/api/public/pricing) alınır. Gerçek kullanılabilir miktar hesap uygunluğu ve kullanım dönemlerine de bağlıdır; kalan miktarı çalışma alanından kontrol edin.
+
+Free kalıcı plandır, deneme değildir. Ücretli Cloud planlarının depolama kotaları vardır; kişisel Cloud planlarında 5 saatlik kayan kullanım limiti bulunur. Creator ve Business için 5 saatlik limit yoktur; aylık kotalar, plan ve sağlayıcı sınırları devam eder. Free video üretimini içermez. Masaüstü tarayıcı uzantısı ve Android video üretimini destekler; Windows zorunlu değildir. Mobil tarayıcılar video üretimini desteklemez. Medya işlemleri plan, donanım ve yapılandırılmış servislere bağlıdır. Lifetime kişisel sunucu lisansıdır, Cloud aboneliği değildir. Kullanıcı kendi AI API'sini/modelini seçip satın alır ve donanım sağlar; çıktı kalitesi ve işletme maliyeti bu seçimlere bağlıdır. Fox Next üçüncü taraf API'lerinin kalitesi, maliyeti, kesintileri veya işleyişinden sorumlu değildir; bu konularda API sağlayıcısına başvurun. ACFN yazılım desteği tüm planlarda aynıdır. İndirme bağlantıları resmî yayın iznine kadar devre dışıdır.
+
+Kişisel API (BYOK) Basic, Pro, Pro Plus, Lifetime, Creator ve Business'da kullanılabilir, Free'de kullanılamaz. Uygun çalışma alanında ikiye kadar özel ajan oluşturulabilir; izinli araç ve bilgilerle sınırlıdır, korumalı çekirdek ajan yetkilerini devralamaz. Kampanya grubu en fazla 1.000 taslak talep edebilir; günlük kapasite ve sağlayıcı/plan kısıtları geçerlidir.
 
 [Planlar](https://foxnext.online/tr/plans.html) · [Tam grafiksel plan karşılaştırması](https://foxnext.online/tr/plan-comparison.html)
 
