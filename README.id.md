@@ -30,6 +30,23 @@ Automation Control adalah ruang kerja bisnis untuk mengoordinasikan delapan agen
 
 Delapan jaringan yang didukung adalah Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok dan Facebook. Hubungkan Facebook, Instagram, YouTube, LinkedIn dan TikTok dengan satu klik melalui login akun di aplikasi pengembang platform masing-masing, tanpa memasukkan kunci API secara manual. Telegram terhubung menggunakan token bot; X (Twitter) dan WhatsApp menggunakan koneksi berbasis API. Tautan profil publik bukan koneksi operasional. Gunakan otorisasi akun dan izin yang tepat untuk setiap tindakan; tidak semua platform mendukung semua jenis respons, analisis atau publikasi. Free mengizinkan dua akun operasional: maksimal satu Telegram dan satu Instagram. Basic, Pro, Pro Plus dan Lifetime masing-masing mengizinkan hingga delapan akun sosial secara total, termasuk maksimal dua Telegram, sesuai izin platform. Akun berbayar/Lifetime yang memenuhi syarat dapat menghubungkan Google Drive secara terpisah; login Google tidak memberikan akses Drive. Email, ekstensi browser desktop, konfigurasi penyedia/model AI dan alat MCP yang didukung bergantung pada paket, edisi dan otorisasi. API pengembang publik belum terdokumentasi.
 
+### Cara ACFN bekerja untuk Anda
+
+Saat pertama memulai, agen mengajukan beberapa pertanyaan untuk memahami Anda, bisnis, audiens, gaya, kebutuhan, dan tujuan Anda. Jawaban Anda menentukan prioritas. Agen merencanakan pekerjaan, mengoordinasikan spesialis, dan menyelesaikan tugas yang diberikan.
+
+ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan serta format platform. ACFN membuat teks, gambar, audio, dan teaser video, menyiapkannya untuk publikasi. ACFN menganalisis kinerja dan audiens media sosial serta mengaudit SEO situs web publik.
+
+- **Instagram**: Membuat dan menerbitkan postingan, Reels, dan Stories; membalas komentar dan DM serta berinteraksi dengan audiens.
+- **Telegram**: Asisten pribadi di Telegram: pesan teks dan suara dua arah, janji temu, balasan di grup, dan publikasi di kanal.
+- **YouTube**: Membuat dan menerbitkan Shorts dengan judul dan deskripsi; membalas komentar dan berinteraksi dengan penonton.
+- **X (Twitter)**: Membuat dan menerbitkan postingan, membalas mention dan pesan langsung, serta berinteraksi dengan audiens.
+- **LinkedIn**: Membuat dan menerbitkan postingan profesional, membaca dan membalas komentar, serta berinteraksi dengan jaringan.
+- **WhatsApp**: Mengelola percakapan pelanggan, mengirim dan menerima pesan, serta membalas otomatis dengan asisten AI.
+- **TikTok**: Membuat dan menerbitkan video pendek dengan caption yang sesuai audiens; mengelola publikasi video.
+- **Facebook**: Membuat dan menerbitkan postingan Halaman, membaca dan membalas komentar serta pesan Messenger.
+
+[Cara ACFN bekerja untuk Anda](https://foxnext.online/docs/id/acfn-overview.html)
+
 [Koneksi dan platform yang didukung](https://foxnext.online/id/integrations.html)
 
 ## Paket dan edisi

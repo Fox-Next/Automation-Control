@@ -30,6 +30,23 @@ Automation Control ist ein Arbeitsbereich für Unternehmen, um acht KI-Agenten z
 
 Unterstützt werden Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok und Facebook. Facebook, Instagram, YouTube, LinkedIn und TikTok lassen sich per Ein-Klick-Anmeldung über die Entwickler-App der jeweiligen Plattform verbinden, ohne API-Schlüssel manuell eingeben zu müssen. Telegram wird über ein Bot-Token verbunden; X (Twitter) und WhatsApp verwenden API-basierte Verbindungen. Öffentliche Profillinks sind keine operativen Verbindungen. Jede Aktion erfordert die passenden Kontoberechtigungen; nicht jede Plattform unterstützt alle Antwort-, Analyse- oder Veröffentlichungsarten. Free erlaubt zwei operative Konten: höchstens ein Telegram- und ein Instagram-Konto. Basic, Pro, Pro Plus und Lifetime erlauben jeweils insgesamt bis zu acht Social-Media-Konten, davon höchstens zwei Telegram-Konten, abhängig von den Plattformberechtigungen. Berechtigte kostenpflichtige/Lifetime-Konten können Google Drive separat verbinden; Google-Anmeldung gewährt keinen Drive-Zugriff. E-Mail, Desktop-Browser-Erweiterungen, KI-Anbieter/Modelle und unterstützte MCP-Werkzeuge hängen von Tarif, Edition und Berechtigungen ab. Eine öffentliche Entwickler-API ist nicht dokumentiert.
 
+### Wie ACFN für Sie arbeitet
+
+Beim ersten Start stellt der Agent einige Fragen zu Ihnen, Ihrem Unternehmen, Ihrer Zielgruppe, Ihrem Ton, Ihren Bedürfnissen und Zielen. Mit Ihren Antworten geben Sie die Prioritäten vor. Der Agent plant die Arbeit, koordiniert Spezialisten und erledigt die zugewiesenen Aufgaben.
+
+ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu Ihren Zielen und Plattformformaten. Es erstellt Text, Bilder, Audio und Videoteaser und bereitet Veröffentlichungen vor. Es analysiert Social-Media-Leistung und Zielgruppen und prüft öffentliche Websites auf SEO.
+
+- **Instagram**: Beiträge, Reels und Stories erstellen und veröffentlichen; Kommentare und Direktnachrichten beantworten und mit der Community interagieren.
+- **Telegram**: Persönlicher Assistent in Telegram: Text- und Sprachnachrichten, Termine, Antworten in Gruppen und Beiträge in Kanälen.
+- **YouTube**: Shorts mit Titeln und Beschreibungen erstellen und veröffentlichen; Kommentare beantworten und mit Zuschauern interagieren.
+- **X (Twitter)**: Beiträge erstellen und veröffentlichen, auf Erwähnungen und Direktnachrichten antworten und mit der Community interagieren.
+- **LinkedIn**: Professionelle Beiträge erstellen und veröffentlichen, Kommentare lesen und beantworten und Kontakte pflegen.
+- **WhatsApp**: Kundengespräche verwalten, Nachrichten senden und empfangen und mit dem KI-Assistenten automatisch antworten.
+- **TikTok**: Kurzvideos mit passenden Beschreibungen erstellen und veröffentlichen; Videoveröffentlichungen verwalten.
+- **Facebook**: Seitenbeiträge erstellen und veröffentlichen, Kommentare und Messenger-Nachrichten lesen und beantworten.
+
+[Wie ACFN für Sie arbeitet](https://foxnext.online/docs/de/acfn-overview.html)
+
 [Verbindungen und unterstützte Plattformen](https://foxnext.online/de/integrations.html)
 
 ## Tarife und Editionen

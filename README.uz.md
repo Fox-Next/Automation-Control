@@ -30,6 +30,23 @@ Automation Control — biznes uchun sakkizta sunʼiy intellekt agentini muvofiql
 
 Sakkiz platforma qoʻllanadi: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok va Facebook. Facebook, Instagram, YouTube, LinkedIn va TikTok tegishli platformaning dasturchi ilovasi orqali bir bosishda hisobga kirib ulanadi; API kalitlarini qoʻlda kiritish shart emas. Telegram bot tokeni orqali ulanadi; X (Twitter) va WhatsApp API asosidagi ulanishlardan foydalanadi. Ochiq profil havolasi amaliy hisob ulanishi emas. Har amal uchun hisob vakolati va tegishli ruxsatlar zarur; barcha platformalar hamma javob, tahlil yoki nashr turlarini qoʻllamaydi. Free ikkita amaliy hisobga ruxsat beradi: koʻpi bilan bitta Telegram va bitta Instagram. Basic, Pro, Pro Plus va Lifetime tariflarining har biri jami sakkiztagacha ijtimoiy hisobga, shu jumladan ikkitagacha Telegram hisobiga ruxsat beradi; platforma vakolatlari amal qiladi. Mos pullik/Lifetime hisoblari Google Driveʼni alohida ulashi mumkin; Google orqali kirish Drive ruxsatini bermaydi. Elektron pochta, ish stoli brauzer kengaytmalari, AI provayder/model sozlamalari va qoʻllanadigan MCP vositalari tarif, nashr va vakolatga bogʻliq. Ochiq dasturchi API hujjatlashtirilmagan.
 
+### ACFN siz uchun qanday ishlaydi?
+
+Birinchi ishga tushirishda agent sizni, biznesingizni, auditoriyangizni, uslubingizni, ehtiyoj va maqsadlaringizni bilish uchun bir necha savol beradi. Javoblaringiz ustuvorliklarni belgilaydi. Agent ishni rejalashtiradi, mutaxassislarni muvofiqlashtiradi va topshiriqlarni bajaradi.
+
+ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavhalar va tavsiflar yozadi. Matn, rasm, audio va videotizerlar yaratadi, nashrga tayyorlaydi. Ijtimoiy tarmoq samaradorligi va auditoriyani tahlil qiladi, ochiq saytlar uchun SEO auditini bajaradi.
+
+- **Instagram**: Postlar, Reels va Stories yaratish va joylash; izohlar va shaxsiy xabarlarga javob berish, auditoriya bilan muloqot qilish.
+- **Telegram**: Telegramda shaxsiy yordamchi: ikki tomonlama matnli va ovozli xabarlar, uchrashuvlar, guruhlarda javoblar va kanallarda postlar.
+- **YouTube**: Sarlavha va tavsifli Shorts yaratish va joylash; izohlarga javob berish va tomoshabinlar bilan muloqot qilish.
+- **X (Twitter)**: Postlar yaratish va joylash, eslatmalar va shaxsiy xabarlarga javob berish hamda auditoriya bilan muloqot qilish.
+- **LinkedIn**: Professional postlar yaratish va joylash, izohlarni o‘qish va javob berish, aloqalarni rivojlantirish.
+- **WhatsApp**: Mijozlar bilan yozishmalarni boshqarish, xabar yuborish va olish, AI yordamchisi bilan avtomatik javob berish.
+- **TikTok**: Auditoriyaga mos tavsifli qisqa videolar yaratish va joylash; video nashrlarini boshqarish.
+- **Facebook**: Sahifa postlarini yaratish va joylash, izohlar va Messenger xabarlarini o‘qish va javob berish.
+
+[ACFN siz uchun qanday ishlaydi?](https://foxnext.online/docs/uz/acfn-overview.html)
+
 [Ulanishlar va qoʻllanadigan platformalar](https://foxnext.online/uz/integrations.html)
 
 ## Tariflar va nashrlar

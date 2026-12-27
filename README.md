@@ -30,6 +30,23 @@ Automation Control is a workspace for businesses to coordinate eight AI agents, 
 
 The eight supported networks are Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok and Facebook. Connect Facebook, Instagram, YouTube, LinkedIn and TikTok with one-click account sign-in through the respective platform's developer app, without manually entering API keys. Telegram connects using a bot token; X (Twitter) and WhatsApp use API-based connections. Public profile links are not operational connections. Use account authorization and the supported permissions for each action; not every platform supports every type of reply, analysis or publishing. Free allows two operational accounts: at most one Telegram and one Instagram account. Basic, Pro, Pro Plus and Lifetime each allow up to eight social accounts total, including at most two Telegram accounts, subject to platform permissions. Eligible paid/Lifetime accounts may separately connect Google Drive; Google sign-in does not grant Drive access. Email, desktop browser extensions, AI provider/model configuration and supported MCP tools depend on plan, edition and authorization. A public developer API is not documented.
 
+### How ACFN works for you
+
+At the first start, your agent asks a few questions to learn who you are, your business, audience, tone, needs and goals. Guide it with your answers and priorities. The agent uses that context to plan the work and coordinate specialists, then carries out the tasks you assign.
+
+ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your goals and each platform’s format. It creates text, images, audio and video teasers, and prepares content for publication. It analyzes social account performance and audiences, and audits public websites for SEO, so you can improve your content and online presence.
+
+- **Instagram**: Create and publish posts, Reels and Stories; reply to comments and DMs and engage with your audience.
+- **Telegram**: Personal assistant in Telegram: two-way text and voice messages, appointments, group replies and channel publishing.
+- **YouTube**: Create and publish Shorts with titles and descriptions; reply to comments and engage with viewers.
+- **X (Twitter)**: Create and publish posts; reply to mentions and direct messages and engage with your audience.
+- **LinkedIn**: Create and publish professional posts; read and reply to comments and engage with your network.
+- **WhatsApp**: Manage customer conversations, send and receive messages, and respond automatically with your AI assistant.
+- **TikTok**: Create and publish short videos with captions tailored to your audience; manage video publishing.
+- **Facebook**: Create and publish Page posts; read and reply to comments and Messenger messages.
+
+[How ACFN works for you](https://foxnext.online/docs/acfn-overview.html)
+
 [Supported connections and platforms](https://foxnext.online/en/integrations.html)
 
 ## Plans and editions

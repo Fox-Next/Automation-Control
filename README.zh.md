@@ -30,6 +30,23 @@ Automation Control 是面向企业的工作空间，用于协调八个 AI 智能
 
 支持 Instagram、Telegram、YouTube、X (Twitter)、LinkedIn、WhatsApp、TikTok 和 Facebook 八个平台。Facebook、Instagram、YouTube、LinkedIn 和 TikTok 通过各平台的开发者应用一键登录账号进行连接，无需手动输入 API 密钥。Telegram 使用机器人令牌连接；X (Twitter) 和 WhatsApp 使用基于 API 的连接。公开资料链接不等同于可操作的账号连接。每项操作需要相应的账号授权及权限；并非每个平台都支持所有回复、分析或发布方式。Free 支持两个可操作账号：Telegram 和 Instagram 各最多一个。Basic、Pro、Pro Plus 和 Lifetime 均支持总计最多八个社交账号，其中 Telegram 最多两个，具体操作受平台权限限制。符合条件的付费/Lifetime 账号可单独连接 Google Drive；Google 登录不代表 Drive 已授权。电子邮件、桌面浏览器扩展、AI 服务商和模型配置及支持的 MCP 工具取决于套餐、版本及授权。尚未提供公开开发者 API 文档。
 
+### ACFN 如何为您工作？
+
+首次启动时，智能体通过几个问题了解您、您的业务、受众、语气、需求和目标。您通过回答和指导设定优先事项。智能体据此规划工作、协调专业智能体并完成交办的任务。
+
+ACFN 根据您的目标及各平台格式编写创意方案、脚本、帖子、标题和描述，生成文字、图片、音频和视频预告，并准备发布。它分析社交账号表现及受众，审查公开网站的 SEO，帮助提升内容和在线影响力。
+
+- **Instagram**: 创建并发布帖子、Reels 和限时动态；回复评论和私信，与受众互动。
+- **Telegram**: Telegram 个人助理：双向文字和语音消息、预约安排、群组回复和频道发布。
+- **YouTube**: 创建并发布带标题和描述的 Shorts；回复评论，与观众互动。
+- **X (Twitter)**: 创建并发布帖子、回复提及和私信，与受众互动。
+- **LinkedIn**: 创建并发布专业帖子、阅读并回复评论，与人脉网络互动。
+- **WhatsApp**: 管理客户对话、收发消息，并通过 AI 助理自动回复。
+- **TikTok**: 制作并发布面向受众的短视频文案，管理视频发布。
+- **Facebook**: 创建并发布主页帖子，阅读并回复评论及 Messenger 消息。
+
+[ACFN 如何为您工作？](https://foxnext.online/docs/zh/acfn-overview.html)
+
 [连接与支持的平台](https://foxnext.online/zh/integrations.html)
 
 ## 套餐与版本

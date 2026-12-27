@@ -30,6 +30,23 @@ Automation Control, işletmelerin sekiz yapay zekâ ajanını koordine etmesi, i
 
 Desteklenen sekiz ağ: Instagram, Telegram, YouTube, X (Twitter), LinkedIn, WhatsApp, TikTok ve Facebook. Facebook, Instagram, YouTube, LinkedIn ve TikTok, ilgili platformun geliştirici uygulaması üzerinden tek tıkla hesap girişiyle bağlanır; API anahtarını elle girmek gerekmez. Telegram bot token'ı ile bağlanır; X (Twitter) ve WhatsApp API tabanlı bağlantılar kullanır. Herkese açık profil bağlantısı, işlemsel hesap bağlantısı değildir. Her işlem için gerekli hesap yetkisini verin; her platform tüm yanıtlama, analiz veya yayınlama türlerini desteklemez. Free iki işlemsel hesap destekler: en fazla bir Telegram ve bir Instagram hesabı. Basic, Pro, Pro Plus ve Lifetime ayrı ayrı toplam sekiz sosyal medya hesabına, bunlardan en fazla iki Telegram hesabına izin verir; platform yetkileri geçerlidir. Uygun ücretli/Lifetime hesapları Google Drive'ı ayrı bağlayabilir; Google ile giriş Drive erişimi sağlamaz. E-posta, masaüstü tarayıcı uzantıları, yapay zekâ sağlayıcısı/model yapılandırması ve desteklenen MCP araçları plan, sürüm ve izne bağlıdır. Genel geliştirici API'si belgelenmemiştir.
 
+### ACFN sizin için nasıl çalışır?
+
+İlk başlangıçta ajanınız sizi, işletmenizi, hedef kitlenizi, üslubunuzu, ihtiyaçlarınızı ve hedeflerinizi anlamak için birkaç soru sorar. Yanıtlarınız öncelikleri belirler. Ajan bu bağlamla işi planlar, uzmanları koordine eder ve verdiğiniz görevleri yerine getirir.
+
+ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderiler, başlıklar ve açıklamalar yazar. Metin, görsel, ses ve video tanıtımları üretir, yayına hazırlar. Sosyal medya performansını ve kitleyi analiz eder, herkese açık web sitelerinde SEO denetimi yapar.
+
+- **Instagram**: Gönderi, Reels ve Hikâyeler oluşturup yayınlama; yorumlara ve DM'lere yanıt verme, kitleyle etkileşim kurma.
+- **Telegram**: Telegram'da kişisel asistan: iki yönlü metin ve sesli mesajlar, randevular, grup yanıtları ve kanal paylaşımları.
+- **YouTube**: Başlık ve açıklamalarla Shorts oluşturup yayınlama; yorumlara yanıt verme ve izleyicilerle etkileşim kurma.
+- **X (Twitter)**: Gönderi oluşturup yayınlama, bahsetmelere ve doğrudan mesajlara yanıt verme ve kitleyle etkileşim kurma.
+- **LinkedIn**: Profesyonel gönderiler oluşturup yayınlama, yorumları okuyup yanıtlama ve ağla etkileşim kurma.
+- **WhatsApp**: Müşteri görüşmelerini yönetme, mesaj gönderip alma ve yapay zekâ asistanıyla otomatik yanıt verme.
+- **TikTok**: Kitleye uygun açıklamalarla kısa videolar oluşturup yayınlama; video yayınlarını yönetme.
+- **Facebook**: Sayfa gönderileri oluşturup yayınlama, yorumları ve Messenger mesajlarını okuyup yanıtlama.
+
+[ACFN sizin için nasıl çalışır?](https://foxnext.online/docs/tr/acfn-overview.html)
+
 [Bağlantılar ve desteklenen platformlar](https://foxnext.online/tr/integrations.html)
 
 ## Planlar ve sürümler
