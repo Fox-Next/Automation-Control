@@ -65,7 +65,9 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 | Social-Media-Konten | 2 | 8 | 8 | 8 |
 | E-Mail-Konten | 0 | 1 | 2 | 3 |
 | Kampagnenentwürfe pro Tag | 5 | 15 | 30 | 60 |
-| Maximale Videodauer | Nicht verfügbar | 30 s | 90 s | 120 s |
+| Maximale Videodauer | 10 s | 30 s | 90 s | 120 s |
+| Bis zu zwei benutzerdefinierte Agenten pro Arbeitsbereich | ✗ | ✓ | ✓ | ✓ |
+| Kostenloses Rendering in der Windows-App | ✓ | ✓ | ✓ | ✓ |
 | Persönliches Telegram-Sekretariat (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Professionelle Tarife
@@ -81,6 +83,8 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 | E-Mail-Konten | 3 | 5 | 10 |
 | Kampagnenentwürfe pro Tag | ∞ | 150 | 300 |
 | Maximale Videodauer | Eigene Ressourcen/API | 180 s | 180 s |
+| Bis zu zwei benutzerdefinierte Agenten pro Arbeitsbereich | ✓ | ✓ | ✓ |
+| Kostenloses Rendering in der Windows-App | ✓ | ✓ | ✓ |
 | Persönliches Telegram-Sekretariat (TiTil) | ✓ | ✓ | ✓ |
 | Rollierendes 5-Stunden-Nutzungslimit | Entfällt (eigene Ressourcen) | Nein | Nein |
 | Google Drive | Abhängig von Plattformberechtigungen | Für große Mediendateien empfohlen | Für große Mediendateien empfohlen |
@@ -92,9 +96,9 @@ Jahreszahlung: Persönliche Bezahl-Tarife enthalten zwei Gratismonate. Creator u
 
 Die [offizielle öffentliche Preis-API](https://app.foxnext.online/api/public/pricing) ist die maßgebliche Quelle für aktuelle Preise und verwaltete KI-Token-Kontingente. Die Tabellen oben sind Dokumentationsstände, keine dynamischen API-Antworten; fehlen Creator oder Business in der API, sind die angezeigten Werte genehmigte Tarifwerte, keine bestätigten Live-Datensätze. Die tatsächliche Verfügbarkeit hängt auch von Kontoberechtigung und Nutzungsfenstern ab; der Arbeitsbereich zeigt das verfügbare Guthaben. Der ACFN-Softwaresupport ist in allen Tarifen gleich; Anfragen werden in Eingangsreihenfolge (FIFO) bearbeitet, ohne bezahlten Vorrang oder Geschwindigkeitsgarantie.
 
-Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Speicherlimits; persönliche Cloud-Tarife haben ein rollierendes 5-Stunden-Nutzungsfenster. Creator und Business haben kein rollierendes 5-Stunden-Limit; Monatskontingente sowie Tarif- und Anbietergrenzen gelten weiterhin. Free bietet keine Videoerstellung. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
+Free ist ein dauerhafter Tarif, kein Testzeitraum. Kostenpflichtige Cloud-Tarife haben Speicherlimits; persönliche Cloud-Tarife haben ein rollierendes 5-Stunden-Nutzungsfenster. Creator und Business haben kein rollierendes 5-Stunden-Limit; Monatskontingente sowie Tarif- und Anbietergrenzen gelten weiterhin. Free unterstützt die Videoerstellung bis zu 10 Sekunden. Die Erweiterung für Desktop-Browser und Android unterstützen Videoerstellung; Windows ist nicht zwingend erforderlich. Mobile Browser unterstützen keine Videoerstellung. Medienverarbeitung hängt von Tarif, Hardware und konfigurierten Diensten ab. Lifetime ist eine lizenzierte eigene Serveredition, kein Cloud-Abonnement. Nutzer wählen und bezahlen ihre KI-API und das Modell selbst und stellen die Hardware bereit. Ausgabequalität und Betriebskosten hängen davon ab. Fox Next haftet nicht für Qualität, Kosten, Ausfälle oder Betrieb fremder APIs; wenden Sie sich dazu an den API-Anbieter. Der ACFN-Softwaresupport ist in allen Tarifen gleich. Downloadlinks bleiben bis zur offiziellen Freigabe deaktiviert.
 
-Eine eigene API (BYOK) ist in Basic, Pro, Pro Plus, Lifetime, Creator und Business verfügbar, nicht in Free. In berechtigten Arbeitsbereichen können bis zu zwei benutzerdefinierte Agenten eingerichtet werden; sie bleiben auf erlaubte Werkzeuge und Daten beschränkt und übernehmen keine geschützten Kernagentenrechte. Kampagnenserien können bis zu 1.000 Entwürfe anfordern, unter Beachtung der täglichen Kapazität sowie Anbieter- und Tariflimits.
+Eine eigene API (BYOK) ist in Basic, Pro, Pro Plus, Lifetime, Creator und Business verfügbar, nicht in Free. In allen kostenpflichtigen Tarifen einschließlich Lifetime, nicht jedoch in Free, können pro Arbeitsbereich bis zu zwei benutzerdefinierte Agenten eingerichtet werden; sie bleiben auf erlaubte Werkzeuge und Daten beschränkt und übernehmen keine geschützten Kernagentenrechte. Kampagnenserien können bis zu 1.000 Entwürfe anfordern, unter Beachtung der täglichen Kapazität sowie Anbieter- und Tariflimits.
 
 [Tarife](https://foxnext.online/de/plans.html) · [Vollständiger grafischer Tarifvergleich](https://foxnext.online/de/plan-comparison.html)
 

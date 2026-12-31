@@ -65,7 +65,9 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 | Sosyal medya hesabı | 2 | 8 | 8 | 8 |
 | E-posta hesabı | 0 | 1 | 2 | 3 |
 | Günlük kampanya taslağı | 5 | 15 | 30 | 60 |
-| En uzun video süresi | Kullanılamaz | 30 sn | 90 sn | 120 sn |
+| En uzun video süresi | 10 sn | 30 sn | 90 sn | 120 sn |
+| Çalışma alanı başına en fazla iki özel ajan | ✗ | ✓ | ✓ | ✓ |
+| Windows uygulamasında ücretsiz render | ✓ | ✓ | ✓ | ✓ |
 | Kişisel Telegram sekreteri (TiTil) | ✗ | ✗ | ✗ | ✓ |
 
 ### Profesyonel planlar
@@ -81,6 +83,8 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 | E-posta hesabı | 3 | 5 | 10 |
 | Günlük kampanya taslağı | ∞ | 150 | 300 |
 | En uzun video süresi | Kendi kaynakları/API | 180 sn | 180 sn |
+| Çalışma alanı başına en fazla iki özel ajan | ✓ | ✓ | ✓ |
+| Windows uygulamasında ücretsiz render | ✓ | ✓ | ✓ |
 | Kişisel Telegram sekreteri (TiTil) | ✓ | ✓ | ✓ |
 | 5 saatlik kayan kullanım limiti | Uygulanmaz (kendi kaynakları) | Yok | Yok |
 | Google Drive | Platform yetkilerine bağlı | Büyük medya dosyaları için önerilir | Büyük medya dosyaları için önerilir |
@@ -92,9 +96,9 @@ Yıllık ödeme: Ücretli kişisel planlarda iki ay ücretsizdir. Creator ve Bus
 
 [Resmî genel fiyatlandırma API'si](https://app.foxnext.online/api/public/pricing) güncel fiyatların ve yönetilen yapay zekâ token kotalarının tek yetkili kaynağıdır. Yukarıdaki tablolar dinamik API yanıtları değil, belge anlık görüntüleridir; Creator veya Business kayıtları API'de yoksa gösterilen rakamlar onaylı plan değerleridir, doğrulanmış canlı kayıtlar değildir. Gerçek kullanılabilir miktar hesap uygunluğu ve kullanım dönemlerine de bağlıdır; kalan miktarı çalışma alanından kontrol edin. ACFN yazılım desteği tüm planlarda aynıdır ve istekler geliş sırasına göre (FIFO) işlenir; ücretli öncelik veya hız garantisi yoktur.
 
-Free kalıcı plandır, deneme değildir. Ücretli Cloud planlarının depolama kotaları vardır; kişisel Cloud planlarında 5 saatlik kayan kullanım limiti bulunur. Creator ve Business için 5 saatlik limit yoktur; aylık kotalar, plan ve sağlayıcı sınırları devam eder. Free video üretimini içermez. Masaüstü tarayıcı uzantısı ve Android video üretimini destekler; Windows zorunlu değildir. Mobil tarayıcılar video üretimini desteklemez. Medya işlemleri plan, donanım ve yapılandırılmış servislere bağlıdır. Lifetime kişisel sunucu lisansıdır, Cloud aboneliği değildir. Kullanıcı kendi AI API'sini/modelini seçip satın alır ve donanım sağlar; çıktı kalitesi ve işletme maliyeti bu seçimlere bağlıdır. Fox Next üçüncü taraf API'lerinin kalitesi, maliyeti, kesintileri veya işleyişinden sorumlu değildir; bu konularda API sağlayıcısına başvurun. ACFN yazılım desteği tüm planlarda aynıdır. İndirme bağlantıları resmî yayın iznine kadar devre dışıdır.
+Free kalıcı plandır, deneme değildir. Ücretli Cloud planlarının depolama kotaları vardır; kişisel Cloud planlarında 5 saatlik kayan kullanım limiti bulunur. Creator ve Business için 5 saatlik limit yoktur; aylık kotalar, plan ve sağlayıcı sınırları devam eder. Free 10 saniyeye kadar video üretimini destekler. Masaüstü tarayıcı uzantısı ve Android video üretimini destekler; Windows zorunlu değildir. Mobil tarayıcılar video üretimini desteklemez. Medya işlemleri plan, donanım ve yapılandırılmış servislere bağlıdır. Lifetime kişisel sunucu lisansıdır, Cloud aboneliği değildir. Kullanıcı kendi AI API'sini/modelini seçip satın alır ve donanım sağlar; çıktı kalitesi ve işletme maliyeti bu seçimlere bağlıdır. Fox Next üçüncü taraf API'lerinin kalitesi, maliyeti, kesintileri veya işleyişinden sorumlu değildir; bu konularda API sağlayıcısına başvurun. ACFN yazılım desteği tüm planlarda aynıdır. İndirme bağlantıları resmî yayın iznine kadar devre dışıdır.
 
-Kişisel API (BYOK) Basic, Pro, Pro Plus, Lifetime, Creator ve Business'da kullanılabilir, Free'de kullanılamaz. Uygun çalışma alanında ikiye kadar özel ajan oluşturulabilir; izinli araç ve bilgilerle sınırlıdır, korumalı çekirdek ajan yetkilerini devralamaz. Kampanya grubu en fazla 1.000 taslak talep edebilir; günlük kapasite ve sağlayıcı/plan kısıtları geçerlidir.
+Kişisel API (BYOK) Basic, Pro, Pro Plus, Lifetime, Creator ve Business'da kullanılabilir, Free'de kullanılamaz. Lifetime dahil tüm ücretli planlarda çalışma alanı başına en fazla iki özel ajan oluşturulabilir, Free planında bu özellik yoktur; izinli araç ve bilgilerle sınırlıdır, korumalı çekirdek ajan yetkilerini devralamaz. Kampanya grubu en fazla 1.000 taslak talep edebilir; günlük kapasite ve sağlayıcı/plan kısıtları geçerlidir.
 
 [Planlar](https://foxnext.online/tr/plans.html) · [Tam grafiksel plan karşılaştırması](https://foxnext.online/tr/plan-comparison.html)
 
