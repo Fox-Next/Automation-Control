@@ -65,7 +65,7 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 | Ijtimoiy hisoblar | 2 | 8 | 8 | 8 |
 | Pochta hisoblari | 0 | 1 | 2 | 3 |
 | Kunlik kampaniya qoralamalari | 5 | 15 | 30 | 60 |
-| Videoning maksimal davomiyligi | 10 soniya | 30 soniya | 90 soniya | 120 soniya |
+| Videoning maksimal davomiyligi | 10 soniya | 30 soniya | 40 soniya | 50 soniya |
 | Har bir ish muhitida ikkitagacha maxsus agent | ✗ | ✓ | ✓ | ✓ |
 | Windows ilovasida bepul renderlash | ✓ | ✓ | ✓ | ✓ |
 | Shaxsiy Telegram kotibi (TiTil) | ✗ | ✗ | ✗ | ✓ |
@@ -82,7 +82,7 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 | Ijtimoiy hisoblar | 8 | 12 | 20 |
 | Pochta hisoblari | 3 | 5 | 10 |
 | Kunlik kampaniya qoralamalari | ∞ | 150 | 300 |
-| Videoning maksimal davomiyligi | Oʻz resurslari/API | 180 soniya | 180 soniya |
+| Videoning maksimal davomiyligi | Oʻz resurslari/API | 60 soniya | 60 soniya |
 | Har bir ish muhitida ikkitagacha maxsus agent | ✓ | ✓ | ✓ |
 | Windows ilovasida bepul renderlash | ✓ | ✓ | ✓ |
 | Shaxsiy Telegram kotibi (TiTil) | ✓ | ✓ | ✓ |
@@ -96,7 +96,7 @@ Yillik toʻlov: pullik shaxsiy tariflarda ikki oy bepul. Creator va Business yil
 
 [Rasmiy ochiq narxlash API'si](https://app.foxnext.online/api/public/pricing) amaldagi narxlar va boshqariladigan AI token kvotalarining yagona ishonchli manbasidir. Yuqoridagi jadvallar hujjatlarning statik nusxalari, dinamik API javoblari emas; agar API'da Creator yoki Business yozuvlari bo‘lmasa, ko‘rsatilgan raqamlar tasdiqlangan tarif qiymatlari bo‘lib, tekshirilgan jonli yozuvlar emas. Haqiqiy mavjud miqdor hisob huquqi va foydalanish davriga ham bogʻliq; qoldiqni ish muhitida tekshiring. ACFN dasturiy ta’minot yordami barcha tariflarda bir xil, so‘rovlar kelish tartibida (FIFO) qayta ishlanadi; pullik ustuvorlik yoki tezlik kafolati yo‘q.
 
-Free doimiy tarif, sinov emas. Pullik Cloud tariflarida saqlash kvotalari bor; shaxsiy Cloud tariflarida siljiydigan 5 soatlik foydalanish limiti mavjud. Creator va Business 5 soatlik limitga ega emas; oylik kvota, tarif va provayder cheklovlari amal qiladi. Free 10 soniyagacha video yaratishni qoʻllaydi. Ish stoli brauzer kengaytmasi va Android video yaratishni qoʻllaydi; Windows majburiy emas. Mobil brauzer video yaratishni qoʻllamaydi. Media ishlovi tarif, mos uskuna va sozlangan xizmatlarga bogʻliq. Lifetime shaxsiy server uchun litsenziyadir, Cloud obunasi emas. Foydalanuvchi oʻzi AI API va modelni tanlaydi, xarid qiladi va uskunani taʼminlaydi; sifat va xarajat shu tanlovlarga bogʻliq. Fox Next uchinchi tomon APIʼlarining sifati, narxi, uzilishi yoki ishlashi uchun javobgar emas; API provayderiga murojaat qiling. Barcha tariflarda ACFN dasturiy taʼminotiga yordam bir xil. Rasmiy chiqarish tasdigʻigacha yuklab olish havolalari oʻchirilgan.
+Video va reklama tizerlarini yaratish uchun tarifda belgilangan maksimal davomiylik barcha render usullariga, jumladan API, Windows’da mahalliy render va boshqa har qanday usulga tatbiq etiladi. Free doimiy tarif, sinov emas. Pullik Cloud tariflarida saqlash kvotalari bor; shaxsiy Cloud tariflarida siljiydigan 5 soatlik foydalanish limiti mavjud. Creator va Business 5 soatlik limitga ega emas; oylik kvota, tarif va provayder cheklovlari amal qiladi. Free 10 soniyagacha video yaratishni qoʻllaydi. Ish stoli brauzer kengaytmasi va Android video yaratishni qoʻllaydi; Windows majburiy emas. Mobil brauzer video yaratishni qoʻllamaydi. Media ishlovi tarif, mos uskuna va sozlangan xizmatlarga bogʻliq. Lifetime shaxsiy server uchun litsenziyadir, Cloud obunasi emas. Foydalanuvchi oʻzi AI API va modelni tanlaydi, xarid qiladi va uskunani taʼminlaydi; sifat va xarajat shu tanlovlarga bogʻliq. Fox Next uchinchi tomon APIʼlarining sifati, narxi, uzilishi yoki ishlashi uchun javobgar emas; API provayderiga murojaat qiling. Barcha tariflarda ACFN dasturiy taʼminotiga yordam bir xil. Rasmiy chiqarish tasdigʻigacha yuklab olish havolalari oʻchirilgan.
 
 Shaxsiy API (BYOK) Basic, Pro, Pro Plus, Lifetime, Creator va Businessʼda mavjud, Freeʼda emas. Lifetime ham kiradigan barcha pullik tariflarda (Freeʼdan tashqari) har bir ish muhitida ikkitagacha maxsus agent sozlanishi mumkin; ular ruxsat etilgan vosita va maʼlumotlar bilan cheklangan, himoyalangan asosiy agent huquqlarini olmaydi. Kampaniya turkumida 1000 tagacha qoralama soʻralishi mumkin; kunlik oʻtkazuvchanlik va provayder/tarif cheklovlari amal qiladi.
 

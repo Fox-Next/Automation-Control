@@ -65,7 +65,7 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 | Social accounts | 2 | 8 | 8 | 8 |
 | Email accounts | 0 | 1 | 2 | 3 |
 | Daily campaign drafts | 5 | 15 | 30 | 60 |
-| Maximum video length | 10 s | 30 s | 90 s | 120 s |
+| Maximum video length | 10 s | 30 s | 40 s | 50 s |
 | Up to two custom agents per workspace | ✗ | ✓ | ✓ | ✓ |
 | Free rendering in the Windows app | ✓ | ✓ | ✓ | ✓ |
 | Personal Telegram secretary (TiTil) | ✗ | ✗ | ✗ | ✓ |
@@ -82,7 +82,7 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 | Social accounts | 8 | 12 | 20 |
 | Email accounts | 3 | 5 | 10 |
 | Daily campaign drafts | ∞ | 150 | 300 |
-| Maximum video length | Own resources / API | 180 s | 180 s |
+| Maximum video length | Own resources / API | 60 s | 60 s |
 | Up to two custom agents per workspace | ✓ | ✓ | ✓ |
 | Free rendering in the Windows app | ✓ | ✓ | ✓ |
 | Personal Telegram secretary (TiTil) | ✓ | ✓ | ✓ |
@@ -96,7 +96,7 @@ Annual billing: Personal paid plans include two months free. Creator and Busines
 
 The [official public pricing API](https://app.foxnext.online/api/public/pricing) is the single source of truth for live prices and managed AI token allowances. The tables above are documentation snapshots, not dynamic API responses; if Creator or Business records are absent from the API, their displayed figures are approved plan values, not verified live records. Actual availability also depends on account eligibility and usage windows; see the workspace for the available balance. ACFN software support is equal across plans, and requests are processed first in, first out (FIFO), without paid priority or speed guarantees.
 
-Free is a standing plan, not a trial. Paid Cloud plans have storage quotas; Personal Cloud plans have a rolling 5-hour usage window. Creator and Business have no rolling 5-hour limit, while monthly allowances and provider/plan restrictions still apply. Free supports video creation up to 10 seconds. The desktop browser extension and Android support video production; installing Windows is not mandatory. Mobile browsers do not support video production. Media processing depends on plan, compatible hardware and configured services. Lifetime is a licensed personal-server edition, not a Cloud subscription. Its owner obtains and pays for the chosen AI API/model and provides the hardware; output quality and operating cost depend on these choices. Fox Next is not responsible for third-party API quality, cost, interruptions or operation; contact the API provider for those issues. ACFN software support is the same for all plans. Download links remain inactive until the official release is authorized.
+The fixed plan-specific maximum durations for video and promotional teaser creation apply regardless of the rendering method, including APIs, local rendering on Windows and any other method. Free is a standing plan, not a trial. Paid Cloud plans have storage quotas; Personal Cloud plans have a rolling 5-hour usage window. Creator and Business have no rolling 5-hour limit, while monthly allowances and provider/plan restrictions still apply. Free supports video creation up to 10 seconds. The desktop browser extension and Android support video production; installing Windows is not mandatory. Mobile browsers do not support video production. Media processing depends on plan, compatible hardware and configured services. Lifetime is a licensed personal-server edition, not a Cloud subscription. Its owner obtains and pays for the chosen AI API/model and provides the hardware; output quality and operating cost depend on these choices. Fox Next is not responsible for third-party API quality, cost, interruptions or operation; contact the API provider for those issues. ACFN software support is the same for all plans. Download links remain inactive until the official release is authorized.
 
 Personal API (BYOK) is available on Basic, Pro, Pro Plus, Lifetime, Creator and Business, not Free. Up to two custom agents per workspace may be configured on all paid plans, including Lifetime, but not on Free; they are restricted to permitted tools and information and cannot inherit protected core-agent privileges. Campaign batch requests can contain up to 1,000 drafts, subject to daily throughput and actual provider/plan restrictions.
 

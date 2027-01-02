@@ -65,7 +65,7 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 | Akun media sosial | 2 | 8 | 8 | 8 |
 | Akun email | 0 | 1 | 2 | 3 |
 | Draf kampanye harian | 5 | 15 | 30 | 60 |
-| Durasi video maksimum | 10 detik | 30 detik | 90 detik | 120 detik |
+| Durasi video maksimum | 10 detik | 30 detik | 40 detik | 50 detik |
 | Hingga dua agen khusus per ruang kerja | ✗ | ✓ | ✓ | ✓ |
 | Rendering gratis di aplikasi Windows | ✓ | ✓ | ✓ | ✓ |
 | Sekretaris pribadi Telegram (TiTil) | ✗ | ✗ | ✗ | ✓ |
@@ -82,7 +82,7 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 | Akun media sosial | 8 | 12 | 20 |
 | Akun email | 3 | 5 | 10 |
 | Draf kampanye harian | ∞ | 150 | 300 |
-| Durasi video maksimum | Sumber daya/API sendiri | 180 detik | 180 detik |
+| Durasi video maksimum | Sumber daya/API sendiri | 60 detik | 60 detik |
 | Hingga dua agen khusus per ruang kerja | ✓ | ✓ | ✓ |
 | Rendering gratis di aplikasi Windows | ✓ | ✓ | ✓ |
 | Sekretaris pribadi Telegram (TiTil) | ✓ | ✓ | ✓ |
@@ -96,7 +96,7 @@ Pembayaran tahunan: paket pribadi berbayar mencakup dua bulan gratis. Creator da
 
 [API harga publik resmi](https://app.foxnext.online/api/public/pricing) adalah satu-satunya sumber acuan untuk harga terkini dan kuota token AI terkelola. Tabel di atas adalah cuplikan dokumentasi, bukan respons API dinamis; jika catatan Creator atau Business belum ada di API, angka yang ditampilkan adalah nilai paket yang disetujui, bukan catatan aktif yang telah diverifikasi. Ketersediaan aktual bergantung juga pada kelayakan akun dan jendela penggunaan; periksa saldo di ruang kerja. Dukungan perangkat lunak ACFN sama di semua paket dan permintaan diproses sesuai urutan masuk (FIFO), tanpa prioritas berbayar atau jaminan kecepatan.
 
-Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki kuota penyimpanan; paket Cloud pribadi memiliki batas penggunaan bergulir 5 jam. Creator dan Business tidak memiliki batas 5 jam, tetapi kuota bulanan serta batas paket dan penyedia tetap berlaku. Free mendukung pembuatan video hingga 10 detik. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
+Batas durasi maksimum video dan teaser promosi yang ditetapkan untuk setiap paket berlaku untuk semua metode rendering, termasuk API, rendering lokal di Windows, dan metode lainnya. Free adalah paket tetap, bukan uji coba. Paket Cloud berbayar memiliki kuota penyimpanan; paket Cloud pribadi memiliki batas penggunaan bergulir 5 jam. Creator dan Business tidak memiliki batas 5 jam, tetapi kuota bulanan serta batas paket dan penyedia tetap berlaku. Free mendukung pembuatan video hingga 10 detik. Ekstensi browser desktop dan Android mendukung produksi video; Windows tidak wajib dipasang. Browser seluler tidak mendukung produksi video. Pemrosesan media bergantung pada paket, perangkat keras kompatibel dan layanan terkonfigurasi. Lifetime adalah lisensi server pribadi, bukan langganan Cloud. Pengguna memilih dan membeli sendiri API AI serta modelnya dan menyediakan perangkat keras; mutu hasil dan biaya bergantung pada pilihan tersebut. Fox Next tidak bertanggung jawab atas mutu, biaya, gangguan atau operasi API pihak ketiga; hubungi penyedia API terkait. Dukungan software ACFN sama untuk semua paket. Tautan unduhan dinonaktifkan sampai rilis resmi diizinkan.
 
 API pribadi (BYOK) tersedia untuk Basic, Pro, Pro Plus, Lifetime, Creator dan Business, bukan Free. Hingga dua agen khusus per ruang kerja dapat dikonfigurasi di semua paket berbayar, termasuk Lifetime, tetapi tidak pada Free; aksesnya dibatasi pada alat dan informasi yang diizinkan, tanpa mewarisi hak agen inti yang dilindungi. Batch kampanye dapat meminta hingga 1.000 draf, sesuai kapasitas harian serta batas penyedia/paket.
 
