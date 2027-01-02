@@ -82,7 +82,7 @@ ACFN hedeflerinize ve platform biçimlerine uygun senaryolar, metinler, gönderi
 | Sosyal medya hesabı | 8 | 12 | 20 |
 | E-posta hesabı | 3 | 5 | 10 |
 | Günlük kampanya taslağı | ∞ | 150 | 300 |
-| En uzun video süresi | Kendi kaynakları/API | 60 sn | 60 sn |
+| En uzun video süresi | 60 sn (Kendi kaynakları/API) | 60 sn | 60 sn |
 | Çalışma alanı başına en fazla iki özel ajan | ✓ | ✓ | ✓ |
 | Windows uygulamasında ücretsiz render | ✓ | ✓ | ✓ |
 | Kişisel Telegram sekreteri (TiTil) | ✓ | ✓ | ✓ |

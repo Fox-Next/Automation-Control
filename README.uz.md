@@ -82,7 +82,7 @@ ACFN maqsadlaringiz va platforma formatlariga mos ssenariylar, postlar, sarlavha
 | Ijtimoiy hisoblar | 8 | 12 | 20 |
 | Pochta hisoblari | 3 | 5 | 10 |
 | Kunlik kampaniya qoralamalari | ∞ | 150 | 300 |
-| Videoning maksimal davomiyligi | Oʻz resurslari/API | 60 soniya | 60 soniya |
+| Videoning maksimal davomiyligi | 60 soniya (Oʻz resurslari/API) | 60 soniya | 60 soniya |
 | Har bir ish muhitida ikkitagacha maxsus agent | ✓ | ✓ | ✓ |
 | Windows ilovasida bepul renderlash | ✓ | ✓ | ✓ |
 | Shaxsiy Telegram kotibi (TiTil) | ✓ | ✓ | ✓ |

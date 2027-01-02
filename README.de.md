@@ -82,7 +82,7 @@ ACFN schreibt Szenarien, Skripte, Beiträge, Titel und Beschreibungen passend zu
 | Social-Media-Konten | 8 | 12 | 20 |
 | E-Mail-Konten | 3 | 5 | 10 |
 | Kampagnenentwürfe pro Tag | ∞ | 150 | 300 |
-| Maximale Videodauer | Eigene Ressourcen/API | 60 s | 60 s |
+| Maximale Videodauer | 60 s (Eigene Ressourcen/API) | 60 s | 60 s |
 | Bis zu zwei benutzerdefinierte Agenten pro Arbeitsbereich | ✓ | ✓ | ✓ |
 | Kostenloses Rendering in der Windows-App | ✓ | ✓ | ✓ |
 | Persönliches Telegram-Sekretariat (TiTil) | ✓ | ✓ | ✓ |

@@ -82,7 +82,7 @@ ACFN menulis skenario, naskah, postingan, judul, dan deskripsi sesuai tujuan ser
 | Akun media sosial | 8 | 12 | 20 |
 | Akun email | 3 | 5 | 10 |
 | Draf kampanye harian | ∞ | 150 | 300 |
-| Durasi video maksimum | Sumber daya/API sendiri | 60 detik | 60 detik |
+| Durasi video maksimum | 60 detik (Sumber daya/API sendiri) | 60 detik | 60 detik |
 | Hingga dua agen khusus per ruang kerja | ✓ | ✓ | ✓ |
 | Rendering gratis di aplikasi Windows | ✓ | ✓ | ✓ |
 | Sekretaris pribadi Telegram (TiTil) | ✓ | ✓ | ✓ |

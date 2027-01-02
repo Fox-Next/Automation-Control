@@ -82,7 +82,7 @@ ACFN writes scenarios, scripts, posts, titles and descriptions tailored to your 
 | Social accounts | 8 | 12 | 20 |
 | Email accounts | 3 | 5 | 10 |
 | Daily campaign drafts | ∞ | 150 | 300 |
-| Maximum video length | Own resources / API | 60 s | 60 s |
+| Maximum video length | 60 s (Own resources / API) | 60 s | 60 s |
 | Up to two custom agents per workspace | ✓ | ✓ | ✓ |
 | Free rendering in the Windows app | ✓ | ✓ | ✓ |
 | Personal Telegram secretary (TiTil) | ✓ | ✓ | ✓ |
